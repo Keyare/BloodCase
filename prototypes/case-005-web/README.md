@@ -14,3 +14,5 @@ Serve the `dist` folder with an ordinary static web server (for example, `python
 The case text and all 36 scoring/feedback alternatives are extracted from `cases/canada/Bloodcase-Stage-C-Case-005-Pilot-Rev4.md` in the private BloodCase repository. Both roles and historical outcomes are preserved. The source links appear only after the final reveal. Evidence links are standard HTML anchors styled inline in light blue without underlines; native modal dialogs close without changing case state.
 
 State is stored in the local browser only. Client-side case content and recognition answers are inspectable; this is deliberately not production anti-cheat or security. The generated graphic-novel streetscape is illustrative rather than a real photograph or case exhibit and is shared between the first two briefing screens; later scenes are text-led. No case data or decisions are sent to an analytics service.
+
+Owner-approved layout: rounded neutral grey/white buttons; location city and region followed by flag at far right; no second role-preference prompt after trial. No score changes.
