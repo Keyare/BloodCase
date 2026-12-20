@@ -1,6 +1,6 @@
 # BloodCase 005 — The Missing Hours
 
-**AUTHOR-ONLY:** Revised paper prototype for controlled replay (not production clearance). Canada 🇨🇦 | British Columbia | Casual. Both roles. Target: 10–15 minutes per role; confirm pacing in blind tests. Original packet unchanged. Content note: death, bereavement and non-graphic reference to a suicide attempt. No graphic descriptions. Pseudonyms during play.
+**AUTHOR-ONLY:** Revised paper prototype for controlled replay (not production clearance). Superseded for the next replay by [revision 3](Bloodcase-Stage-C-Case-005-Pilot-Rev3.md), which preserves the six decisions and adds early role selection, an engagement edit and optional inline details. Canada 🇨🇦 | British Columbia | Casual. Both roles. Target: 10–15 minutes per role; confirm pacing in blind tests. Original packet unchanged. Content note: death, bereavement and non-graphic reference to a suicide attempt. No graphic descriptions. Pseudonyms during play.
 
 ## Audience promise and delivery rules (author-only)
 
