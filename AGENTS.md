@@ -21,6 +21,8 @@ The owner directs creative and product decisions; the coordinating agent maintai
 
 ## Case packet rules
 
+- Begin story-arc planning with the Edison Research/SSRS audience motivations recorded in the current product decisions (mystery-solving, suspense/excitement, criminal psychology and forensic science). Use these as planning lenses, not quotas or scores, and do not invent material to satisfy them.
+
 - Use `cases/canada/` for Canadian authoring packets; add other regional folders only when approved. One assigned case per workstream. Use unique identifiers; do not overwrite another agent's packet.
 - Verify a concluded real murder prosecution, actual historical result and later material developments, correct legal jurisdiction and period. A current-law explanation is not the historical rule. An appealed judgment is not the complete trial record.
 - Record evidence IDs, source links and passage locations, classification (documented, allegation, disputed, later finding, or explicitly identified reconstructed presentation), when known to participants, and limitations. Never add unsupported evidence to make a scene more dramatic. Avoid copying copyrighted scripts, art or audio; use original paraphrases and appropriate releases.
