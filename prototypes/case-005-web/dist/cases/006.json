@@ -37,7 +37,7 @@
     {
       "id": "D1",
       "title": "The last known companion",
-      "story": "How should a lawyer use the fact that the two children were seen together when the ensuing events are disputed?",
+      "story": "",
       "roles": {
         "prosecution": {
           "objective": "Build a credible circumstantial case without overstating what has been proved.",
@@ -60,7 +60,8 @@
               "text": "Ask witnesses whether they saw the two children separate at the highway, and seek corroboration for or against that particular claim.",
               "feedback": "A sensible way to test the account. The broader chronology also matters; a reliable case should integrate all independent evidence rather than focus solely on the separation."
             }
-          ]
+          ],
+          "prompt": "How should a prosecutor use the fact that the two children were seen together when the ensuing events are disputed?"
         },
         "defence": {
           "objective": "Separate the established facts from the Crown’s inference of identity.",
@@ -83,7 +84,8 @@
               "text": "Accept the ride and challenge whether the evidence actually rules out a later encounter with someone else.",
               "feedback": "You concede a proved circumstance without conceding identity. The Crown retains the burden."
             }
-          ]
+          ],
+          "prompt": "How should a defence lawyer use the fact that the two children were seen together when the ensuing events are disputed?"
         }
       },
       "next": "Continue"
@@ -103,7 +105,7 @@
     {
       "id": "D2",
       "title": "The medical estimate",
-      "story": "The jury has heard opposing medical views. Which approach best addresses the reliability of this inference?",
+      "story": "The jury has heard opposing medical views.",
       "roles": {
         "prosecution": {
           "objective": "Explain the weight of the medical evidence while answering the competing opinion.",
@@ -126,7 +128,8 @@
               "text": "Ask the pathologist to explain his observations, the assumptions behind his estimate and the disagreement about digestion.",
               "feedback": "This gives the jury the strongest basis for evaluating the estimate, including its limits."
             }
-          ]
+          ],
+          "prompt": "As the prosecutor, which approach best addresses the reliability of this medical inference?"
         },
         "defence": {
           "objective": "Expose a meaningful potential error in the estimate, without denying the underlying observations.",
@@ -149,7 +152,8 @@
               "text": "Ask the jury to prefer the internal-medicine specialist because the timing dispute concerns digestion, which is within his field.",
               "feedback": "His relevant expertise matters. The stronger attack explains the substantive disagreement and why it weakens the narrow window, rather than choosing by credentials alone."
             }
-          ]
+          ],
+          "prompt": "As the defence lawyer, which approach best addresses the reliability of this medical inference?"
         }
       },
       "next": "Continue"
@@ -186,7 +190,8 @@
               "text": "Argue that the combination of non-sightings and Peter’s independent return makes the highway account less likely, acknowledging neither is decisive.",
               "feedback": "A reasonable combined inference to explore. It must still be supported by evidence of actual observation opportunities; his return alone fits either account."
             }
-          ]
+          ],
+          "prompt": "As the prosecutor, how should you assess the witnesses' failure to see someone?"
         },
         "defence": {
           "objective": "Test a key assumption underlying the Crown’s route theory.",
@@ -209,7 +214,8 @@
               "text": "Let the Crown establish the return alone, then show that it fits Peter’s explanation of dropping Elaine off just as readily as the prosecution theory.",
               "feedback": "A useful alternative explanation; it does not resolve the Crown’s claim that witnesses should have seen the pair together farther along the road."
             }
-          ]
+          ],
+          "prompt": "As the defence lawyer, how should you assess the witnesses' failure to see someone?"
         }
       },
       "next": "Continue"
@@ -223,7 +229,7 @@
     {
       "id": "D4",
       "title": "The credibility challenge",
-      "story": "The prosecution relies on two alleged falsehoods. Neither is a direct account of the murder. How should they be handled?",
+      "story": "The prosecution relies on two alleged falsehoods. Neither is a direct account of the murder.",
       "roles": {
         "prosecution": {
           "objective": "Use the credibility evidence only to the extent it genuinely supports the Crown’s theory.",
@@ -246,7 +252,8 @@
               "text": "Use the photographs to test whether Peter could distinguish the plate colour, as distinct from recognizing the general appearance of a car.",
               "feedback": "An important distinction. But the pictures themselves need to be tested for accuracy, and the friend's independent allegation of deceit still requires scrutiny."
             }
-          ]
+          ],
+          "prompt": "As the prosecutor, how should you handle the two alleged falsehoods?"
         },
         "defence": {
           "objective": "Challenge the Crown’s use of alleged falsehoods without claiming that credibility evidence is irrelevant.",
@@ -269,7 +276,8 @@
               "text": "Challenge whether the photographs accurately reproduce what a person could see with the naked eye at the time in question.",
               "feedback": "A precise and sensible challenge. It addresses the vehicle account but leaves the independent allegation from Peter's friend unanswered."
             }
-          ]
+          ],
+          "prompt": "As the defence lawyer, how should you handle the two alleged falsehoods?"
         }
       },
       "next": "Continue"
@@ -312,7 +320,8 @@
               "text": "Compare each defence witness with the Crown witnesses who did not see the pair, asking whether the observations are genuinely incompatible.",
               "feedback": "Useful, particularly where opportunities to observe differ. The specific challenges to Caleb and Neil and the scope of Owen’s account warrant direct attention."
             }
-          ]
+          ],
+          "prompt": "As the prosecutor, how should you address the supporting witnesses and the challenges to their evidence?"
         },
         "defence": {
           "objective": "Explain why the supporting witnesses matter without treating their testimony as conclusive proof.",
@@ -335,7 +344,8 @@
               "text": "Connect their accounts to the claimed bicycle journey and answer the specific visibility and timing objections without asserting that the car was independently confirmed.",
               "feedback": "This uses the corroboration accurately and addresses the weaknesses the jury has heard."
             }
-          ]
+          ],
+          "prompt": "As the defence lawyer, how should you address the supporting witnesses and the challenges to their evidence?"
         }
       },
       "next": "Continue"
@@ -349,7 +359,7 @@
     {
       "id": "D6",
       "title": "Your closing submission",
-      "story": "The theory depends on several disputed pieces of evidence. Your closing argument must address their connections, not just their number.",
+      "story": "The theory depends on several disputed pieces of evidence.",
       "roles": {
         "prosecution": {
           "objective": "Argue fairly from the portrayed trial evidence and the burden of proof.",
@@ -372,7 +382,8 @@
               "text": "Argue that the disputed vehicle description and alleged request to mislead police are especially important because they concern Peter's own account. Explain why those facts weaken his alternative.",
               "feedback": "Relevant if the jury finds knowing deceit. Rejecting an account is not itself proof of the murder; the Crown must establish the connection independently."
             }
-          ]
+          ],
+          "prompt": "As the prosecutor, how will you connect the disputed evidence in your closing argument, rather than just counting the pieces?"
         },
         "defence": {
           "objective": "Make a coherent reasonable-doubt submission from the evidence you examined.",
@@ -395,7 +406,8 @@
               "text": "Emphasize the three supporting witnesses and explain why their accounts could remain true even if Peter was mistaken about the car. His story need not be perfect for reasonable doubt to exist.",
               "feedback": "A genuinely important alternative. It should be joined to the medical challenge and the remaining credibility evidence rather than relying mainly on the witness accounts."
             }
-          ]
+          ],
+          "prompt": "As the defence lawyer, how will you connect the disputed evidence in your closing argument, rather than just counting the pieces?"
         }
       },
       "next": "Continue"
