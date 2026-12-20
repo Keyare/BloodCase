@@ -22,6 +22,10 @@ function markRecognition(lib,session,correct,when=new Date().toISOString()){
  if(session.replay||r.revealedAt){if(correct)r.memoryRecognitions=(r.memoryRecognitions||0)+1;}
  else if(!r.firstRecognition)r.firstRecognition={correct,at:when};
 }
+function recognitionStats(lib){
+ const records=Object.values(lib.records);
+ return {correct:records.filter(r=>r.firstRecognition?.correct===true).length,attempts:records.filter(r=>r.firstRecognition).length,memoryCorrect:records.reduce((n,r)=>n+(r.memoryRecognitions||0),0)};
+}
 function markRevealed(lib,session,when=new Date().toISOString()){
  const r=record(lib,session.caseId);
  if(!r.revealedAt)r.revealedAt=when;
@@ -41,6 +45,6 @@ function migrateLegacy(old,cases){
  if(d.scenes[old.page]?.id==='E5')markRevealed(lib,session);
  return lib;
 }
-const api={newLibrary,newSession,validateSaved,record,unseen,replayRemaining,choose,markRecognition,markRevealed,migrateLegacy};
+const api={newLibrary,newSession,validateSaved,record,unseen,replayRemaining,choose,markRecognition,recognitionStats,markRevealed,migrateLegacy};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.BloodcaseLibrary=api;
 })(typeof window!=='undefined'?window:this);
