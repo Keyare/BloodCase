@@ -37,7 +37,7 @@
     {
       "id": "D1",
       "title": "What the false profile proves",
-      "story": "How should a lawyer use the discovered deception?",
+      "story": "",
       "next": "Continue",
       "roles": {
         "prosecution": {
@@ -61,7 +61,8 @@
               "text": "Focus on what Taylor told her friends when she exposed the profile.",
               "feedback": "This confirms her discovery, but the content and purpose of the exchanges add important context."
             }
-          ]
+          ],
+          "prompt": "How should a prosecutor use the discovered deception?"
         },
         "defence": {
           "objective": "Limit what can legitimately be inferred from the false account.",
@@ -84,7 +85,8 @@
               "text": "Ask the jury to examine the full context of the relationship advice.",
               "feedback": "Fair, but it is also important to address the proven identity and its purpose directly."
             }
-          ]
+          ],
+          "prompt": "How should a defence lawyer use the discovered deception?"
         }
       }
     },
@@ -103,7 +105,7 @@
     {
       "id": "D2",
       "title": "Contact and fear",
-      "story": "What use should the lawyer make of Taylor's continued contact and her friends' accounts?",
+      "story": "",
       "next": "Continue",
       "roles": {
         "prosecution": {
@@ -127,7 +129,8 @@
               "text": "Emphasize the distress Taylor's friend observed when she described the statement.",
               "feedback": "Strong direct context for her fear; the wider evidence connects it more fully to the pattern of conduct."
             }
-          ]
+          ],
+          "prompt": "What use should the prosecutor make of Taylor's continued contact and her friends' accounts?"
         },
         "defence": {
           "objective": "Test the causal connection between conduct and fear without implying contact equals consent.",
@@ -150,7 +153,8 @@
               "text": "Examine which actions Taylor knew about, the distress friends described, and whether those actions caused the required fear despite contact.",
               "feedback": "This tests the specific evidentiary link the Crown must prove and does not dismiss the evidence of fear."
             }
-          ]
+          ],
+          "prompt": "What use should the defence lawyer make of Taylor's continued contact and her friends' accounts?"
         }
       }
     },
@@ -169,7 +173,7 @@
     {
       "id": "D3",
       "title": "The two theories of first-degree murder",
-      "story": "Which use of the evidence addresses the distinct legal requirements?",
+      "story": "",
       "next": "Continue",
       "roles": {
         "prosecution": {
@@ -193,7 +197,8 @@
               "text": "Link the earlier messages to deliberation; ask separately whether the unannounced visit and prior pattern establish harassment with intended fear.",
               "feedback": "Each route gets evidence and its own legal test. Neither finding can stand merely because the other has strong support."
             }
-          ]
+          ],
+          "prompt": "As the prosecutor, which use of the evidence best addresses the distinct legal requirements?"
         },
         "defence": {
           "objective": "Identify where the evidence leaves reasonable doubt about the added first-degree requirements.",
@@ -216,7 +221,8 @@
               "text": "Test whether his knowledge of Taylor's fear amounts to intentionally causing it, rather than assuming fear establishes his purpose.",
               "feedback": "This tests the route's extra intention, but does not deal with the possibility of a considered plan."
             }
-          ]
+          ],
+          "prompt": "As the defence lawyer, which use of the evidence best addresses the distinct legal requirements?"
         }
       }
     },
@@ -229,7 +235,7 @@
     {
       "id": "D4",
       "title": "What disbelief can establish",
-      "story": "Morgan's account and the medical evidence do not fit neatly together. What is the stronger response?",
+      "story": "Morgan's account and the medical evidence do not fit neatly together.",
       "next": "Continue",
       "roles": {
         "prosecution": {
@@ -253,7 +259,8 @@
               "text": "Ask jurors to weigh the pathology against the claimed actions; note that the findings don't, by themselves, tell them Morgan's intentions.",
               "feedback": "Accurate treatment of medical evidence, but this leaves the actual case for intent to be made."
             }
-          ]
+          ],
+          "prompt": "As the prosecutor, what is the stronger response to that conflict?"
         },
         "defence": {
           "objective": "Distinguish the medical findings from unproved mental state.",
@@ -276,7 +283,8 @@
               "text": "Ask what certainty the expert can offer about Morgan's account when they cannot identify the precise mechanism of death.",
               "feedback": "The limits of the examination are relevant, although the doctor can still identify cause and particular inconsistencies."
             }
-          ]
+          ],
+          "prompt": "As the defence lawyer, what is the stronger response to that conflict?"
         }
       }
     },
@@ -289,7 +297,7 @@
     {
       "id": "D5",
       "title": "The missing question",
-      "story": "What would you ask for at this stage?",
+      "story": "",
       "next": "Continue",
       "roles": {
         "prosecution": {
@@ -313,7 +321,8 @@
               "text": "Ask the judge to describe what the flow chart does and doesn't contain, reminding jurors to use their full instructions.",
               "feedback": "A valid distinction, but without addressing the missing intention question directly it relies on jurors finding the relevant part of the oral charge."
             }
-          ]
+          ],
+          "prompt": "As the prosecutor, what would you ask the judge for at this stage?"
         },
         "defence": {
           "objective": "Ensure the jury is expressly asked about the missing intention element.",
@@ -336,7 +345,8 @@
               "text": "Address the missing intention element in closing submissions.",
               "feedback": "A legitimate argument; clear legal directions from the judge are still needed."
             }
-          ]
+          ],
+          "prompt": "As the defence lawyer, what would you ask the judge for at this stage?"
         }
       }
     },
@@ -349,7 +359,7 @@
     {
       "id": "D6",
       "title": "The Crown's burden",
-      "story": "How should your closing submission address the two explored first-degree routes and the evidence as a whole?",
+      "story": "",
       "next": "Continue",
       "roles": {
         "prosecution": {
@@ -373,7 +383,8 @@
               "text": "Connect the fatal conduct and troubling statements to murder intent, the earlier messages and farewell call to planning, and the unexpected visit and reported fear to intentional intimidation. Test each required element.",
               "feedback": "This gives the jury concrete evidence for the separate legal findings and still requires the Crown to establish the relevant elements beyond reasonable doubt."
             }
-          ]
+          ],
+          "prompt": "As the prosecutor, how should your closing submission address the two explored first-degree routes and the evidence as a whole?"
         },
         "defence": {
           "objective": "Make the strongest fair defence submission on the two explored routes.",
@@ -396,7 +407,8 @@
               "text": "Emphasize the limitations of the medical contradiction and the meaning of continued contact; ask the jury to assess the two first-degree elements instead of inferring them.",
               "feedback": "A sensible objection to overreach; the jury still needs a case-specific argument confronting the damaging earlier statements and conduct."
             }
-          ]
+          ],
+          "prompt": "As the defence lawyer, how should your closing submission address the two explored first-degree routes and the evidence as a whole?"
         }
       }
     },
