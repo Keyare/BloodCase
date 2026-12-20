@@ -7,7 +7,7 @@
 | Case | Distinct experience | Status |
 |---|---|---|
 | 004 | Nineteenth-century circumstantial evidence and a historical trial | Research-gated: original record and contemporaneous legal directions still needed |
-| 005 | Modern investigation, corroboration, witness reliability | Playtest hold: incomplete trial evidence and context; re-author from both sides' broader records |
+| 005 | Modern investigation, corroboration, witness reliability | Original route on hold; [Revision 2](../cases/canada/Bloodcase-Stage-C-Case-005-Pilot-Rev2.md) passes evidence-sufficiency paper replay check |
 | 006 | Historical forensic dispute and later review | Provisional paper test candidate; separate original-period evidence from later scientific review; review option difficulty and source/rights clearance |
 | 007 | Documented manipulation and circumstantial evidence | Research-gated: later appeal history and publication restrictions require checking; omitted alternative statutory route explicitly acknowledged |
 | 008 | Unusual legal issue arising from specialist evidence | Provisional paper test candidate; historical burden/classification and absence of competing expert testimony corrected after independent source review; full reported official text and publication clearance required |
@@ -38,8 +38,12 @@ Seven real titles only; no dates, outcome hints or sources. Maintain stable orde
 
 The returning defence player earned 8/10 across five decisions, but disputed missing context at Decision 4 and insufficient evidence to understand how the case reached trial at Decision 6. The latter was not played; no final score. The appellate reasons concentrated on a fragment of testimony while other salient evidence and both trial theories were missing. The user also flagged incorrect attribution in feedback (Sam reported Alex's alleged admission). Hold this packet; see the case file for new source leads. Gameplay designer owns actual player-facing material-evidence sufficiency; storyteller checks character attribution and the narrative bridge from investigation to charge/trial. This is a qualitative finding, not a test of market demand.
 
+## Case 005 revision 2 — controlled paper replay readiness
+
+After owner agreed to rebuild, the case researcher and legal reviewer separately checked both parties' broader trial-evidence accounts; storyteller prepared a revised six-decision sequence with three unscored Hunt screens, explicit charges and theories, source-led forensic and interview disclosures, properly timed separate plea, and a staged epilogue. Gameplay designer reviewed the actual player-side evidence progression for both roles and found no blocking evidence sufficiency issue for paper playtest. Director made targeted wording/choice corrections (including ties). Full original record, independent professional legal/publication clearance, difficulty/pacing and real-player testing remain outstanding. Use [revision 2](../cases/canada/Bloodcase-Stage-C-Case-005-Pilot-Rev2.md), not the original held packet; start from the opening with a fresh score. No implementation or production clearance.
+
 ## Next stop
 
-1. Rebuild and review Case 005's complete material evidence sequence before replaying with a new or returning true-crime enthusiast, one decision at a time, default Casual progression (not lawyer mode). Test whether three credible actions feel challenging but fair, and whether the actual ending has emotional impact. Offer recognition normally; do not force a player to fail it.
+1. Replay audited Case 005 revision 2 with a new or returning true-crime enthusiast, one decision at a time, default Casual progression (not lawyer mode). Test whether three credible actions feel challenging but fair, and whether the actual ending has emotional impact. Offer recognition normally; do not force a player to fail it.
 2. Capture active duration, choices/time, hints, voluntary continuation, recognition and reveal experience with consent. Ask four brief questions: What kept you curious? What changed your interpretation? Did choices feel fair? Would you start another case?
 3. Review and refine 006/008; independently settle 004/007 source gaps. Test alternate roles and recognition branches separately with fresh fixtures. Only scale beyond five after the paper loop reliably delivers the intended experience.
