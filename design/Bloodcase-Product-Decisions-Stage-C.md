@@ -112,3 +112,10 @@ Owner proposed Facebook games and score sharing as a way to reach true-crime ent
 ## Next step
 
 Validate the harder Casual route and recognition flow in ChatGPT. Estimate curated-case production and review workload before committing to 100 cases, subscriptions or free milestone batches. Confirm recognition reward and release cadence, and optimal content settings later. No application development yet.
+
+
+## Browser playtest — approved UI and ending refinements (20 December 2026)
+
+- Use rounded, neutral grey or white action buttons (white primary navigation, matching neutral grey role alternatives, grey decision choices). Do not use red buttons. Both prosecution and defence choices are equally styled and unselected; present them vertically, as in the mockup. Keep evidence links light blue, not underlined, with normal inline wrapping and dismissible popups.
+- The top-right location reads in geographic order: **city, province/state/territory or applicable regional legal jurisdiction, national flag**. The flag is right-aligned at the far-right edge, after the location text. Example: Vancouver, British Columbia 🇨🇦. Use jurisdiction-appropriate nomenclature in every region, not Britain as a country.
+- Select the lawyer role once, at the end of the initial briefing. Do not add a post-trial prosecution/defence preference choice; after the jury question the next action is the historical verdict. Retain the interactive historical reveal and recognition route. No changes to scoring or case facts.
