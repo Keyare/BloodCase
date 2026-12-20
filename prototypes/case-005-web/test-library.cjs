@@ -40,4 +40,32 @@ assert.equal(L.fullTrialScore({answers:{D1:{points:2}}}),null);
 assert.equal(L.fullTrialScore({answers:Object.fromEntries(Array.from({length:6},(_,i)=>['D'+(i+1),{points:0}]))}),0);
 const registry=require('./name-registry.json').cases;const reserved=Object.values(registry).flat().map(n=>n.toLowerCase());assert.equal(new Set(reserved).size,reserved.length);
 for(const id of ids){const d=require(id==='005'?'./dist/case.json':'./dist/cases/'+id+'.json');const player=JSON.stringify([d.scenes.filter(s=>s.id!=='E5'),d.details]);for(const alias of registry[id])assert(new RegExp('\\b'+alias+'\\b').test(player),'Missing alias '+alias);for(const [other,names] of Object.entries(registry)){if(other===id)continue;for(const alias of names)assert(!new RegExp('\\b'+alias+'\\b').test(player),'Reused alias '+alias+' in '+id);}}
-console.log('PASS: no-repeat random cycle, recognition-only versus full trial, idempotent completion, replay cycle, new releases, legacy progress migration, separate recognition and replay tallies, one-time owner playtest reset, full-trial score gate and unique alias registry.');
+
+// Review within a run does not alter recorded decisions and may not unlock
+// any pages skipped by the recognition shortcut or an older save migration.
+const sample=require('./dist/cases/006.json').scenes;
+const historical=sample.findIndex(s=>s.id==='E1');
+const firstDecision=sample.findIndex(s=>s.id==='D1');
+const review=L.newSession('006');
+assert.equal(L.reviewNeighbor(review,-1),null);
+assert.equal(L.reviewNeighbor(review,1),null);
+for(let i=1;i<=firstDecision;i++)L.visitPage(review,i,sample);
+review.role='defence';review.answers.D1={letter:'A',points:2};
+const beforeReview=JSON.stringify(review.answers);
+assert.equal(L.reviewNeighbor(review,-1),firstDecision-1);
+L.visitPage(review,firstDecision-1,sample);assert.equal(L.reviewNeighbor(review,1),firstDecision);
+L.visitPage(review,firstDecision,sample);assert.equal(JSON.stringify(review.answers),beforeReview);
+assert.equal(L.reviewNeighbor(review,1),null);
+review.recognized=true;L.visitPage(review,historical,sample);
+assert.equal(L.reviewNeighbor(review,-1),firstDecision);
+assert(L.outcomeReached(review,sample));
+L.visitPage(review,firstDecision,sample);
+assert.equal(L.reviewNeighbor(review,1),historical);
+assert(L.outcomeReached(review,sample));
+const oldSkip={caseId:'006',page:historical+1,role:null,answers:{},recognized:true};
+L.ensureHistory(oldSkip,sample);assert.deepEqual(oldSkip.visited,[0,historical,historical+1]);
+const oldNormal={caseId:'006',page:firstDecision,role:'defence',answers:{},recognized:false};
+L.ensureHistory(oldNormal,sample);assert.equal(oldNormal.visited.length,firstDecision+1);
+assert.equal(L.reviewNeighbor(oldNormal,1),null);
+const roundTrip=JSON.parse(JSON.stringify(review));L.ensureHistory(roundTrip,sample);assert.deepEqual(roundTrip.visited,review.visited);assert.deepEqual(roundTrip.answers,review.answers);
+console.log('PASS: no-repeat random cycle, recognition-only versus full trial, idempotent completion, replay cycle, new releases, legacy progress migration, separate recognition and replay tallies, one-time owner playtest reset, full-trial score gate and unique alias registry, page-review history, migration and recognition-skip safety.');
