@@ -3,6 +3,8 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const stateKey="bloodcase-library-v2";
 const legacyKey="bloodcase005-rev4-web-v1";
+// Temporary owner-requested reset of this private playtest; not a production migration.
+const playtestResetRevision="owner-reset-2026-12-20-01";
 const L=window.BloodcaseLibrary;
 const flags={CA:{src:"flags/ca.svg",alt:"Canada"}};
 let data,state,library,catalog=[],cases=[],trigger=null,storageFailed=false;
@@ -159,6 +161,14 @@ $('restart').addEventListener('click',()=>{
 async function init(){
  await readCatalog();
  library=L.validateSaved(localValue(stateKey))||L.migrateLegacy(localValue(legacyKey),cases);
+ const reset=L.resetPlaytest(library,currentIds(),playtestResetRevision);
+ if(reset){
+  library=reset.library;state=null;data=null;
+  if(reset.caseId)startCase(reset.caseId,false);
+  else{library.screen='exhausted';save();renderExhausted();}
+  try{localStorage.removeItem(legacyKey);}catch(_){}
+  return;
+ }
  if(library.screen==='exhausted'){
   if(L.unseen(library,currentIds()).length){const n=L.choose(library,currentIds());startCase(n.id,false);}
   else renderExhausted();
