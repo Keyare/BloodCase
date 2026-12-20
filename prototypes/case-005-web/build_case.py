@@ -11,7 +11,8 @@ for heading,block in zip(sections[1::2],sections[2::2]):
     title='The Missing Hours' if id=='H1' else 'The case file' if id=='FILE' else heading.split(' — ',1)[1]
     player=block.split('PLAYER:\n',1)[1]
     story=re.split(r'(?m)^(?:CROWN \| Objective:|\[|\*[^*])',player,1)[0].strip()
-    if id=='H1': story=story.replace('**The Missing Hours** 🇨🇦\n\n','')
+    if id=='H1':
+        story=story.replace('**The Missing Hours** 🇨🇦\n\n','').replace('British Columbia, September 2016.\n\n','',1)
     scene={'id':id,'title':title,'story':story}
     if re.fullmatch('D[1-6]',id):
         scene['roles']={}
@@ -43,5 +44,6 @@ details={
 'evidence-gesture':{'title':'The reported gesture','story':'Officers reported that when asked how Mina died, Alex briefly brought his hand over his mouth and his fingers to his nose. This is an observed gesture as described by the officers, not a record of an act against Mina. Its significance is disputed; the interview was not filmed.'}}
 out=base/'dist'/'case.json'
 metadata={k:v for k,v in json.loads(out.read_text()).items() if k not in ('scenes','details','recognition','correct')} if out.exists() else {}
+metadata.update(briefingDate='September 2016',countryCode='CA')
 out.write_text(json.dumps({**metadata,'scenes':scenes,'details':details,'recognition':['R. v. Mack','R. v. Grandinetti','R. v. Griffin','R. v. Schneider','R. v. White','R. v. Nette','R. v. Harbottle'],'correct':'R. v. Schneider'},ensure_ascii=False,indent=2))
 print(f'{len(scenes)} screens, 36 alternatives, 3 inline evidence links')
