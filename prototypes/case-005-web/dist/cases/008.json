@@ -7,7 +7,7 @@
     {
       "id": "H1",
       "title": "A supper that never happened",
-      "story": "Ontario, May 1987.\n\nRuth and Douglas have a son-in-law named Jordan. At 23, he is going through a difficult year. He has lost his job, and his personal life has suffered from financial and legal troubles.\n\nHis wife's parents know about the trouble. They support him. The court's later account describes a particularly affectionate relationship between Ruth and Jordan: she called him her “gentle giant.” His relationship with Douglas was less close but still good.\n\nThe family has arranged to meet for supper on May 24. Jordan intends to discuss his problems and ways to put things right.\n\nIt is a detail that makes the events of that day especially hard to understand.",
+      "story": "Ruth and Douglas have a son-in-law named Jordan. At 23, he is going through a difficult year. He has lost his job, and his personal life has suffered from financial and legal troubles.\n\nHis wife's parents know about the trouble. They support him. The court's later account describes a particularly affectionate relationship between Ruth and Jordan: she called him her “gentle giant.” His relationship with Douglas was less close but still good.\n\nThe family has arranged to meet for supper on May 24. Jordan intends to discuss his problems and ways to put things right.\n\nIt is a detail that makes the events of that day especially hard to understand.",
       "next": "Continue the briefing"
     },
     {
@@ -497,5 +497,7 @@
       "url": "https://ca.vlex.com/vid/r-v-parks-680567565"
     }
   ],
-  "artwork": "artwork-008.webp"
+  "artwork": "artwork-008.webp",
+  "briefingDate": "May 1987",
+  "countryCode": "CA"
 }
