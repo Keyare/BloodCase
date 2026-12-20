@@ -4,39 +4,35 @@
 
 ## Audience promise and delivery rules (author-only)
 
-Edison motivation lens: mystery-solving (50%) through independently verifiable clues; suspense/excitement (50%) through a missing appointment and a lead from an unexpected source; criminal psychology (49%) through different interpretations of words and conduct, not diagnosis; forensic science (48%) through inconclusive expert findings. The central tension is between knowing someone has died and knowing **why**. Give the Hunt its own breathing room. Each new screen must change the player's understanding. Pacing is a design estimate, not validated. Third pass keeps mystery-solving (specific observable clues), suspense (missing student/search/photograph), criminal psychology (conflicting interpretations and fallible memory), forensic science (what expert findings establish and cannot establish). The role choice precedes the Hunt; investigate before deciding. Every optional inline evidence link opens a small dismissible pop-up over the current screen, not a button or an additional step. Close returns to identical position, no score or inspection requirement. Keep essential facts visible without opening a link.
+Edison motivation lens: mystery-solving (50%) through independently verifiable clues; suspense/excitement (50%) through a missing appointment and a lead from an unexpected source; criminal psychology (49%) through different interpretations of words and conduct, not diagnosis; forensic science (48%) through inconclusive expert findings. The central tension is between knowing someone has died and knowing **why**. Give the Hunt its own breathing room. Each new screen must change the player's understanding. Pacing is a design estimate, not validated. Third pass keeps mystery-solving (specific observable clues), suspense (missing student/search/photograph), criminal psychology (conflicting interpretations and fallible memory), forensic science (what expert findings establish and cannot establish). The role choice follows the victim-centered opening (H1) but precedes the remaining Hunt and full case evidence; investigate before deciding. Every optional inline evidence link opens a small dismissible pop-up over the current screen, not a button or an additional step. Close returns to identical position, no score or inspection requirement. Keep essential facts visible without opening a link.
 
 **Runner:** Display only `PLAYER` text and the chosen side's options, then only the selected response's feedback. The author-marked evidence pop-up content is the sole on-demand exception; render its factual description without its private source notes or spoiler-bearing URLs. Score marks and source notes remain hidden. Award 2 = strongest for stated objective, 1 = reasonable narrower argument, 0 = unsupported conclusion. Six decisions, maximum 12. No typable answer required. Player choices are authored educational arguments, not quotations from the historical lawyers. The trial's order is curated, not a literal transcript. Real verdict independent of legal score. Maintain recognition button from beginning; see locked section.
 
-## Opening — first impression (one unscored role selection)
+## Opening — H1: first impression and unscored role selection
 
 PLAYER:
 
 **The Missing Hours** 🇨🇦
 
-British Columbia, 2016. A student misses a meeting and disappears. A photograph brings an unexpected lead. A man is charged with murder. What can the evidence actually prove?
+British Columbia, September 2016.
+
+Mina is 30, a student from Japan living in Burnaby and studying English in Vancouver. She's learning a [musical instrument](#evidence-instrument) and looking for work to extend her stay in Canada.
+
+A friend offers to help her get a restaurant job application; they arrange to meet near her residence on September 8.
+
+The friend's messages go unread. Mina misses the appointment. Her boyfriend cannot reach her either, and reports her missing on September 12.
+
+Her disappearance leads to a murder prosecution.
 
 Choose your side for this case:
 
 [Prosecution — Build the case] [Defence — Test the case]
 
-*No knowledge test, score or irreversible allegation at role selection. Choice immediately opens H1. The recognition control is optional and remains accessible. This briefing reveals neither the charge outcome nor the real names.*
+*Optional pop-up `evidence-instrument` (not a hint or required reading): Mina's boyfriend testified that she was learning a new musical instrument and making plans for the future. The available court summary does not identify which instrument. They had planned to meet the following weekend. AF ¶35; the underlying transcript was not inspected. No invention or speculation.*
 
-## The Hunt (three unscored player screens)
+*Source: AF ¶¶21, 34–35; background and attributed witness evidence, communications entered at trial. [VPD, 15 September 2016](https://vpd.ca/news/2016/09/15/police-continue-search-for-missing-japanese-student/) confirms residence and boyfriend's report. No dramatized words. The role choice is unscored; it immediately opens H2. Recognition stays available. No outcome or real names revealed. This restores the user's preferred human opening and removes the redundant generic teaser screen. The instrument's type remains unverified after a targeted public source search.*
 
-### H1 — She never turns up
-
-PLAYER:
-
-**September 8, Burnaby.** Mina, 30, a student from Japan, is studying English in Vancouver and wants to find work so she can stay in Canada. She's learning a musical instrument. A friend offers to help her get a restaurant job application.
-
-They arrange to meet near her home. Mina never shows up. His messages go unread; her boyfriend can't reach her either.
-
-**September 12:** Her boyfriend reports her missing.
-
-[Follow the investigation]
-
-*Source: AF ¶¶21, 34–35; background and attributed witness evidence, communications entered at trial. [VPD, 15 September 2016](https://vpd.ca/news/2016/09/15/police-continue-search-for-missing-japanese-student/) confirms residence and boyfriend's report. No dramatized words.*
+## The Hunt (H1 above, then two unscored screens after role selection)
 
 ### H2 — The man in the photograph
 
@@ -352,3 +348,5 @@ A fresh independent continuity reviewer, not furnished with the author notes or 
 Role selection added before the Hunt, with a short spoiler-free premise. The long medical and hearing panels are now scan-sized expert findings and chronological beats. Existing Hunt, six decisions and five ending stages remain; no compulsory evidence-inspection taps. Player-visible scene copy by simple whitespace count: 1674 → 1268 words (includes new opening; excludes selected options and feedback). All original role alternatives and score mappings, source ledger, recognition pool, continuity fixes and locked outcome retained. Evidence links are optional overlays only. Timing and reader satisfaction remain untested; independent designer trace and owner review pending.
 
 **Final director pass:** Gameplay designer confirmed all 12 objectives and 36 score mappings and no blocking evidence loss; explicitly restored the September 8 footage date, Sam's attribution and identification question, shelter witness relationship, hearing setup, and on-demand popup rendering exception. Opening includes only the charge and a general premise before role selection. No app code, actual timing validation, or professional release clearance. Test this version's opening, information load and optional detail during replay.
+
+**Owner's opening feedback:** Third-pass teaser cut the emotional connection with Mina; restored the prior human introduction, moved role selection to its end, and put specific additional biographical context in optional inline detail. No duplicate opening screen. The kind of instrument is not verified; do not invent it. This changed only presentation and role-selection timing, not evidence or scoring.
