@@ -7,13 +7,13 @@
     {
       "id": "H1",
       "title": "The uncertain estimate",
-      "story": "A twelve-year-old girl fails to come home. Two days later, a search party finds her body. What people remember of an ordinary June day will become evidence in a murder investigation.\n\nElaine is a Grade 7 pupil at the Royal Canadian Air Force station where her family lives. On June 9 she hopes to go swimming after supper, but needs an adult to accompany her. Instead, she washes the dishes and goes to the school grounds to help at a Brownie meeting.\n\nPeter, her fourteen-year-old classmate, lives on the station too. His mother has asked him to come home that evening to look after his younger siblings.\n\nA leader of the Brownie group remembers Elaine talking to Peter at school. Another remembers them leaving together. Later, a schoolmate sees them sharing Peter's bicycle.",
+      "story": "A twelve-year-old girl fails to come home.\n\nElaine is a Grade 7 pupil at the Royal Canadian Air Force station where her family lives. On June 9 she hopes to go swimming after supper, but needs an adult to accompany her. Instead, she washes the dishes and goes to the school grounds to help at a [Brownie](#context-brownie) meeting.\n\nPeter, her fourteen-year-old classmate, lives on the station too. His mother has asked him to come home that evening to look after his younger siblings.\n\nA leader of the Brownie group remembers Elaine talking to Peter at school. Another remembers them leaving together. Later, a schoolmate sees them sharing Peter's bicycle.\n\nTwo days later, a search party finds her body.",
       "next": "Follow the investigation"
     },
     {
       "id": "H2",
       "title": "The missing schoolgirl",
-      "story": "That evening, Elaine's father reports her missing. When searchers find her body two days later in a wooded area near the air force station, investigators establish that she has been killed.\n\nThe police question people who remember seeing her, including other children. Peter acknowledges that he gave Elaine a ride but tells investigators he left her unharmed. They must determine whether his account is consistent with the evidence.\n\nOn June 13, the authorities charge Peter with murder.",
+      "story": "On the evening she disappears, Elaine's father reports her missing. Her body is discovered in a wooded area near the air force station. Investigators establish that she has been killed.\n\nThe police question people who remember seeing her, including other children. Peter acknowledges that he gave Elaine a ride but tells investigators he left her unharmed. They must determine whether his account is consistent with the evidence.\n\nOn June 13, the authorities charge Peter with murder.",
       "next": "Open the initial briefing"
     },
     {
@@ -435,6 +435,10 @@
     "evidence-grandjury": {
       "title": "A historical procedure",
       "story": "A grand jury, separate from the trial jury, first evaluated whether the indictment could proceed. In this case, the proceedings took place in September 1959, were secret under the law then in force, and resulted in the indictment being returned. Canadian grand juries have since been abolished."
+    },
+    "context-brownie": {
+      "title": "What was a Brownie?",
+      "story": "In 1959, the Brownies were the junior branch of Girl Guides for younger girls. Adult volunteers led their groups, where girls learned practical skills, earned badges and helped others."
     }
   },
   "recognition": [
@@ -459,6 +463,10 @@
     {
       "label": "Ontario: Compensation announcement",
       "url": "https://news.ontario.ca/mag/en/2008/07/ontario-compensates-steven-truscott.html"
+    },
+    {
+      "label": "Girl Guides of Canada: History of Guiding (Brownies, p. 4)",
+      "url": "https://www.girlguides.ca/web/uploads/File/our_history/14.3.1.3.pdf#page=4"
     }
   ],
   "artwork": "artwork-006.webp",
