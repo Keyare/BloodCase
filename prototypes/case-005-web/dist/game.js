@@ -80,7 +80,8 @@ function render(){
  $('recognize').hidden=state.attempted||isEnd;
  let story=s.story;
  if(s.id==='E2'){
-  story=story.replace('Your legal score: [earned]/12. It measures your decisions, not whether you guessed the verdict.',state.recognized&&Object.keys(state.answers).length<6?'Recognition route — '+Object.keys(state.answers).length+' of 6 decisions completed. No full-case legal score.':'Your legal score: '+score()+'/12. It measures your decisions, not whether you guessed the verdict.');
+  const trialScore=L.fullTrialScore(state);
+  story=story.replace('Your legal score: [earned]/12. It measures your decisions, not whether you guessed the verdict.',trialScore===null?'':'Your legal score: '+trialScore+'/12. It measures your decisions, not whether you guessed the verdict.').trim();
  }
  // The illustration is generic, not evidence.
  const art=(s.id==='H1'||s.id==='H2')&&data.artwork?'<figure class="artwork"><img src="'+esc(data.artwork)+'" alt="Original illustrative artwork, not an actual person or case exhibit" onerror="this.parentElement.hidden=true"><figcaption>Illustrative artwork · not evidence</figcaption></figure>':'';
@@ -140,7 +141,7 @@ function recognition(){
   const tally=replay?'Replay memory score: '+stats.memoryCorrect+' correct replay '+(stats.memoryCorrect===1?'guess':'guesses')+'.':'Recognition score: '+stats.correct+'/10 distinct cases recognized.';
   $('detail-title').textContent=state.recognized?'Correct!':'Incorrect';
   $('dialog-type').textContent='RECOGNITION RESULT';
-  $('detail-body').innerHTML='<div role="status"><p>'+(state.recognized?(replay?'You remembered the case. Your replay memory score increases by one.':'You recognized the case. One point added to your recognition score.'):'That is not this case. No recognition point was awarded.')+'</p><p class="recognition-tally"><strong>'+esc(tally)+'</strong></p><p class="notice">Legal points: '+score()+' earned from '+Object.keys(state.answers).length+'/6 decisions (unchanged).</p></div>';
+  $('detail-body').innerHTML='<div role="status"><p>'+(state.recognized?(replay?'You remembered the case. Your replay memory score increases by one.':'You recognized the case. One point added to your recognition score.'):'That is not this case. No recognition point was awarded.')+'</p><p class="recognition-tally"><strong>'+esc(tally)+'</strong></p>'+(Object.keys(state.answers).length?'<p class="notice">Trial points so far: '+score()+' (unchanged).</p>':'')+'</div>';
   button(state.recognized?'Continue to the historical outcome':'Return to case',()=>$('detail-dialog').close(),'primary',$('detail-body'));
  },'role-choice',$('recognition-options')));
 }
