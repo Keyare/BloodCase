@@ -1,0 +1,38 @@
+# BLOODCASE — Case 002 prototype packet
+
+**Authoring material — spoilers.** Prepared 20 December 2026. This is a limited Stage C second playtest, not application development. Case 001 remained a positive beginner defence test (11/12); its revised progressive epilogue was well received. Owner direction: prioritize true-crime enthusiasts, remove practising-lawyer difficulty. Proposed working labels: Casual and Challenger. A recognition challenge with seven real case titles, one attempt per case, no point penalty, correct answer jumps to the epilogue, wrong answer resumes at current decision; no separate legal performance score for skipped decisions. The recognition mechanic is proposed for this test.
+
+## Selection and verified packet
+
+Original case: *R. v. Nette*, 2001 SCC 78, [2001] 3 S.C.R. 488; Supreme Court docket 27669. BC. Original trial conviction 6 May 1997; BCCA dismissed appeal 13 December 1999; SCC dismissed appeal 15 November 2001. Proposed episode name: The Unfinished Story. Pseudonyms: elderly homeowner Evelyn; accused Chris. Do not reveal original identities, sources or outcome until epilogue. No graphic content or detailed reconstruction of fatal events required. Publication and professional review not cleared.
+
+Sources (indexed portions of authentic reported decision, reproduced reasons, official docket; original transcripts and exhibits not independently inspected):
+- S1 [SCC primary reported reasons](https://scc-csc.lexum.com/scc-csc/scc-csc/en/1919/1/document.do), especially paras 17–23 (facts, witness, statement, testimony, expert, charge); paras 82–83 and following (causation and trial's intent issue); [p. 533](https://scc-csc.lexum.com/scc-csc/scc-csc/en/1919/1/document.do#page=46); [p. 536](https://scc-csc.lexum.com/scc-csc/scc-csc/en/1919/1/document.do#page=49). [Reproduced full-text reasons](https://hyperlaw.ca/cases/2001-scc-78), paras 17–23 and 82–83.
+- S2 [Official SCC docket](https://www.scc-csc.ca/cases-dossiers/search-recherche/27669/).
+- S3 [SCC leave bulletin, procedural history](https://scc-csc.lexum.com/scc-csc/bulletins/en/242/1/document.do#page=13).
+
+Evidence ledger: E1 elderly resident found dead after robbery; accused charged with first-degree murder on unlawful confinement theory. E2 neighbour observed two youths departing the property, no affirmative identification documented in summarized passage. E3 recorded admission to undercover officer about involvement in robbery and death, admitted at trial. E4 accused testified he had entered after someone else apparently had broken in, found victim already dead, and had fabricated admission to impress officer. E5 only original medical testimony on cause was Crown pathologist; attributed death to multiple contributing factors, acknowledged prior medical conditions might accelerate the process; no single isolated factor identified. E6 murder intent and culpable homicide causation are distinct questions; under then s.229(a)(ii), intentional bodily harm known likely to cause death with recklessness as to whether death ensues may establish murder; the Crown bears proof beyond reasonable doubt. For second-degree murder, contribution more than trivial/insignificant was the historical causation threshold; special first-degree theory under s.231(5) required a higher participation threshold. Do not teach current undercover-confession doctrine retroactively. E7 original result: jury second-degree murder, sentence life imprisonment with parole eligibility after ten years (eligibility is not actual release); provincial and final federal appeals dismissed. SCC issue concerned causation, not a fresh jury decision.
+
+## Six decisions and feedback
+
+1. Opening (E1): distinguish proving robbery from proving identity, causation and requisite intent. Reward identifying elements rather than equating a death during robbery with murder.
+2. Witness (E2): distinguish corroborative observations from identifying testimony. Credit testing the scope of the observation and pursuing independent evidence. No invented identification.
+3. Admission (E3–E4): reveal recorded admission and contradictory trial explanation; weigh reliability against corroboration. Credit evaluating both accounts; reject automatic certainty from recorded admission or automatic exclusion merely because he later recanted. Do not invent exact words, recording, physical evidence, police operation details.
+4. Medical testimony (E5): does prosecution have to prove a single cause? Credit significant factual contribution despite possibly contributing medical conditions, without asserting pathologist identifies perpetrator or establishes intent.
+5. Intent and charge (E6): distinguish causation, intent and degree; focus on evidence supporting intentional harm known likely to cause death and disregard of consequences; mere foreseeability, robbery or a tragic result alone cannot establish murder. Credit careful alternative analysis if doubt remains. Do not conflate degrees; first-degree theory is not an automatic finding.
+6. Closing: synthesize E1–E6 without overstatement, invite conviction only if jury finds all necessary elements beyond reasonable doubt; credit fair concessions and evidence-supported argument. Do not demand particular verdict to earn points.
+
+Defence alternate: assess limits of identification, credibility of admission, scope of medical opinion, intent and degree, not fabricated exoneration. Same core record and historical verdict for all paths. Scoring 0–2 each; no points for recognition or guessing. Use plain English in Casual and more credible alternatives in Challenger. No new evidence generated from user answers; optional hint and short flexible responses.
+
+## Recognition challenge
+
+When invoked (one attempt), show seven title-only alternatives in a stable shuffled order: R. v. White; R. v. Grandinetti; R. v. Griffin; R. v. Nette; R. v. Mack; R. v. Biniaris; R. v. Harbottle. Real reported murder prosecutions; no outcomes, descriptions, dates or citation labels in the options. Some share admission/credibility/causation issues; they are not asserted to be the same fact pattern. These are working alternatives, not a future case catalogue. Verification: [White](https://ca.vlex.com/vid/r-v-white-d-681416789), [Grandinetti](https://scc-csc.lexum.com/scc-csc/scc-csc/en/2204/1/document.do#page=1), [Griffin](https://scc-csc.lexum.com/scc-csc/scc-csc/en/7792/1/document.do#page=1), [Mack](https://scc-csc.lexum.com/scc-csc/scc-csc/en/14355/1/document.do#page=1), [Biniaris](https://decisions.scc-csc.ca/scc-csc/scc-csc/fr/1777/1/document.do#page=2), [Harbottle](https://ca.vlex.com/vid/r-v-harbottle-j-680946749). Correct: recognition success, progressive verified historical epilogue, partial score explicitly only for completed decisions. Incorrect: no penalty, no confirmation of correct title, resume current beat with unchanged evidence/score, disable recognition. 
+
+## Fixed reveal sequence
+
+1. Actual verdict: guilty of second-degree murder (not the original first-degree charge).
+2. Name reveal: Daniel Matthew Nette, real victim identified only respectfully and with source/clearance considerations.
+3. First appeal dismissed in 1999; last appeal dismissed in 2001.
+4. Explain why multiple contributing factors need not defeat legal causation; distinguish second-degree test and special first-degree participation test. No purported insight into jury deliberations.
+5. Personal completion/recognition feedback, optional sourced reading, next case or replay. Actual verdict and score are independent. No public release without rights, privacy and legal review.
+
