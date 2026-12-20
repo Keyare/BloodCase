@@ -39,7 +39,7 @@
     {
       "id": "D1",
       "title": "What the investigation establishes",
-      "story": "The investigation has given you several lines of evidence. Some come from people who knew Evan; others can be independently checked. Which should carry the most weight at this stage?",
+      "story": "The investigation has given you several lines of evidence. Some come from people who knew Evan; others can be independently checked.",
       "roles": {
         "prosecution": {
           "objective": "Decide what the investigation can establish most securely.",
@@ -62,7 +62,8 @@
               "text": "Emphasize the separate CCTV sighting of Evan with a suitcase alongside the discovery.",
               "feedback": "Useful circumstantial evidence. No exact suitcase match is established; the successful tip is stronger corroboration."
             }
-          ]
+          ],
+          "prompt": "Which evidence should carry the most weight for the prosecutor at this stage?"
         },
         "defence": {
           "objective": "Place the investigation's findings in their proper scope.",
@@ -85,7 +86,8 @@
               "text": "Concede the connections; challenge what they establish about causation.",
               "feedback": "Concede reliable connections; test the unsettled question of causation."
             }
-          ]
+          ],
+          "prompt": "Which evidence should carry the most weight for the defence lawyer at this stage?"
         }
       },
       "next": "Continue"
@@ -128,7 +130,8 @@
               "text": "Preserve the medical possibilities and reserve the causation inference until the rest of the evidence is heard.",
               "feedback": "The exact mechanism need not be proved, but unlawful causation must be. So far, the meeting and recovery do not settle it."
             }
-          ]
+          ],
+          "prompt": "As the prosecutor, how should you respond to the medical uncertainty?"
         },
         "defence": {
           "objective": "Challenge the prosecution's explanation of death without overstating the science.",
@@ -151,7 +154,8 @@
               "text": "Emphasize the pathologist's inability to identify a cause of death.",
               "feedback": "A valuable limit, but it is more persuasive to connect it to an evidence-supported alternative. The jury may assess circumstantial proof too."
             }
-          ]
+          ],
+          "prompt": "As the defence lawyer, how should you respond to the medical uncertainty?"
         }
       },
       "next": "Continue"
@@ -171,7 +175,7 @@
     {
       "id": "D3",
       "title": "Words that sound incriminating",
-      "story": "Evan has said he bears fault, offered a confession, described uncertainty about the death, and written to his father denying advance planning. What should your side make of his words and the officers' account?",
+      "story": "Evan has said he bears fault, offered a confession, described uncertainty about the death, and written to his father denying advance planning.",
       "roles": {
         "prosecution": {
           "objective": "Establish what the interview words and reported conduct can legitimately support.",
@@ -194,7 +198,8 @@
               "text": "Explain that the denial of advance planning doesn't rule out second-degree murder.",
               "feedback": "Legally relevant, but it does not itself establish unlawful causation or the required intent."
             }
-          ]
+          ],
+          "prompt": "As the prosecutor, what should you make of his words and the officers' account?"
         },
         "defence": {
           "objective": "Contest the inference that Evan confessed to murder.",
@@ -217,7 +222,8 @@
               "text": "Argue the letter's denial of planning does not establish what happened or what Evan intended that day.",
               "feedback": "A valid limit on one statement. Unplanned killing can still amount to second-degree murder, and the other remarks need their own interpretation."
             }
-          ]
+          ],
+          "prompt": "As the defence lawyer, what should you make of his words and the officers' account?"
         }
       },
       "next": "Continue"
@@ -243,7 +249,7 @@
     {
       "id": "D4",
       "title": "Half a conversation",
-      "story": "You have Sam's earlier conversations, the recovered body and the uncertain fragment of a phone call. Should jurors hear his account of the call at all? Admitting it would let them consider the testimony; it would not mean the judge has accepted it as true.",
+      "story": "You have Sam's earlier conversations, the recovered body and the uncertain fragment of a phone call. Admitting the testimony would let jurors consider it; it would not mean the judge has accepted it as true.",
       "roles": {
         "prosecution": {
           "objective": "Give the judge a sound reason to admit this evidence without overstating it.",
@@ -266,7 +272,8 @@
               "text": "Use the wider context to argue relevance, with a caution to jurors.",
               "feedback": "Context may make the fragment relevant without settling its meaning."
             }
-          ]
+          ],
+          "prompt": "As the prosecutor, what position should you take on whether jurors hear Sam's account of the call?"
         },
         "defence": {
           "objective": "Prevent ambiguous language being treated as an established confession.",
@@ -289,7 +296,8 @@
               "text": "Request an instruction warning the jury that the fragment is not a verbatim recording.",
               "feedback": "Sensible safeguard if admitted, but it leaves the initial admissibility objection unexplored."
             }
-          ]
+          ],
+          "prompt": "As the defence lawyer, what position should you take on whether jurors hear Sam's account of the call?"
         }
       },
       "next": "Continue"
@@ -309,7 +317,7 @@
     {
       "id": "D5",
       "title": "A guilty plea, but not to murder",
-      "story": "Evan has acknowledged the separate offence and his presence. The homicide charge is still contested. How will you use what is now agreed, without assuming what remains disputed?",
+      "story": "Evan has acknowledged the separate offence and his presence. The homicide charge is still contested.",
       "roles": {
         "prosecution": {
           "objective": "Use the concession without allowing it to substitute for proof of murder.",
@@ -332,7 +340,8 @@
               "text": "Use the plea to establish what conduct Evan accepts, without drawing any further inference from it.",
               "feedback": "Legally careful, but leaves the Crown's argument about how that conduct relates to the competing explanations undeveloped."
             }
-          ]
+          ],
+          "prompt": "As the prosecutor, how will you use what is now agreed without assuming what remains disputed?"
         },
         "defence": {
           "objective": "Preserve the concession while challenging the homicide inference.",
@@ -355,7 +364,8 @@
               "text": "Argue the admitted conduct is compatible with a non-homicidal death.",
               "feedback": "You accept the conceded conduct without treating it as proof of murder."
             }
-          ]
+          ],
+          "prompt": "As the defence lawyer, how will you use what is now agreed without assuming what remains disputed?"
         }
       },
       "next": "Continue"
@@ -369,7 +379,7 @@
     {
       "id": "D6",
       "title": "Close the case",
-      "story": "**Your closing argument**\n\nFor murder, jurors must find unlawful causation AND murder intent, both beyond reasonable doubt. If an unlawful act caused Mina's death, bodily harm was objectively foreseeable and murder intent is not proved, manslaughter may apply. Without unlawful causation, neither homicide verdict is justified.\n\nAddress the other side's case as well as your own. This is your last chance to make your argument.",
+      "story": "**Your closing argument**\n\nFor murder, jurors must find unlawful causation AND murder intent, both beyond reasonable doubt. If an unlawful act caused Mina's death, bodily harm was objectively foreseeable and murder intent is not proved, manslaughter may apply. Without unlawful causation, neither homicide verdict is justified.",
       "roles": {
         "prosecution": {
           "objective": "Make the most persuasive legally complete case for murder on this record.",
@@ -392,7 +402,8 @@
               "text": "Even if the jury doubts Sam's account, Evan's police interview and letter remain relevant. The pathology does not rule out the Crown's explanation; focus on that evidence.",
               "feedback": "A sensible alternative emphasis, but these still require a full argument about cause and intent."
             }
-          ]
+          ],
+          "prompt": "As the prosecutor, what closing argument will you make to address both sides' evidence?"
         },
         "defence": {
           "objective": "Make the strongest legally complete argument against conviction for murder.",
@@ -415,7 +426,8 @@
               "text": "Even if the jury finds unlawful causation, challenge whether the remarks or conduct establish either form of murder intent beyond reasonable doubt.",
               "feedback": "A legitimate conditional challenge to murder intent. It does not address your primary causation argument. Manslaughter requires its own elements."
             }
-          ]
+          ],
+          "prompt": "As the defence lawyer, what closing argument will you make to address both sides' evidence?"
         }
       },
       "next": "Continue"
