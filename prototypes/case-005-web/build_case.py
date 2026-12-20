@@ -11,7 +11,7 @@ for heading,block in zip(sections[1::2],sections[2::2]):
     id='H1' if heading.startswith('Case intake — H1') else 'FILE' if heading.startswith('The case file') else heading.split(' — ')[0]
     title='The Missing Hours' if id=='H1' else 'The case file' if id=='FILE' else heading.split(' — ',1)[1]
     player=block.split('PLAYER:\n',1)[1]
-    story=re.split(r'(?m)^(?:CROWN \| Objective:|\[|\*[^*])',player,1)[0].strip()
+    story=re.split(r'(?m)^(?:CROWN \| (?:Prompt|Objective):|\[|\*[^*])',player,1)[0].strip()
     if id=='H1':
         story=story.replace('**The Missing Hours** 🇨🇦\n\n','').replace('British Columbia, September 2016.\n\n','',1)
     scene={'id':id,'title':title,'story':story}
@@ -20,9 +20,11 @@ for heading,block in zip(sections[1::2],sections[2::2]):
         for side in ('CROWN','DEFENCE'):
             part=player.split(side+' | Objective: ',1)[1]
             objective=part.splitlines()[0]
+            prompt=re.search(r'(?m)^'+side+r' \| Prompt: (.+)$',player)
+            assert prompt,(id,side,'role-specific prompt missing')
             choices=re.findall(r'(?m)^- ([ABC]) \(([012])\) (.*?) \*\*Feedback:\*\* (.+)$',part)[:3]
             assert len(choices)==3,(id,side,choices)
-            scene['roles']['prosecution' if side=='CROWN' else 'defence']={'objective':objective,'options':[{'letter':a,'points':int(b),'text':c,'feedback':d} for a,b,c,d in choices]}
+            scene['roles']['prosecution' if side=='CROWN' else 'defence']={'objective':objective,'prompt':prompt.group(1),'options':[{'letter':a,'points':int(b),'text':c,'feedback':d} for a,b,c,d in choices]}
         scene['next']='Continue'
     elif id=='H3': scene['next']='Choose your role'
     elif id=='E5': scene['next']='Play again'
