@@ -423,8 +423,6 @@ The jury sends a question: what does bodily harm mean for murder and manslaughte
 
 After consulting counsel, the judge repeats the statutory definition: harm affecting health or comfort, more than fleeting or trivial. Same definition for both offences; different required state of mind.
 
-Optional reflection: Which argument would you find most persuasive?
-
 [Reveal the historical verdict]
 
 ### E2 — The verdict
@@ -467,7 +465,7 @@ This case was **R. v. Schneider (2022 SCC 34)**, involving the death of Japanese
 
 [Read the Supreme Court judgment] [Read both parties' written submissions] [Case docket] [Next case]
 
-*Runner: on an unfinished recognition route, replace the total with “Recognition route — completed decisions only”; no full-case credit. J ¶¶23–33, 80–89 and dissent; AF ¶¶1, 21, 34–35, 41; D final docket. Do not portray legal rulings as independently resolving unestablished medical facts. E1 uses response as documented, not verbatim jury note; no score for optional reflection.*
+*Runner: on an unfinished recognition route, replace the total with “Recognition route — completed decisions only”; no full-case credit. J ¶¶23–33, 80–89 and dissent; AF ¶¶1, 21, 34–35, 41; D final docket. Do not portray legal rulings as independently resolving unestablished medical facts. E1 uses response as documented, not verbatim jury note; role choice occurs only at the intake; the verdict screen advances directly to the historical verdict.*
 
 ## Recognition — author-only
 
@@ -531,3 +529,6 @@ This is a NEW story candidate, not a clearance inherited from Rev2 or Rev3. Prev
 ## Revision 4 review results — 20 December 2026 (author-only)
 
 Researcher verified the added human context against the judgment, factums and contemporary official releases. Audience reviewer passed the narrative: documented arcs for Mina, Alex and Sam now develop before evidence decisions. Gameplay designer passed evidence-before-choice and confirmed the 36 existing scored alternatives and scoring; the player sees the chosen objective. Independent cold reader flagged timing of the call and listening conditions; director fixed the sequence using J ¶¶12–17 and AF ¶¶45–52, glossed preliminary inquiry, and retained listening/stress/alcohol conditions as subsequent jury testimony (J ¶20), not retroactively as sworn evidence in the earlier admissibility hearing. Independent legal reviewer found no blocking issue in elements, competing theories or historical posture; director added Sam’s attributed impression, corrected the identification date to September 30 using contemporaneous police-spokesperson reporting, separated it from the February charge announcement, and clarified footage timing. No actual replay, production clearance, professional legal clearance, or image licensing approval inferred.
+
+
+**Owner playtest correction (browser prototype):** Remove the post-trial side-preference reflection at E1. Role selection is made once after briefing page 3; the historical verdict is the next action on E1. Round neutral grey/white buttons; header reads Vancouver, British Columbia 🇨🇦, with the flag at the far right. No change to any scored choice or historical outcome.
