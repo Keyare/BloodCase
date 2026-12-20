@@ -2,6 +2,21 @@
 
 Recorded 20 December 2026. This supplements, rather than silently replacing, the initial GDD. No implementation, spending or public release authorized.
 
+## Story arc planning — start with the audience
+
+Owner direction: keep the Edison Research motivations prominently in front of the case author throughout planning. Every new case's internal story-arc outline must begin with the following audience lens, before its narrative sequence, investigative reveals or legal choices are planned.
+
+| Audience motivation | True-crime podcast listeners | Story-arc planning question |
+| --- | ---: | --- |
+| Solving mysteries | 50% | What question will the player want to answer, and what evidence allows them to form and revise a theory? |
+| Suspense and excitement | 50% | Which genuine uncertainty, contradiction or discovery sustains anticipation and changes the player's understanding? |
+| Criminal psychology | 49% | What documented motivations, behavior or human context help explain the case, without inventing thoughts, diagnoses or intentions? |
+| Forensic science | 48% | Which verified scientific or physical evidence matters, how was it interpreted, and what are its limitations? |
+
+Source: Edison Research/SSRS, [2024 True Crime Consumer Report](https://ssrs.com/insights/the-true-crime-consumer-report/). These overlapping self-reported motivations are not scoring weights, quotas, or a requirement that every case contain all four equally.
+
+For each case outline, identify the primary audience hook and document how each applicable motivation appears in the actual arc: opening question, meaningful reveals, player interpretation or choice, and historical outcome. Record a motivation as not applicable where the verified case does not support it; do not manufacture details to fill a category. During editorial review, return to this same lens and ask whether the case delivers the promised rewards through its story rather than merely listing interesting facts. This is an internal authoring requirement, not mandatory player-facing text or an additional quiz.
+
 ## Audience and progression
 
 - Focus on true-crime enthusiasts, not professional lawyer training. The first case functions as welcoming onboarding; subsequent Casual cases need plausible competing answers. Offer an optional Challenger difficulty with less guidance, not mandatory legal jargon.
@@ -20,6 +35,27 @@ Recorded 20 December 2026. This supplements, rather than silently replacing, the
 - Display an appropriate country or national flag in the top-right of each case, with the exact legal jurisdiction named in text for clarity and accessibility. A flag locates a case; it does not determine the applicable law.
 - Use regional case collection terminology: Great Britain is not a sovereign country; do not equate Great Britain with the United Kingdom. Keep England and Wales, Scotland, and Northern Ireland as distinct legal jurisdictions, and the Republic of Ireland distinct from Northern Ireland. Provide a Scottish collection and explore Irish collections (Republic of Ireland and Northern Ireland, separately identified); owner expressed interest. Distinguish geographic regional grouping from legal jurisdiction, including historical law. This refines the proposed regional roadmap without committing to release order or scope beyond Canada first.
 - A free, complete introductory case is a proposed way to demonstrate the product before subscription.
+
+## Audience motivation, pacing and case duration
+
+Owner approved the following design direction: keep individual cases relatively short while making them feel like complete true-crime stories, not quizzes. Bloodcase should offer the participation that documentaries and podcasts cannot, rather than trying to replicate their running times.
+
+- Audience research: the 2024 Edison Research/SSRS [True Crime Consumer Report](https://ssrs.com/insights/the-true-crime-consumer-report/) found that US true-crime podcast listeners reported enjoying solving mysteries (50%), suspense/excitement (50%), criminal psychology (49%) and forensic science (48%). Psychological [research on true-crime fascination](https://bpspsychub.onlinelibrary.wiley.com/doi/10.1111/bjop.70038) also identifies morbid curiosity, defensive vigilance and excitement. A [2018 podcast audience study](https://www.tandfonline.com/doi/abs/10.1080/19376529.2017.1370714) identified entertainment, convenience and relief from boredom as prominent motivations. These are findings about media audiences, not validated predictions of Bloodcase player behavior.
+- Six desired player rewards: curiosity (unusual and unexpected verified facts); discovery (progressive evidence reveals); intellectual satisfaction (drawing sound conclusions); suspense (learning whether an argument holds up); moral satisfaction (understanding whether justice was served); and emotional impact (discovering what happened to the real people involved).
+- Duration should follow engagement, not be its objective. A case needs enough narrative space for players to care about the people involved, form theories before their resolution, and reconsider earlier information in light of a credible surprise. Do not pad a case, compress significant context merely to meet a timer, or mistake reading length for depth.
+- Keep 10–15 minutes as the standard case target. Proposed flexible duration categories:
+
+  | Case type | Estimated play time |
+  | --- | --- |
+  | Quick | 5–10 minutes |
+  | Standard | 10–15 minutes |
+  | Complex | 20–30 minutes |
+  | Exceptional | 30–45 minutes |
+
+  These are design hypotheses, not enforced time limits or production quotas. Let the real case's quality, complexity and narrative opportunities determine its length. Clearly indicate unusually long cases before play.
+- Offer optional deeper evidence, investigative history and epilogue detail without requiring additional reading for a valid legal decision or score. The main story and legal experience must remain coherent and complete without opening every optional panel.
+- Design for short, repeatable sessions and voluntary binge play: four satisfying fifteen-minute cases are preferable to an artificially extended hour-long case. This supports habitual play, the proposed Facebook distribution channel and a subscription with a growing case library; none of those commercial assumptions are proven.
+- Validate pacing in playtests: measure satisfaction, perceived completeness, meaningful participation, completion and voluntary continuation to another case across case lengths. Check whether players have time to form and revise theories, care about the outcome, and remember surprising discoveries. Do not optimize simply for time spent or pressure players to continue.
 
 ## True-crime detail and tone
 
