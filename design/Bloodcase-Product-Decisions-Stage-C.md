@@ -167,3 +167,5 @@ Consider authentic, properly cleared case photographs in the briefing and replay
 - Owner correction: the arrow silhouettes are rounded and contain Back/Forward labels (12px), with 96 × 44px touch targets, 86 × 37px visible silhouettes and an 8px gap below the main action. Browser QA verified placement and working previous-page navigation; no reset or state changes.
 
 - Owner refinement: reduce the arrow silhouettes while retaining the same 12px labels and an adequate touch target. Verified the rendered dimensions in the browser.
+
+- Every scored question and closing submission must name the player's selected role in its own wording (e.g., “How should a defence lawyer use…?” versus “How should a prosecutor use…?”), not merely in a role badge or objective. Keep shared evidence and pre-role briefing neutral. Author distinct role prompts without revealing the best answer; review both renderings. Cases 005–008 now have 48 role-specific prompts across 24 decisions, preserving all evidence, choices, feedback, scores and outcomes. Automated tests cover each prompt; browser QA verified the specific Case 006 question for both sides.
