@@ -32,4 +32,7 @@ L.markRecognition(recognitions,L.newSession('006'),true);
 assert.deepEqual(L.recognitionStats(recognitions),{correct:1,attempts:2,memoryCorrect:0});
 L.markRecognition(recognitions,L.newSession('005',{replay:true}),true);
 assert.deepEqual(L.recognitionStats(recognitions),{correct:1,attempts:2,memoryCorrect:1});
-console.log('PASS: no-repeat random cycle, recognition-only versus full trial, idempotent completion, replay cycle, new releases, legacy progress migration, separate recognition and replay tallies.');
+const beforeReset=L.newLibrary();beforeReset.active=L.newSession('006',{page:6,replay:true,attempted:true});L.markRecognition(beforeReset,beforeReset.active,true);L.markRevealed(beforeReset,beforeReset.active);
+const reset=L.resetPlaytest(beforeReset,ids,'test-reset');assert.equal(reset.caseId,'006');assert.equal(reset.library.active,null);assert.deepEqual(reset.library.records,{});assert.deepEqual(reset.library.replaySeen,[]);assert.equal(L.resetPlaytest(reset.library,ids,'test-reset'),null);
+const afterResetSession=L.newSession(reset.caseId);L.markRecognition(reset.library,afterResetSession,true);assert.equal(L.recognitionStats(reset.library).correct,1);assert.equal(L.resetPlaytest(reset.library,ids,'test-reset'),null);
+console.log('PASS: no-repeat random cycle, recognition-only versus full trial, idempotent completion, replay cycle, new releases, legacy progress migration, separate recognition and replay tallies, one-time owner playtest reset.');
