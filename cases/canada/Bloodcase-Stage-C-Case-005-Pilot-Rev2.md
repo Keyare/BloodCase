@@ -30,15 +30,15 @@ What happened between Mina's last known activities and that missed appointment?
 
 PLAYER:
 
-Police check Mina's last card purchases and find surveillance images showing her with an unidentified man. On September 27, they publish his picture.
+Police trace Mina's last credit-card purchases on September 8 to downtown Vancouver. Surveillance footage shows her and an unidentified man walking and making purchases in the area. One video filmed near Seymour and Hastings streets shows them together that afternoon. On September 27, police release two still images from that video and ask the public to identify the man.
 
-A woman shows the photo to her father, Sam. He recognizes his brother, Alex. According to Sam, Alex ends their first call abruptly. Later, Alex tells Sam he had been dating the missing woman.
+Sam's daughter sends him a photograph from the appeal, asking whether the man is his brother, Alex. Sam recognizes him. According to Sam, Alex ends their first call abruptly. Later, Alex tells Sam he had been dating the missing woman.
 
 The search now has a name. But finding Mina is still the priority.
 
 [Continue]
 
-*AF ¶22; J ¶¶8–11; identification and conversations attributed to Sam.*
+*AF ¶¶22, 33; J ¶¶8–11; RF ¶11; identification and conversations attributed to Sam. Contemporary reporting of the RCMP appeal confirms the street location and two surveillance stills: [Georgia Straight, 27 September 2016](https://www.straight.com/news/795511/burnaby-rcmp-seek-person-interest-search-missing-japanese-student-natsumi-kogawa). The earlier playtest phrasing left the footage location and publication mechanism vague; corrected at player request. No claim the camera was in a bank.*
 
 ### H3 — The lead that changes everything
 
