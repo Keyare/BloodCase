@@ -4,6 +4,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"
 const stateKey="bloodcase-library-v2";
 const legacyKey="bloodcase005-rev4-web-v1";
 const L=window.BloodcaseLibrary;
+const flags={CA:{src:"flags/ca.svg",alt:"Canada"}};
 let data,state,library,catalog=[],cases=[],trigger=null,storageFailed=false;
 function save(){
  if(library){library.active=state||null;try{localStorage.setItem(stateKey,JSON.stringify(library));}catch(_){storageFailed=true;}}
@@ -17,10 +18,10 @@ async function readCatalog(){
  catalog=entries;cases=loaded;
 }
 function currentIds(){return catalog.map(c=>c.caseId)}
-function startCase(id,replay=false){
+function startCase(id,replay=false,preserveAttempt=false){
  data=cases.find(c=>c.caseId===id);if(!data)throw Error("Case unavailable");
  const attempted=!replay&&Boolean(library.records[id]?.firstRecognition);
- state=L.newSession(id,{replay,attempted});
+ state=L.newSession(id,{replay,attempted:attempted||(preserveAttempt&&!!state?.attempted&&state.caseId===id)});
  library.screen="case";save();render();window.scrollTo({top:0,behavior:"auto"});
 }
 function advanceCase(){
@@ -65,7 +66,9 @@ function choiceForRole(scene){return scene.roles?.[state.role];}
 function render(){
  const s=data.scenes[state.page], isEnd=s.id.startsWith('E'), isBrief=s.id.startsWith('H');
  const mark=isBrief?'BRIEFING '+s.id.slice(1)+' OF 3':isEnd?'HISTORICAL OUTCOME':/^D[1-6]$/.test(s.id)?'DECISION '+s.id.slice(1)+' OF 6':s.id==='FILE'?'CASE FILE':'THE TRIAL';
- $('case-label').textContent='CASE '+data.caseId+' · CASUAL';$('location').textContent=data.location;$('flag').textContent=data.flag||'🇨🇦';$('flag').hidden=false;$('progress').hidden=false;$('restart').hidden=false;
+ $('case-label').textContent='CASE '+data.caseId+' · CASUAL';$('location').textContent=data.location;
+ const flag=flags[data.countryCode],flagImg=$('flag');flagImg.hidden=!flag;if(flag){flagImg.src=flag.src;flagImg.alt=flag.alt;}else{flagImg.removeAttribute('src');flagImg.alt='';}
+ $('progress').hidden=false;$('restart').hidden=false;
  document.title='Bloodcase — '+data.title;
  $('role-badge').textContent=state.role?state.role.toUpperCase():'';
  $('progress-bar').style.width=((state.page+1)/data.scenes.length*100)+'%';
@@ -79,7 +82,8 @@ function render(){
  }
  // The illustration is generic, not evidence.
  const art=(s.id==='H1'||s.id==='H2')&&data.artwork?'<figure class="artwork"><img src="'+esc(data.artwork)+'" alt="Original illustrative artwork, not an actual person or case exhibit" onerror="this.parentElement.hidden=true"><figcaption>Illustrative artwork · not evidence</figcaption></figure>':'';
- $('game').innerHTML='<div class="eyebrow">'+esc(mark)+'</div><h1>'+esc(s.title)+'</h1>'+art+'<div class="story">'+storyHtml(story)+'</div><div id="actions"></div>'+(storageFailed?'<p class="notice">This browser could not save progress locally.</p>':'');
+ const dateLine=s.id==='H1'&&data.briefingDate?'<p class="briefing-date"><strong>'+esc(data.briefingDate)+': '+esc(data.location)+'</strong></p>':'';
+ $('game').innerHTML='<div class="eyebrow">'+esc(mark)+'</div><h1>'+esc(s.title)+'</h1>'+art+dateLine+'<div class="story">'+storyHtml(story)+'</div><div id="actions"></div>'+(storageFailed?'<p class="notice">This browser could not save progress locally.</p>':'');
  $('game').querySelectorAll('[data-detail]').forEach(a=>a.addEventListener('click',ev=>{ev.preventDefault();trigger=a;showDetail(a.dataset.detail);}));
  if(s.id==='H3'){
   const p=document.createElement('div');p.className='role-picker';$('actions').append(p);
@@ -121,7 +125,22 @@ function recognition(){
  trigger=$('recognize');
  if(!state.recognitionOrder){state.recognitionOrder=[...data.recognition];for(let i=state.recognitionOrder.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[state.recognitionOrder[i],state.recognitionOrder[j]]=[state.recognitionOrder[j],state.recognitionOrder[i]]}save();}
  openDialog('Recognize the case?','RECOGNITION CHALLENGE','<p>Choose the real case. You have one guess.</p><div id="recognition-options" class="choices"></div>');
- state.recognitionOrder.forEach(name=>button(name,()=>{state.attempted=true;state.recognized=name===data.correct;L.markRecognition(library,state,state.recognized);save();if(state.recognized){$('detail-dialog').close();setPage(data.scenes.findIndex(s=>s.id==='E1'));}else{$('detail-title').textContent='Not this case';$('detail-body').innerHTML='<p>Your legal score is unchanged. Continue where you left off.</p>';button('Return to case',()=>{$('detail-dialog').close();$('recognize').hidden=true;},'primary',$('detail-body'));}},'role-choice',$('recognition-options')));
+ state.recognitionOrder.forEach(name=>button(name,()=>{
+  if(state.attempted)return;
+  state.attempted=true;
+  state.recognized=name===data.correct;
+  const replay=state.replay||Boolean(library.records[data.caseId]?.revealedAt);
+  L.markRecognition(library,state,state.recognized);
+  if(state.recognized){
+   state.page=data.scenes.findIndex(s=>s.id==='E1');save();render();window.scrollTo({top:0,behavior:'instant'});
+  }else{save();$('recognize').hidden=true;}
+  const stats=L.recognitionStats(library);
+  const tally=replay?'Replay memory score: '+stats.memoryCorrect+' correct replay '+(stats.memoryCorrect===1?'guess':'guesses')+'.':'Recognition score: '+stats.correct+'/10 distinct cases recognized.';
+  $('detail-title').textContent=state.recognized?'Correct!':'Incorrect';
+  $('dialog-type').textContent='RECOGNITION RESULT';
+  $('detail-body').innerHTML='<div role="status"><p>'+(state.recognized?(replay?'You remembered the case. Your replay memory score increases by one.':'You recognized the case. One point added to your recognition score.'):'That is not this case. No recognition point was awarded.')+'</p><p class="recognition-tally"><strong>'+esc(tally)+'</strong></p><p class="notice">Legal points: '+score()+' earned from '+Object.keys(state.answers).length+'/6 decisions (unchanged).</p></div>';
+  button(state.recognized?'Continue to the historical outcome':'Return to case',()=>$('detail-dialog').close(),'primary',$('detail-body'));
+ },'role-choice',$('recognition-options')));
 }
 $('close-dialog').addEventListener('click',()=>$('detail-dialog').close());
 $('detail-dialog').addEventListener('click',e=>{if(e.target===$('detail-dialog')){const r=e.target.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)e.target.close()}});
@@ -129,7 +148,13 @@ $('detail-dialog').addEventListener('close',()=>{if(state?.attempted)$('recogniz
 $('recognize').addEventListener('click',recognition);
 $('restart').addEventListener('click',()=>{
  if(!state||!data)return;
- if(confirm('Restart this case from the beginning? Current decisions will be cleared, but your case history will remain.'))startCase(data.caseId,state.replay||Boolean(library.records[data.caseId]?.revealedAt));
+ trigger=$('restart');
+ openDialog('Restart this case?','RESTART CASE','<p>Start again from the first briefing. Your current trial decisions will be cleared, but your completed-case history and recognition scores will stay saved.</p><div id="restart-options" class="role-picker"></div>');
+ button('Restart case',()=>{
+  const id=data.caseId,revealed=Boolean(library.records[id]?.revealedAt),replay=state.replay||revealed,preserveAttempt=state.replay||!revealed;
+  $('detail-dialog').close();startCase(id,replay,preserveAttempt);
+ },'primary',$('restart-options'));
+ button('Keep playing',()=>$('detail-dialog').close(),'role-choice',$('restart-options'));
 });
 async function init(){
  await readCatalog();
