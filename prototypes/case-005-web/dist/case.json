@@ -423,7 +423,7 @@
     {
       "id": "E1",
       "title": "Waiting for a verdict",
-      "story": "The jury sends a question: what does bodily harm mean for murder and manslaughter?\n\nAfter consulting counsel, the judge repeats the statutory definition: harm affecting health or comfort, more than fleeting or trivial. Same definition for both offences; different required state of mind.\n\nOptional reflection: Which argument would you find most persuasive?",
+      "story": "The jury sends a question: what does bodily harm mean for murder and manslaughter?\n\nAfter consulting counsel, the judge repeats the statutory definition: harm affecting health or comfort, more than fleeting or trivial. Same definition for both offences; different required state of mind.",
       "next": "Reveal the historical verdict"
     },
     {
