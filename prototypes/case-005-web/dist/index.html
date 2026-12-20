@@ -7,7 +7,7 @@
 <meta name="description" content="Private Bloodcase case-library playtest">
 <title>Bloodcase</title>
 <script src="theme.js?v=5"></script>
-<link rel="stylesheet" href="style.css?v=8">
+<link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 <div class="shell">
@@ -17,11 +17,11 @@
  <div class="header-tools"><span id="role-badge" class="role-label"></span><button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to light mode">Light mode</button></div>
 </header>
 <div id="progress" class="progress" aria-label="Case progress"><div id="progress-bar"></div></div>
-<nav class="case-nav" id="case-nav" aria-label="Review viewed case pages" hidden><button type="button" id="back-page" class="review-control" disabled>Back</button><button type="button" id="forward-page" class="review-control" disabled>Forward</button></nav>
 <main id="game" aria-live="polite">
  <div class="loading">Opening case file…</div>
 </main>
 <footer><button class="subtle" id="recognize">I recognize this case</button><button class="subtle" id="restart">Restart case</button></footer>
+<nav class="case-nav" id="case-nav" aria-label="Review viewed case pages" hidden><button type="button" id="back-page" class="review-control" aria-label="Back" title="Back" disabled><span aria-hidden="true">←</span></button><button type="button" id="forward-page" class="review-control" aria-label="Forward" title="Forward" disabled><span aria-hidden="true">→</span></button></nav>
 </div>
 <dialog id="detail-dialog" aria-labelledby="detail-title"><div class="dialog-top"><span class="eyebrow" id="dialog-type">CASE DETAIL</span><button class="close" id="close-dialog" aria-label="Close detail">×</button></div><h2 id="detail-title"></h2><div id="detail-body"></div></dialog>
 <noscript>This browser prototype needs JavaScript to play.</noscript>
