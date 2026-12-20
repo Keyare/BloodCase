@@ -7,31 +7,31 @@
     {
       "id": "H1",
       "title": "The uncertain estimate",
-      "story": "Mira is twelve, a Grade 7 pupil at the Royal Canadian Air Force station where her family lives. On June 9 she hopes to go swimming after supper, but needs an adult to accompany her. Instead, she washes the dishes and goes to the school grounds to help at a Brownie meeting.\n\nAlex, her fourteen-year-old classmate, lives on the station too. His mother has asked him to come home that evening to look after his younger siblings.\n\nA leader of the Brownie group remembers Mira talking to Alex at school. Another remembers them leaving together. Later, a schoolmate sees them sharing Alex's bicycle.",
+      "story": "Elaine is twelve, a Grade 7 pupil at the Royal Canadian Air Force station where her family lives. On June 9 she hopes to go swimming after supper, but needs an adult to accompany her. Instead, she washes the dishes and goes to the school grounds to help at a Brownie meeting.\n\nPeter, her fourteen-year-old classmate, lives on the station too. His mother has asked him to come home that evening to look after his younger siblings.\n\nA leader of the Brownie group remembers Elaine talking to Peter at school. Another remembers them leaving together. Later, a schoolmate sees them sharing Peter's bicycle.",
       "next": "Follow the investigation"
     },
     {
       "id": "H2",
       "title": "The missing schoolgirl",
-      "story": "That evening, Mira's father reports her missing.\n\nPeople search for her. Two days later, a search party discovers her body in a wooded area near the air force station. The investigation establishes that she has been killed.\n\nThe police question people who remember seeing her, including other children. Alex acknowledges that he gave Mira a ride but tells investigators he left her unharmed. They must determine whether his account is consistent with the evidence.\n\nOn June 13, the authorities charge Alex with murder.",
+      "story": "That evening, Elaine's father reports her missing.\n\nPeople search for her. Two days later, a search party discovers her body in a wooded area near the air force station. The investigation establishes that she has been killed.\n\nThe police question people who remember seeing her, including other children. Peter acknowledges that he gave Elaine a ride but tells investigators he left her unharmed. They must determine whether his account is consistent with the evidence.\n\nOn June 13, the authorities charge Peter with murder.",
       "next": "Open the initial briefing"
     },
     {
       "id": "H3",
       "title": "A trial for an adult",
-      "story": "Alex is fourteen. Although he is initially dealt with under the law for juveniles, a court orders that he be tried as an adult. His challenge to that decision fails.\n\nHe remains in custody. The murder trial is set for September 1959 in Goderich. A [grand jury](#evidence-grandjury) considers the indictment before the trial can proceed.\n\nThis is a capital case: under the law then in force, a murder conviction would carry a death sentence.\n\nThe prosecution says the circumstances connect Alex to Mira's death. Alex maintains that he left her alive. Nobody claims to have witnessed the killing itself.\n\nYou have the initial briefing. Which side will you represent?",
+      "story": "Peter is fourteen. Although he is initially dealt with under the law for juveniles, a court orders that he be tried as an adult. His challenge to that decision fails.\n\nHe remains in custody. The murder trial is set for September 1959 in Goderich. A [grand jury](#evidence-grandjury) considers the indictment before the trial can proceed.\n\nThis is a capital case: under the law then in force, a murder conviction would carry a death sentence.\n\nThe prosecution says the circumstances connect Peter to Elaine's death. Peter maintains that he left her alive. Nobody claims to have witnessed the killing itself.\n\nYou have the initial briefing. Which side will you represent?",
       "next": "Choose your role"
     },
     {
       "id": "FILE",
       "title": "The question of identity",
-      "story": "It is September 1959, in the court at Goderich.\n\nThe central question is whether Alex was the person who killed Mira. The Crown's case relies on what the evidence permits jurors to infer, not an eyewitness to the killing. The defence need not identify another killer.\n\nThis is a selection of the original trial evidence. The original trial also concerned an alleged sexual assault; the Crown argued that medical findings connected Alex to Mira, and the defence specialist challenged that inference. Sensitive details involving children are not reproduced, and no decision requires you to evaluate them. Later evidence remains outside your file for now.",
+      "story": "It is September 1959, in the court at Goderich.\n\nThe central question is whether Peter was the person who killed Elaine. The Crown's case relies on what the evidence permits jurors to infer, not an eyewitness to the killing. The defence need not identify another killer.\n\nThis is a selection of the original trial evidence. The original trial also concerned an alleged sexual assault; the Crown argued that medical findings connected Peter to Elaine, and the defence specialist challenged that inference. Sensitive details involving children are not reproduced, and no decision requires you to evaluate them. Later evidence remains outside your file for now.",
       "next": "Examine the first evidence"
     },
     {
       "id": "D1a",
       "title": "A bicycle ride",
-      "story": "Alex's account reaches the jury through police and other witnesses.\n\nHe says Mira asked for a ride. According to him, he took her to a nearby highway junction, where she got off his bicycle unharmed. He says he then rode back alone and saw her entering a car.\n\nThe Crown disputes that the two separated at the highway. It relies on witnesses along the road and the fact that Mira's body was discovered elsewhere. The sightings of the pair establish contact, but do not settle where they separated.",
+      "story": "Peter's account reaches the jury through police and other witnesses.\n\nHe says Elaine asked for a ride. According to him, he took her to a nearby highway junction, where she got off his bicycle unharmed. He says he then rode back alone and saw her entering a car.\n\nThe Crown disputes that the two separated at the highway. It relies on witnesses along the road and the fact that Elaine's body was discovered elsewhere. The sightings of the pair establish contact, but do not settle where they separated.",
       "next": "Decision 1"
     },
     {
@@ -45,7 +45,7 @@
             {
               "letter": "A",
               "points": 1,
-              "text": "Build the chronology from the successive eyewitnesses. Give their accounts priority over Alex’s unconfirmed car sighting.",
+              "text": "Build the chronology from the successive eyewitnesses. Give their accounts priority over Peter’s unconfirmed car sighting.",
               "feedback": "This establishes a factual starting point, but the disputed journey still needs to be tested; rejecting the car sighting does not itself prove identity."
             },
             {
@@ -91,7 +91,7 @@
     {
       "id": "D2a",
       "title": "The doctor and the clock",
-      "story": "At trial, the Crown calls the pathologist who examined Mira after her body was recovered.\n\nHe found food remaining from her supper. He assumed a stomach normally empties in about two hours. He also considered how far stiffness after death had subsided and the degree of decomposition. He acknowledges the other bodily changes alone cannot pinpoint a narrow time. Based on the stomach findings, he estimates a 45-minute window on the evening she disappeared.\n\nThat window coincided with the period when the Crown says Alex had the opportunity to kill Mira, before he was seen back at school. If digestion was slower and Mira died after Alex’s return to school, the Crown’s opportunity theory would lose its foundation. The proposed time is a deduction, not something anyone witnessed.",
+      "story": "At trial, the Crown calls the pathologist who examined Elaine after her body was recovered.\n\nHe found food remaining from her supper. He assumed a stomach normally empties in about two hours. He also considered how far stiffness after death had subsided and the degree of decomposition. He acknowledges the other bodily changes alone cannot pinpoint a narrow time. Based on the stomach findings, he estimates a 45-minute window on the evening she disappeared.\n\nThat window coincided with the period when the Crown says Peter had the opportunity to kill Elaine, before he was seen back at school. If digestion was slower and Elaine died after Peter’s return to school, the Crown’s opportunity theory would lose its foundation. The proposed time is a deduction, not something anyone witnessed.",
       "next": "Hear the second opinion"
     },
     {
@@ -157,7 +157,7 @@
     {
       "id": "D3a",
       "title": "The witnesses who saw nobody",
-      "story": "Children used the area around the station's nearby river and bridge for recreation.\n\nSeveral prosecution witnesses saw Alex and Mira on the road earlier, but other witnesses farther along the road say they did not see the two children together. Two of those children say they were looking for Alex.\n\nThe Crown argues that those missed sightings support its inference that the two did not continue as far as the highway. Other children remember Alex returning alone to the school area later that evening.\n\nBut no one testifies to seeing the two enter the wooded area where Mira was found.",
+      "story": "Children used the area around the station's nearby river and bridge for recreation.\n\nSeveral prosecution witnesses saw Peter and Elaine on the road earlier, but other witnesses farther along the road say they did not see the two children together. Two of those children say they were looking for Peter.\n\nThe Crown argues that those missed sightings support its inference that the two did not continue as far as the highway. Other children remember Peter returning alone to the school area later that evening.\n\nBut no one testifies to seeing the two enter the wooded area where Elaine was found.",
       "next": "Decision 3"
     },
     {
@@ -177,13 +177,13 @@
             {
               "letter": "B",
               "points": 1,
-              "text": "Give the witnesses looking specifically for Alex more weight than casual observers, and establish whether their recollections are mutually consistent.",
+              "text": "Give the witnesses looking specifically for Peter more weight than casual observers, and establish whether their recollections are mutually consistent.",
               "feedback": "Purposeful attention can be significant. Nevertheless, agreement between witnesses does not show they had a continuous opportunity to see him."
             },
             {
               "letter": "C",
               "points": 1,
-              "text": "Argue that the combination of non-sightings and Alex’s independent return makes the highway account less likely, acknowledging neither is decisive.",
+              "text": "Argue that the combination of non-sightings and Peter’s independent return makes the highway account less likely, acknowledging neither is decisive.",
               "feedback": "A reasonable combined inference to explore. It must still be supported by evidence of actual observation opportunities; his return alone fits either account."
             }
           ]
@@ -206,7 +206,7 @@
             {
               "letter": "C",
               "points": 1,
-              "text": "Let the Crown establish the return alone, then show that it fits Alex’s explanation of dropping Mira off just as readily as the prosecution theory.",
+              "text": "Let the Crown establish the return alone, then show that it fits Peter’s explanation of dropping Elaine off just as readily as the prosecution theory.",
               "feedback": "A useful alternative explanation; it does not resolve the Crown’s claim that witnesses should have seen the pair together farther along the road."
             }
           ]
@@ -217,7 +217,7 @@
     {
       "id": "D4a",
       "title": "A disputed detail",
-      "story": "Alex told investigators that he saw Mira entering a car at the highway junction. He recalled the car's appearance and what he thought was a yellow licence plate.\n\nPolice introduce photographs of a test car seen from the bridge. The car is difficult to distinguish in the pictures. The Crown argues that Alex could not have identified the plate colour and must have invented the story.\n\nA thirteen-year-old friend also testifies that Alex asked him to falsely say he saw Alex at the river. The friend says he initially gave that false account to police, but changed his story when he learned that Mira's body had been found. The alleged request to lie is uncorroborated. Alex does not testify at this trial; his silence cannot establish guilt.",
+      "story": "Peter told investigators that he saw Elaine entering a car at the highway junction. He recalled the car's appearance and what he thought was a yellow licence plate.\n\nPolice introduce photographs of a test car seen from the bridge. The car is difficult to distinguish in the pictures. The Crown argues that Peter could not have identified the plate colour and must have invented the story.\n\nA thirteen-year-old friend also testifies that Peter asked him to falsely say he saw Peter at the river. The friend says he initially gave that false account to police, but changed his story when he learned that Elaine's body had been found. The alleged request to lie is uncorroborated. Peter does not testify at this trial; his silence cannot establish guilt.",
       "next": "Decision 4"
     },
     {
@@ -243,7 +243,7 @@
             {
               "letter": "C",
               "points": 1,
-              "text": "Use the photographs to test whether Alex could distinguish the plate colour, as distinct from recognizing the general appearance of a car.",
+              "text": "Use the photographs to test whether Peter could distinguish the plate colour, as distinct from recognizing the general appearance of a car.",
               "feedback": "An important distinction. But the pictures themselves need to be tested for accuracy, and the friend's independent allegation of deceit still requires scrutiny."
             }
           ]
@@ -260,14 +260,14 @@
             {
               "letter": "B",
               "points": 1,
-              "text": "Assume for argument that the friend's allegation is accepted, but remind the jury that a false statement does not itself identify Mira's killer.",
+              "text": "Assume for argument that the friend's allegation is accepted, but remind the jury that a false statement does not itself identify Elaine's killer.",
               "feedback": "Correct on the burden; testing whether the alleged deception actually occurred and evaluating both disputes would strengthen this submission."
             },
             {
               "letter": "C",
               "points": 1,
               "text": "Challenge whether the photographs accurately reproduce what a person could see with the naked eye at the time in question.",
-              "feedback": "A precise and sensible challenge. It addresses the vehicle account but leaves the independent allegation from Alex's friend unanswered."
+              "feedback": "A precise and sensible challenge. It addresses the vehicle account but leaves the independent allegation from Peter's friend unanswered."
             }
           ]
         }
@@ -277,19 +277,19 @@
     {
       "id": "D5a",
       "title": "Three children tell another story",
-      "story": "The defence calls three witnesses whose accounts conflict with the Crown's theory.\n\nCaleb, thirteen, recalls standing on a rock in the river and seeing Alex and Mira cycle across the bridge toward the highway. Later, he says, Alex came back alone.\n\nEli, twelve, remembers collecting turtles near the bridge. He says he greeted the two as they cycled across, and remembers Mira smiling.\n\nOwen, sixteen, says he saw Alex alone at the bridge later that evening. This supports part of the claimed return journey. None of them saw Mira actually getting into a car.",
+      "story": "The defence calls three witnesses whose accounts conflict with the Crown's theory.\n\nCaleb, thirteen, recalls standing on a rock in the river and seeing Peter and Elaine cycle across the bridge toward the highway. Later, he says, Peter came back alone.\n\nNeil, twelve, remembers collecting turtles near the bridge. He says he greeted the two as they cycled across, and remembers Elaine smiling.\n\nOwen, sixteen, says he saw Peter alone at the bridge later that evening. This supports part of the claimed return journey. None of them saw Elaine actually getting into a car.",
       "next": "Hear the Crown’s response"
     },
     {
       "id": "D5b",
       "title": "Can those accounts be right?",
-      "story": "The prosecution challenges the supporting accounts.\n\nTwo witnesses say that people on the bridge would not have been visible from Caleb's position on the rock. Other witnesses give evidence that Eli had already left the bridge before he says he saw Alex and Mira.\n\nThese specific challenges do not themselves contradict Owen's account of seeing Alex alone. The jury must decide what the three accounts, tested separately and together, establish.\n\nThe issue is not whether childhood memories are flawless. It is whether the Crown has excluded a reasonable alternative consistent with innocence.",
+      "story": "The prosecution challenges the supporting accounts.\n\nTwo witnesses say that people on the bridge would not have been visible from Caleb's position on the rock. Other witnesses give evidence that Neil had already left the bridge before he says he saw Peter and Elaine.\n\nThese specific challenges do not themselves contradict Owen's account of seeing Peter alone. The jury must decide what the three accounts, tested separately and together, establish.\n\nThe issue is not whether childhood memories are flawless. It is whether the Crown has excluded a reasonable alternative consistent with innocence.",
       "next": "Decision 5"
     },
     {
       "id": "D5",
       "title": "Weighing the defence witnesses",
-      "story": "The defence has evidence consistent with Alex’s account, and the Crown has raised challenges to it.",
+      "story": "The defence has evidence consistent with Peter’s account, and the Crown has raised challenges to it.",
       "roles": {
         "prosecution": {
           "objective": "Answer the defence case while giving supporting testimony its proper weight.",
@@ -297,20 +297,20 @@
             {
               "letter": "A",
               "points": 1,
-              "text": "Accept Owen’s sighting of Alex alone, but argue that it does not establish the pair’s destination; none of the three observed the car.",
+              "text": "Accept Owen’s sighting of Peter alone, but argue that it does not establish the pair’s destination; none of the three observed the car.",
               "feedback": "Fair limits on these accounts. That still leaves two witnesses whose evidence could undermine the Crown's theory and whose reliability must be addressed."
             },
             {
               "letter": "B",
               "points": 2,
-              "text": "Examine the specific visibility and timing challenges for Caleb and Eli, then account for what Owen’s testimony can and cannot establish.",
+              "text": "Examine the specific visibility and timing challenges for Caleb and Neil, then account for what Owen’s testimony can and cannot establish.",
               "feedback": "This permits the jury to test rather than simply dismiss the contrary evidence."
             },
             {
               "letter": "C",
               "points": 1,
               "text": "Compare each defence witness with the Crown witnesses who did not see the pair, asking whether the observations are genuinely incompatible.",
-              "feedback": "Useful, particularly where opportunities to observe differ. The specific challenges to Caleb and Eli and the scope of Owen’s account warrant direct attention."
+              "feedback": "Useful, particularly where opportunities to observe differ. The specific challenges to Caleb and Neil and the scope of Owen’s account warrant direct attention."
             }
           ]
         },
@@ -320,13 +320,13 @@
             {
               "letter": "A",
               "points": 1,
-              "text": "Argue that the bridge sightings independently support the journey even if the jury remains uncertain about the car Alex described.",
-              "feedback": "Fair: independent support for part of Alex’s story matters. The Crown's concrete objections to the witnesses' observations still need to be answered."
+              "text": "Argue that the bridge sightings independently support the journey even if the jury remains uncertain about the car Peter described.",
+              "feedback": "Fair: independent support for part of Peter’s story matters. The Crown's concrete objections to the witnesses' observations still need to be answered."
             },
             {
               "letter": "B",
               "points": 1,
-              "text": "Prioritize Eli's recollection of greeting Mira, then test the claim that he had left by the time he says he saw them.",
+              "text": "Prioritize Neil's recollection of greeting Elaine, then test the claim that he had left by the time he says he saw them.",
               "feedback": "His account is a potentially meaningful challenge to the Crown's claim about the journey. Integrating Caleb and Owen alongside it would build a more complete answer."
             },
             {
@@ -343,7 +343,7 @@
     {
       "id": "D6a",
       "title": "What the record can establish",
-      "story": "The jury will weigh the medical estimate, the disputed road sightings, the questions about Alex's account, and the three supporting witnesses.\n\nThe Crown says its findings fit together: a chance to commit the crime, a contested journey, and alleged falsehoods afterward. The defence says each element admits other reasonable explanations, and the supposed precision of the medical estimate is unreliable.\n\nThe prosecutor needs to show that guilt is the inference the jury can safely draw from the evidence as a whole. The defence needs to identify reasonable doubt, not establish who committed the killing.",
+      "story": "The jury will weigh the medical estimate, the disputed road sightings, the questions about Peter's account, and the three supporting witnesses.\n\nThe Crown says its findings fit together: a chance to commit the crime, a contested journey, and alleged falsehoods afterward. The defence says each element admits other reasonable explanations, and the supposed precision of the medical estimate is unreliable.\n\nThe prosecutor needs to show that guilt is the inference the jury can safely draw from the evidence as a whole. The defence needs to identify reasonable doubt, not establish who committed the killing.",
       "next": "Prepare closing submissions"
     },
     {
@@ -363,13 +363,13 @@
             {
               "letter": "B",
               "points": 1,
-              "text": "Concentrate on the opportunity argument: the original doctor examined Mira, and witnesses on the road challenge Alex’s account of the journey. Address the disputed medical estimate by explaining its supporting observations.",
+              "text": "Concentrate on the opportunity argument: the original doctor examined Elaine, and witnesses on the road challenge Peter’s account of the journey. Address the disputed medical estimate by explaining its supporting observations.",
               "feedback": "This advances the main Crown theory, but a sound closing also addresses the defence's supporting witnesses and credibility evidence."
             },
             {
               "letter": "C",
               "points": 1,
-              "text": "Argue that the disputed vehicle description and alleged request to mislead police are especially important because they concern Alex's own account. Explain why those facts weaken his alternative.",
+              "text": "Argue that the disputed vehicle description and alleged request to mislead police are especially important because they concern Peter's own account. Explain why those facts weaken his alternative.",
               "feedback": "Relevant if the jury finds knowing deceit. Rejecting an account is not itself proof of the murder; the Crown must establish the connection independently."
             }
           ]
@@ -380,19 +380,19 @@
             {
               "letter": "A",
               "points": 1,
-              "text": "Focus on the unreliable medical estimate: if the narrow window cannot be trusted, evidence about the road cannot establish Alex had the only opportunity. Ask jurors to doubt the main Crown theory.",
+              "text": "Focus on the unreliable medical estimate: if the narrow window cannot be trusted, evidence about the road cannot establish Peter had the only opportunity. Ask jurors to doubt the main Crown theory.",
               "feedback": "An important challenge to the central inference. A stronger argument explicitly handles the defence witnesses and allegations of deception too."
             },
             {
               "letter": "B",
               "points": 2,
-              "text": "Integrate the uncertain medical estimate and conflicting sightings. Even a false statement does not establish Alex’s identity as the killer. The Crown has not excluded reasonable doubt.",
-              "feedback": "This addresses the main evidentiary pillars without treating a disputed alternative as proven or shifting the burden to Alex."
+              "text": "Integrate the uncertain medical estimate and conflicting sightings. Even a false statement does not establish Peter’s identity as the killer. The Crown has not excluded reasonable doubt.",
+              "feedback": "This addresses the main evidentiary pillars without treating a disputed alternative as proven or shifting the burden to Peter."
             },
             {
               "letter": "C",
               "points": 1,
-              "text": "Emphasize the three supporting witnesses and explain why their accounts could remain true even if Alex was mistaken about the car. His story need not be perfect for reasonable doubt to exist.",
+              "text": "Emphasize the three supporting witnesses and explain why their accounts could remain true even if Peter was mistaken about the car. His story need not be perfect for reasonable doubt to exist.",
               "feedback": "A genuinely important alternative. It should be joined to the medical challenge and the remaining credibility evidence rather than relying mainly on the witness accounts."
             }
           ]
@@ -403,25 +403,25 @@
     {
       "id": "E1",
       "title": "Waiting for the verdict",
-      "story": "The jurors have heard the evidence and the arguments of both sides.\n\nThey must decide whether the evidence proves that Alex killed Mira beyond reasonable doubt. The case asks the jury to decide whether one child was responsible for another child’s death.\n\nYou have reached the historical verdict. What happens next is fixed by the record, not chosen by the game.",
+      "story": "The jurors have heard the evidence and the arguments of both sides.\n\nThey must decide whether the evidence proves that Peter killed Elaine beyond reasonable doubt. The case asks the jury to decide whether one child was responsible for another child’s death.\n\nYou have reached the historical verdict. What happens next is fixed by the record, not chosen by the game.",
       "next": "Reveal the historical verdict"
     },
     {
       "id": "E2",
       "title": "September 30, 1959",
-      "story": "The jury convicts Alex of murder and recommends mercy.\n\nDespite that recommendation, the judge has to impose the death sentence under the law at the time. Alex is fourteen.\n\nIn January 1960, the Ontario Court of Appeal dismisses his appeal. The government commutes his death sentence to life imprisonment.\n\nYour legal score: [earned]/12. It measures your decisions, not whether you guessed the verdict.",
+      "story": "The jury convicts Peter of murder and recommends mercy.\n\nDespite that recommendation, the judge has to impose the death sentence under the law at the time. Peter is fourteen.\n\nIn January 1960, the Ontario Court of Appeal dismisses his appeal. The government commutes his death sentence to life imprisonment.\n\nYour legal score: [earned]/12. It measures your decisions, not whether you guessed the verdict.",
       "next": "See what happened next"
     },
     {
       "id": "E3",
       "title": "The case returns",
-      "story": "Alex's case attracts national attention. In 1966, a book challenging his conviction renews public debate.\n\nThe federal government refers his case to the Supreme Court of Canada. The judges hear further evidence, including Alex's own testimony for the first time. In 1967, a majority concludes that the conviction should stand. One judge dissents.\n\nAlex is released on parole in 1969 after spending about a decade in custody. The conviction remains on his record.",
+      "story": "Peter's case attracts national attention. In 1966, a book challenging his conviction renews public debate.\n\nThe federal government refers his case to the Supreme Court of Canada. The judges hear further evidence, including Peter's own testimony for the first time. In 1967, a majority concludes that the conviction should stand. One judge dissents.\n\nPeter is released on parole in 1969 after spending about a decade in custody. The conviction remains on his record.",
       "next": "Continue to the later review"
     },
     {
       "id": "E4",
       "title": "A new look at the science",
-      "story": "Decades later, the Ontario Court of Appeal considers fresh evidence. New medical opinions and previously unavailable records undermine the narrow death estimate. The original photos distorted the view a person would have seen. More accurate photos support recognition of the car's general make, though not its plate colour. Archived police tests show that an observer could sometimes discern apparent plate colours, correctly or not.\n\nRemember Alex's friend? Police records suggest he continued to support Alex's account after Mira's body was found, undermining his sworn explanation for changing his story.\n\nOn August 28, 2007, the court quashes the conviction as a miscarriage of justice. The judges decide acquittal is clearly the more likely result at a hypothetical new trial, and enter an acquittal instead of ordering one. They do not determine who killed Mira.",
+      "story": "Decades later, the Ontario Court of Appeal considers fresh evidence. New medical opinions and previously unavailable records undermine the narrow death estimate. The original photos distorted the view a person would have seen. More accurate photos support recognition of the car's general make, though not its plate colour. Archived police tests show that an observer could sometimes discern apparent plate colours, correctly or not.\n\nRemember Peter's friend? Police records suggest he continued to support Peter's account after Elaine's body was found, undermining his sworn explanation for changing his story.\n\nOn August 28, 2007, the court quashes the conviction as a miscarriage of justice. The judges decide acquittal is clearly the more likely result at a hypothetical new trial, and enter an acquittal instead of ordering one. They do not determine who killed Elaine.",
       "next": "Reveal the real case"
     },
     {
