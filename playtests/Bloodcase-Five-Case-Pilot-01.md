@@ -42,6 +42,10 @@ The returning defence player earned 8/10 across five decisions, but disputed mis
 
 After owner agreed to rebuild, the case researcher and legal reviewer separately checked both parties' broader trial-evidence accounts; storyteller prepared a revised six-decision sequence with three unscored Hunt screens, explicit charges and theories, source-led forensic and interview disclosures, properly timed separate plea, and a staged epilogue. Gameplay designer reviewed the actual player-side evidence progression for both roles and found no blocking evidence sufficiency issue for paper playtest. Director made targeted wording/choice corrections (including ties). Full original record, independent professional legal/publication clearance, difficulty/pacing and real-player testing remain outstanding. Use [revision 2](../cases/canada/Bloodcase-Stage-C-Case-005-Pilot-Rev2.md), not the original held packet; start from the opening with a fresh score. No implementation or production clearance.
 
+## Case 005 two-pass audience review (replay)
+
+During the opening of the revision-2 defence replay, the owner flagged insufficient precision about surveillance location and how still images were used. This prompted the approved two-pass audience review rule. Pass 1 identified specific narrative context gaps and the director addressed them with source-supported facts; pass 2 found all material gaps corrected in the player sequence. See the appended audit in the [updated revision 2](../cases/canada/Bloodcase-Stage-C-Case-005-Pilot-Rev2.md). Ready to resume the current replay from the revised Hunt (0 scored decisions); not professionally cleared or timed. No code or release.
+
 ## Next stop
 
 1. Replay audited Case 005 revision 2 with a new or returning true-crime enthusiast, one decision at a time, default Casual progression (not lawyer mode). Test whether three credible actions feel challenging but fair, and whether the actual ending has emotional impact. Offer recognition normally; do not force a player to fail it.
