@@ -89,7 +89,7 @@ function render(){
  $('progress').setAttribute('role','progressbar');
  $('progress').setAttribute('aria-valuemax',data.scenes.length);
  $('recognize').hidden=state.attempted||isEnd||finishedStory;
- let story=s.story;
+ let story=[s.story,choiceForRole(s)?.prompt].filter(Boolean).join('\n\n');
  if(s.id==='E2'){
   const trialScore=L.fullTrialScore(state);
   story=story.replace('Your legal score: [earned]/12. It measures your decisions, not whether you guessed the verdict.',trialScore===null?'':'Your legal score: '+trialScore+'/12. It measures your decisions, not whether you guessed the verdict.').trim();
