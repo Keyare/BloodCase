@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Private playtest of Bloodcase Case 005">
+<title>Bloodcase — The Missing Hours</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell">
+<header class="masthead">
+ <div class="brand"><span class="blood">BLOOD</span>CASE</div><span class="flag" aria-label="Canada" role="img">🇨🇦</span>
+ <span class="case-id">CASE 005 <span class="rule">·</span> CASUAL</span>
+ <span id="role-badge" class="role-label"></span>
+</header>
+<div id="progress" class="progress" aria-label="Case progress"><div id="progress-bar"></div></div>
+<main id="game" aria-live="polite">
+ <div class="loading">Opening case file…</div>
+</main>
+<footer><button class="subtle" id="recognize">I recognize this case</button><button class="subtle" id="restart">Restart case</button></footer>
+</div>
+<dialog id="detail-dialog" aria-labelledby="detail-title"><div class="dialog-top"><span class="eyebrow" id="dialog-type">CASE DETAIL</span><button class="close" id="close-dialog" aria-label="Close detail">×</button></div><h2 id="detail-title"></h2><div id="detail-body"></div></dialog>
+<noscript>This browser prototype needs JavaScript to play.</noscript>
+<script src="game.js"></script>
+</body></html>
