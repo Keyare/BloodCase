@@ -52,7 +52,7 @@ PLAYER:
 
 **September 28:** Alex tells Sam he intends to end his life. He also reveals where Mina's body can be found. Sam takes the information to RCMP in Vernon.
 
-Vancouver police find her body concealed in a suitcase on mansion grounds in the West End, near Davie and Nicola streets. The tip is accurate. RCMP arrest Alex in Vernon that day; he is initially charged with improperly interfering with human remains.
+Vancouver police find her body concealed in a suitcase on the grounds of a [mansion](#evidence-mansion) in the West End, near Davie and Nicola streets. The tip is accurate. RCMP arrest Alex in Vernon that day; he is initially charged with improperly interfering with human remains.
 
 Mina has been found. Her cause of death remains unexplained.
 
@@ -61,6 +61,8 @@ Mina has been found. Her cause of death remains unexplained.
 You have the initial case summary. Which role will you take?
 
 [Prosecution — Build the case] [Defence — Test the case]
+
+*Optional pop-up `evidence-mansion`: Gabriola Mansion was built in 1900–1901 for Benjamin Tingley Rogers, founder of the BC Sugar Refinery, and designed by Samuel Maclure. Its sandstone came from Gabriola Island. It is a designated heritage building and one of the last grand homes in the West End. Sources: [City of Vancouver, West End](https://vancouver.ca/news-calendar/west-end.aspx); [City council heritage report, 2017](https://council.vancouver.ca/20171017/documents/p7.pdf#page=5). Historical context only, not proof about the crime. No entry, concealment or tactical details; avoid spoiler-bearing source URLs during gameplay.*
 
 *AF ¶¶22–23; J ¶¶8, 12–14; independent recovery and attributed tip. [VPD, 29 September 2016](https://vpd.ca/news/2016/09/29/body-found-in-west-end-neighbourhood/) and [VPD, 10 February 2017](https://vpd.ca/news/2017/02/10/murder-charges-laid-in-death-of-japanese-student/) confirm recovery location, arrest and initial charge. No suicide method or concealment mechanics.*
 
