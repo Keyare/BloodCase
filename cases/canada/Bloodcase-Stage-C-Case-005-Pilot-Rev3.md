@@ -4,11 +4,11 @@
 
 ## Audience promise and delivery rules (author-only)
 
-Edison motivation lens: mystery-solving (50%) through independently verifiable clues; suspense/excitement (50%) through a missing appointment and a lead from an unexpected source; criminal psychology (49%) through different interpretations of words and conduct, not diagnosis; forensic science (48%) through inconclusive expert findings. The central tension is between knowing someone has died and knowing **why**. Give the Hunt its own breathing room. Each new screen must change the player's understanding. Pacing is a design estimate, not validated. Third pass keeps mystery-solving (specific observable clues), suspense (missing student/search/photograph), criminal psychology (conflicting interpretations and fallible memory), forensic science (what expert findings establish and cannot establish). The role choice follows the victim-centered opening (H1) but precedes the remaining Hunt and full case evidence; investigate before deciding. Every optional inline evidence link opens a small dismissible pop-up over the current screen, not a button or an additional step. Close returns to identical position, no score or inspection requirement. Keep essential facts visible without opening a link.
+Edison motivation lens: mystery-solving (50%) through independently verifiable clues; suspense/excitement (50%) through a missing appointment and a lead from an unexpected source; criminal psychology (49%) through different interpretations of words and conduct, not diagnosis; forensic science (48%) through inconclusive expert findings. The central tension is between knowing someone has died and knowing **why**. Give the Hunt its own breathing room. Each new screen must change the player's understanding. Pacing is a design estimate, not validated. Third pass keeps mystery-solving (specific observable clues), suspense (missing student/search/photograph), criminal psychology (conflicting interpretations and fallible memory), forensic science (what expert findings establish and cannot establish). The role choice follows three short initial case-intake pages (H1–H3), including the victim-centered opening, the search and initial charge summary, but precedes the detailed case-file evidence and legal decisions. Every optional inline evidence link is genuine sentence-inline hypertext, visually flowing and wrapping like neighboring text; only activation opens a small dismissible pop-up over the current screen. Never render an isolated floating trigger, chip, detached control, extra button or navigation step. If the paper/chat preview cannot render genuine inline interaction, present plain text and preserve the link in the authoring markup, rather than simulating a broken control. Close returns to identical position, no score or inspection requirement. Keep essential facts visible without opening a link.
 
 **Runner:** Display only `PLAYER` text and the chosen side's options, then only the selected response's feedback. The author-marked evidence pop-up content is the sole on-demand exception; render its factual description without its private source notes or spoiler-bearing URLs. Score marks and source notes remain hidden. Award 2 = strongest for stated objective, 1 = reasonable narrower argument, 0 = unsupported conclusion. Six decisions, maximum 12. No typable answer required. Player choices are authored educational arguments, not quotations from the historical lawyers. The trial's order is curated, not a literal transcript. Real verdict independent of legal score. Maintain recognition button from beginning; see locked section.
 
-## Opening — H1: first impression and unscored role selection
+## Case intake — H1: first impression
 
 PLAYER:
 
@@ -22,17 +22,13 @@ A friend offers to help her get a restaurant job application; they arrange to me
 
 The friend's messages go unread. Mina misses the appointment. Her boyfriend cannot reach her either, and reports her missing on September 12.
 
-Her disappearance leads to a murder prosecution.
-
-Choose your side for this case:
-
-[Prosecution — Build the case] [Defence — Test the case]
+[Follow the investigation]
 
 *Optional pop-up `evidence-instrument` (not a hint or required reading): Mina's boyfriend testified that she was learning a new musical instrument and making plans for the future. The available court summary does not identify which instrument. They had planned to meet the following weekend. AF ¶35; the underlying transcript was not inspected. No invention or speculation.*
 
-*Source: AF ¶¶21, 34–35; background and attributed witness evidence, communications entered at trial. [VPD, 15 September 2016](https://vpd.ca/news/2016/09/15/police-continue-search-for-missing-japanese-student/) confirms residence and boyfriend's report. No dramatized words. The role choice is unscored; it immediately opens H2. Recognition stays available. No outcome or real names revealed. This restores the user's preferred human opening and removes the redundant generic teaser screen. The instrument's type remains unverified after a targeted public source search.*
+*Source: AF ¶¶21, 34–35; background and attributed witness evidence, communications entered at trial. [VPD, 15 September 2016](https://vpd.ca/news/2016/09/15/police-continue-search-for-missing-japanese-student/) confirms residence and boyfriend's report. No dramatized words. The initial narrative continues to H2; role remains unselected. Recognition stays available. No outcome or real names revealed. This restores the user's preferred human opening and removes the redundant generic teaser screen. The instrument's type remains unverified after a targeted public source search.*
 
-## The Hunt (H1 above, then two unscored screens after role selection)
+## Case intake — the remaining two unscored investigation pages
 
 ### H2 — The man in the photograph
 
@@ -58,7 +54,11 @@ Vancouver police find her body concealed in a suitcase on mansion grounds in the
 
 Mina has been found. Her cause of death remains unexplained.
 
-[Open the court file]
+**February 10, 2017:** Police announce a further charge: second-degree murder.
+
+You have the initial case summary. Which role will you take?
+
+[Prosecution — Build the case] [Defence — Test the case]
 
 *AF ¶¶22–23; J ¶¶8, 12–14; independent recovery and attributed tip. [VPD, 29 September 2016](https://vpd.ca/news/2016/09/29/body-found-in-west-end-neighbourhood/) and [VPD, 10 February 2017](https://vpd.ca/news/2017/02/10/murder-charges-laid-in-death-of-japanese-student/) confirm recovery location, arrest and initial charge. No suicide method or concealment mechanics.*
 
@@ -66,7 +66,7 @@ Mina has been found. Her cause of death remains unexplained.
 
 PLAYER:
 
-**February 10, 2017:** Police announce a second charge: second-degree murder. In 2018, both charges reach jury trial. The reason for the charging decision is not established in the available record.
+In 2018, both charges reach a jury trial. The available record does not establish the prosecutor's precise charging rationale.
 
 **Crown theory:** The Crown alleges Alex became angry when Mina needed to leave for an appointment, deliberately harmed her and caused her death by asphyxiation (lack of oxygen). The prosecution argues his words and later conduct indicate intent. That's an allegation, not a medical finding; it is unclear whether this was the job-related appointment.
 
@@ -350,3 +350,5 @@ Role selection added before the Hunt, with a short spoiler-free premise. The lon
 **Final director pass:** Gameplay designer confirmed all 12 objectives and 36 score mappings and no blocking evidence loss; explicitly restored the September 8 footage date, Sam's attribution and identification question, shelter witness relationship, hearing setup, and on-demand popup rendering exception. Opening includes only the charge and a general premise before role selection. No app code, actual timing validation, or professional release clearance. Test this version's opening, information load and optional detail during replay.
 
 **Owner's opening feedback:** Third-pass teaser cut the emotional connection with Mina; restored the prior human introduction, moved role selection to its end, and put specific additional biographical context in optional inline detail. No duplicate opening screen. The kind of instrument is not verified; do not invent it. This changed only presentation and role-selection timing, not evidence or scoring.
+
+**Owner refinement to role selection and rendering:** The initial case intake can span two or three visually digestible pages before role choice (three for this case), with meaningful victim context, known investigative developments, allegations/charge and open questions. The detailed case file follows acceptance. Opening role choice is unscored and opens the case file. The chat pop-up experiment displayed a detached inline trigger; unacceptable. Genuine flowing in-sentence links are the target for eventual UI; do not use a broken preview. No evidence or score mapping changed.
