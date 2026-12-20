@@ -2,6 +2,8 @@
 
 **Private authoring packet — major spoilers.** Target: Standard, 10–15 minutes; precise pacing and both roles await playtesting.
 
+**SUPERSEDED FOR PLAY — 20 December 2026.** The original route remains on hold; [revision 2](Bloodcase-Stage-C-Case-005-Pilot-Rev2.md) is the separately saved, evidence-audited paper replay candidate. Do not resume this version. 
+
 **PLAYTEST HOLD — 20 December 2026.** Returning-player defence playtest exposed a structural flaw: the SCC appellate issue was treated as if it represented the complete trial. Decision 4 referred to context and inconsistent testimony without sufficiently disclosing it; after supplementation the player also challenged why the case reached trial at all. Do not resume or reuse this draft as a complete playable case until the prosecution and defence theories, material evidence and chronology have been rebuilt in the actual player-facing sequence and independently reviewed. Preserve score 8/10 from five decisions as provisional paper-play data, not a finished score; Decision 6 remains unplayed. This is a content flaw, not excessive difficulty. Also fix attribution: the alleged admission is Alex's, as reported by Sam; Sam is a witness, not the accused.
 
 ### Source leads for the rewrite (author-only)
