@@ -61,7 +61,8 @@
               "text": "Examine his mistaken belief about Douglas to test what Jordan actually knew when speaking to police.",
               "feedback": "Good scrutiny of the statement. His knowledge after the event does not alone demonstrate his state during it."
             }
-          ]
+          ],
+          "prompt": "As the prosecutor, how should you use the accused's report to police?"
         },
         "defence": {
           "objective": "Protect the distinction between involvement and criminal responsibility.",
@@ -84,7 +85,8 @@
               "text": "Challenge the reliability of his report by contrasting his belief about Douglas with the established facts.",
               "feedback": "This reveals a mistake in his report. It does not by itself answer the central question about voluntary action."
             }
-          ]
+          ],
+          "prompt": "As the defence lawyer, how should you use the accused's report to police?"
         }
       }
     },
@@ -127,7 +129,8 @@
               "text": "Test whether any evidence links the financial difficulties to an actual motive to harm Ruth.",
               "feedback": "Strong. An evidence-based connection is required; the family's documented support cannot simply be ignored."
             }
-          ]
+          ],
+          "prompt": "As the prosecutor, how should you use the evidence of financial pressure and family support?"
         },
         "defence": {
           "objective": "Challenge an unsupported inference from financial difficulties to murder intent.",
@@ -150,7 +153,8 @@
               "text": "Ask the Crown to establish what the family actually knew about Jordan's financial troubles.",
               "feedback": "A reasonable evidentiary question; the record already describes their awareness and support. That cannot by itself settle intent."
             }
-          ]
+          ],
+          "prompt": "As the defence lawyer, how should you use the evidence of financial pressure and family support?"
         }
       }
     },
@@ -193,7 +197,8 @@
               "text": "Ask whether Jordan's statement to police appears consistent with his claimed sleep history.",
               "feedback": "A relevant question, but his later report is only one component of the foundation."
             }
-          ]
+          ],
+          "prompt": "As the prosecutor, what evidence should you focus on when assessing whether the claim warrants consideration at trial?"
         },
         "defence": {
           "objective": "Identify the best basis for putting the claimed defence before the court.",
@@ -216,7 +221,8 @@
               "text": "Combine the police observations and independent history with medical evidence to show the claim merits consideration.",
               "feedback": "Strong. This is an evidentiary foundation rather than an assertion that the defence has already been proved."
             }
-          ]
+          ],
+          "prompt": "As the defence lawyer, what evidence should you focus on when assessing whether the claim warrants consideration at trial?"
         }
       }
     },
@@ -259,7 +265,8 @@
               "text": "Ask whether Jordan's ability to identify Ruth and Douglas after the incident weighs against the defence.",
               "feedback": "Useful scrutiny of what he could do when speaking to police. It does not resolve the question of his earlier state."
             }
-          ]
+          ],
+          "prompt": "As the prosecutor, how should you address the doctors' assessment?"
         },
         "defence": {
           "objective": "Make the strongest supported submission on voluntariness.",
@@ -282,7 +289,8 @@
               "text": "Explain why the specialists' initial skepticism and changed assessments strengthen their credibility.",
               "feedback": "A useful credibility point, but the supporting evidence matters more than the doctors' initial impressions."
             }
-          ]
+          ],
+          "prompt": "As the defence lawyer, how should you address the doctors' assessment?"
         }
       }
     },
@@ -325,7 +333,8 @@
               "text": "Assess internal origin and public-safety concerns together against the evidence presented in this case.",
               "feedback": "Strong. The judge must consider the legal and medical evidence together; the Crown has the burden of establishing the disease-of-the-mind classification."
             }
-          ]
+          ],
+          "prompt": "As the prosecutor, what position should you take on the legal classification?"
         },
         "defence": {
           "objective": "Explain why ordinary automatism should be considered on this record.",
@@ -348,7 +357,8 @@
               "text": "Draw attention to the sleep specialist's assessment of the very low recurrence risk in Jordan's particular circumstances.",
               "feedback": "Relevant to public safety, but not the entire legal and medical foundation of the argument."
             }
-          ]
+          ],
+          "prompt": "As the defence lawyer, what position should you take on the legal classification?"
         }
       }
     },
@@ -361,7 +371,7 @@
     {
       "id": "D6",
       "title": "The closing",
-      "story": "A death is certain; the legal question is contested. Make a submission that recognizes both the documented harm and the burden of proof.",
+      "story": "A death is certain; the legal question is contested.",
       "next": "Continue",
       "roles": {
         "prosecution": {
@@ -385,7 +395,8 @@
               "text": "Argue that the financial problems and Jordan's ability to identify the family members deserve weight against the medical opinions.",
               "feedback": "Those facts deserve examination, but neither establishes what was happening in his mind before he spoke to police. Address the medical evidence directly."
             }
-          ]
+          ],
+          "prompt": "As the prosecutor, what closing submission will you make that recognizes both the documented harm and the burden of proof?"
         },
         "defence": {
           "objective": "Seek a verdict that holds the Crown to its burden.",
@@ -408,7 +419,8 @@
               "text": "Combine the medical assessments and their supporting history to argue reasonable doubt about voluntary conduct.",
               "feedback": "Strong. That argument accepts documented harm while addressing the central legal question."
             }
-          ]
+          ],
+          "prompt": "As the defence lawyer, what closing submission will you make that recognizes both the documented harm and the burden of proof?"
         }
       }
     },
