@@ -143,14 +143,16 @@ Now you have the accounts of the shelter workers, the footage from two sources, 
 
 PLAYER:
 
-The investigation has given you several lines of evidence. Some come from people who knew Evan; others can be independently checked. Which should carry the most weight at this stage?
+The investigation has given you several lines of evidence. Some come from people who knew Evan; others can be independently checked.
 
+CROWN | Prompt: Which evidence should carry the most weight for the prosecutor at this stage?
 CROWN | Objective: Decide what the investigation can establish most securely.
 
 - A (1) Focus on the staff account and corroborated meeting to establish the relationship. **Feedback:** Useful background, but a relationship or its ending cannot establish criminal responsibility.
 - B (2) Lead with the verified meeting and the independently confirmed tip. **Feedback:** Independent records and recovery corroborate different facts. Neither alone explains the death.
 - C (1) Emphasize the separate CCTV sighting of Evan with a suitcase alongside the discovery. **Feedback:** Useful circumstantial evidence. No exact suitcase match is established; the successful tip is stronger corroboration.
 
+DEFENCE | Prompt: Which evidence should carry the most weight for the defence lawyer at this stage?
 DEFENCE | Objective: Place the investigation's findings in their proper scope.
 
 - A (1) Examine whether the staff member's impression of the relationship is reliable. **Feedback:** Fair; it narrows a contextual claim, but doesn't address the independently supported connections.
@@ -195,12 +197,14 @@ PLAYER:
 
 The experts have given you a death without a determined medical cause, medication traces with unknown effects, and a possible prescription link. The murder case must proceed without a definitive medical explanation.
 
+CROWN | Prompt: As the prosecutor, how should you respond to the medical uncertainty?
 CROWN | Objective: Respond to the medical challenge to causation.
 
 - A (1) Establish that the examination does not rule out the prosecution's account of an unlawful killing. **Feedback:** Correct, but compatibility alone doesn't show which explanation is true.
 - B (1) Investigate whether Evan's prescriptions help explain the presence of the medications. **Feedback:** A legitimate line of inquiry; access is not proof of administration or effect. The cause of death remains unresolved.
 - C (2) Preserve the medical possibilities and reserve the causation inference until the rest of the evidence is heard. **Feedback:** The exact mechanism need not be proved, but unlawful causation must be. So far, the meeting and recovery do not settle it.
 
+DEFENCE | Prompt: As the defence lawyer, how should you respond to the medical uncertainty?
 DEFENCE | Objective: Challenge the prosecution's explanation of death without overstating the science.
 
 - A (2) Challenge causation with the expert-supported drug-related alternative. **Feedback:** The alternative has an evidentiary basis. Defence need not prove it happened.
@@ -243,14 +247,16 @@ Those are potentially important statements. The Crown argues they amount to an a
 
 PLAYER:
 
-Evan has said he bears fault, offered a confession, described uncertainty about the death, and written to his father denying advance planning. What should your side make of his words and the officers' account?
+Evan has said he bears fault, offered a confession, described uncertainty about the death, and written to his father denying advance planning.
 
+CROWN | Prompt: As the prosecutor, what should you make of his words and the officers' account?
 CROWN | Objective: Establish what the interview words and reported conduct can legitimately support.
 
 - A (2) Examine the fault and confession references in context. **Feedback:** Remarks may support an inference. Context matters more than how ominous they sound.
 - B (1) Focus on the offer of a confession as particularly incriminating. **Feedback:** Potentially significant. But an offer is not the contents of a confession, and the rest of the conversation bears on its meaning.
 - C (1) Explain that the denial of advance planning doesn't rule out second-degree murder. **Feedback:** Legally relevant, but it does not itself establish unlawful causation or the required intent.
 
+DEFENCE | Prompt: As the defence lawyer, what should you make of his words and the officers' account?
 DEFENCE | Objective: Contest the inference that Evan confessed to murder.
 
 - A (1) Emphasize that the gesture evidence depends on police witnesses' descriptions. **Feedback:** Fair challenge to that piece of evidence; the interview words and letter still require interpretation.
@@ -315,14 +321,16 @@ The defence shows him his testimony from the preliminary inquiry, an earlier cou
 
 PLAYER:
 
-You have Sam's earlier conversations, the recovered body and the uncertain fragment of a phone call. Should jurors hear his account of the call at all? Admitting it would let them consider the testimony; it would not mean the judge has accepted it as true.
+You have Sam's earlier conversations, the recovered body and the uncertain fragment of a phone call. Admitting the testimony would let jurors consider it; it would not mean the judge has accepted it as true.
 
+CROWN | Prompt: As the prosecutor, what position should you take on whether jurors hear Sam's account of the call?
 CROWN | Objective: Give the judge a sound reason to admit this evidence without overstating it.
 
 - A (1) Emphasize that Sam personally heard the words. **Feedback:** Direct perception matters, but does not solve the uncertainty of meaning.
 - B (1) Focus on the confirmed recovery as support for the relevance of Sam's account. **Feedback:** The successful tip links the discussion to Mina, but it cannot independently establish the meaning of the different conversation.
 - C (2) Use the wider context to argue relevance, with a caution to jurors. **Feedback:** Context may make the fragment relevant without settling its meaning.
 
+DEFENCE | Prompt: As the defence lawyer, what position should you take on whether jurors hear Sam's account of the call?
 DEFENCE | Objective: Prevent ambiguous language being treated as an established confession.
 
 - A (2) Challenge whether the words can bear a meaningful interpretation at all; seek a caution if admitted. **Feedback:** You address admission and excessive weight, even if the judge admits the evidence.
@@ -359,14 +367,16 @@ For the Crown, this post-death conduct supports its allegation of concealment af
 
 PLAYER:
 
-Evan has acknowledged the separate offence and his presence. The homicide charge is still contested. How will you use what is now agreed, without assuming what remains disputed?
+Evan has acknowledged the separate offence and his presence. The homicide charge is still contested.
 
+CROWN | Prompt: As the prosecutor, how will you use what is now agreed without assuming what remains disputed?
 CROWN | Objective: Use the concession without allowing it to substitute for proof of murder.
 
 - A (1) Emphasize that Evan's conduct after death is significant circumstantial evidence. **Feedback:** Plausible. Its meaning remains disputed; link it to the competing explanations rather than assuming one.
 - B (2) Use the placement concession to support, not prove, the inference from Evan’s possible admissions. **Feedback:** You distinguish the concession from what remains to be proved.
 - C (1) Use the plea to establish what conduct Evan accepts, without drawing any further inference from it. **Feedback:** Legally careful, but leaves the Crown's argument about how that conduct relates to the competing explanations undeveloped.
 
+DEFENCE | Prompt: As the defence lawyer, how will you use what is now agreed without assuming what remains disputed?
 DEFENCE | Objective: Preserve the concession while challenging the homicide inference.
 
 - A (1) Acknowledge the plea and emphasize that murder is a separate offence. **Feedback:** Correct distinction. Addressing why the conduct might have another meaning would make this stronger.
@@ -399,14 +409,14 @@ PLAYER:
 
 For murder, jurors must find unlawful causation AND murder intent, both beyond reasonable doubt. If an unlawful act caused Mina's death, bodily harm was objectively foreseeable and murder intent is not proved, manslaughter may apply. Without unlawful causation, neither homicide verdict is justified.
 
-Address the other side's case as well as your own. This is your last chance to make your argument.
-
+CROWN | Prompt: As the prosecutor, what closing argument will you make to address both sides' evidence?
 CROWN | Objective: Make the most persuasive legally complete case for murder on this record.
 
 - A (1) The footage, recovery and admitted concealment connect Evan to Mina. His remarks add support to an inference of responsibility. Ask the jury to assess these together. **Feedback:** A credible circumstantial argument, but it does not expressly confront the non-homicidal possibility and the separate mental element.
 - B (2) A drug-related death remains possible. But Evan's account of a heated encounter, his possible admissions and concealment support the Crown's inference of deliberate fatal harm. Convict of murder only if unlawful causation and the required intent are both proved beyond reasonable doubt. **Feedback:** You face the medical alternative and test the combined evidence without abandoning the burden of proof.
 - C (1) Even if the jury doubts Sam's account, Evan's police interview and letter remain relevant. The pathology does not rule out the Crown's explanation; focus on that evidence. **Feedback:** A sensible alternative emphasis, but these still require a full argument about cause and intent.
 
+DEFENCE | Prompt: As the defence lawyer, what closing argument will you make to address both sides' evidence?
 DEFENCE | Objective: Make the strongest legally complete argument against conviction for murder.
 
 - A (2) Evan's presence and later offence are established, but the drug-related alternative is supported without being proved. His disputed remarks cannot settle causation or, separately, murder intent. **Feedback:** You concede the established facts, explain the doubt and address both disputed elements.
