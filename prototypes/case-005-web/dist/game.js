@@ -3,11 +3,9 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const stateKey="bloodcase-library-v2";
 const legacyKey="bloodcase005-rev4-web-v1";
-// Temporary owner-requested reset of this private playtest; not a production migration.
-const playtestResetRevision="owner-reset-2026-12-20-01";
 const L=window.BloodcaseLibrary;
 const flags={CA:{src:"flags/ca.svg",alt:"Canada"}};
-let data,state,library,catalog=[],cases=[],trigger=null,storageFailed=false;
+let data,state,library,catalog=[],cases=[],trainingCaseId=null,trigger=null,storageFailed=false;
 function save(){
  if(library){library.active=state||null;try{localStorage.setItem(stateKey,JSON.stringify(library));}catch(_){storageFailed=true;}}
 }
@@ -17,24 +15,26 @@ async function readCatalog(){
  const entries=payload.cases.filter(c=>c.included===true);
  if(!entries.length)throw Error('No playable cases available');
  const loaded=await Promise.all(entries.map(async c=>{const f=await fetch(c.path,{cache:"no-store"});if(!f.ok)throw Error('Case unavailable');const d=await f.json();if(d.caseId!==c.caseId||!Array.isArray(d.scenes))throw Error('Invalid case');return d;}));
- catalog=entries;cases=loaded;
+ catalog=entries;cases=loaded;trainingCaseId=entries.some(c=>c.caseId===payload.trainingCaseId)&&loaded.some(c=>c.caseId===payload.trainingCaseId&&c.training)?payload.trainingCaseId:null;
 }
 function currentIds(){return catalog.map(c=>c.caseId)}
-function startCase(id,replay=false,preserveAttempt=false){
+function startCase(id,replay=false,preserveAttempt=false,training=false){
  data=cases.find(c=>c.caseId===id);if(!data)throw Error("Case unavailable");
  const attempted=!replay&&Boolean(library.records[id]?.firstRecognition);
- state=L.newSession(id,{replay,attempted:attempted||(preserveAttempt&&!!state?.attempted&&state.caseId===id)});
+ state=L.newSession(id,{replay,training:training&&id===trainingCaseId,attempted:attempted||(preserveAttempt&&!!state?.attempted&&state.caseId===id)});
  library.screen="case";save();render();window.scrollTo({top:0,behavior:"auto"});
 }
+function chooseCase(options={}){return L.choose(library,currentIds(),{trainingCaseId,...options});}
+function startSelection(selection){startCase(selection.id,selection.replay,false,selection.training===true);}
 function advanceCase(){
- const selection=L.choose(library,currentIds(),{replay:!!state?.replay});
- if(selection)startCase(selection.id,selection.replay);
+ const selection=chooseCase({replay:!!state?.replay});
+ if(selection)startSelection(selection);
  else{library.screen="exhausted";save();renderExhausted();}
 }
 function replayCases(){
  library.replaySeen=[];
- const selection=L.choose(library,currentIds(),{replay:true});
- if(selection)startCase(selection.id,selection.replay);
+ const selection=chooseCase({replay:true});
+ if(selection)startSelection(selection);
 }
 function renderExhausted(){
  $('case-label').textContent='CASE LIBRARY';$('location').textContent='';$('flag').hidden=true;$('role-badge').textContent='';$('progress').hidden=true;$('case-nav').hidden=true;$('recognize').hidden=true;$('restart').hidden=true;
@@ -42,10 +42,10 @@ function renderExhausted(){
  const ids=currentIds();const seen=ids.filter(id=>library.records[id]?.revealedAt).length;const complete=ids.filter(id=>library.records[id]?.fullCompletedAt).length;
  $('game').innerHTML='<h1>You’re all caught up.</h1><p>You’ve reached the end of your available cases. What would you like to do next?</p><p class="library-summary">'+seen+'/'+ids.length+' cases revealed · '+complete+' complete trial'+(complete===1?'':'s')+'</p><div id="actions" class="library-actions"></div><div id="pack-result" class="pack-result" aria-live="polite"></div>';
  button('Replay cases',replayCases,'primary');
- button('Buy another case pack',()=>{trigger=document.activeElement;openDialog('Case packs','CASE LIBRARY','<p>Optional regional case packs will be available for one-time purchase. Purchases are not enabled in this private prototype, and nothing will be charged.</p>');},'role-choice');
+ button('Buy another case pack',()=>{trigger=document.activeElement;openDialog('Case packs','CASE LIBRARY','<p>Optional regional case packs will be available for one-time purchase. Purchases are not enabled in this playtest, and nothing will be charged.</p>');},'role-choice');
  button('Check for packs included in my subscription',async()=>{
    const result=$('pack-result');result.textContent='Checking available cases…';
-   try{await readCatalog();const pool=L.unseen(library,currentIds());if(pool.length){result.innerHTML='<p>'+pool.length+' new case'+(pool.length===1?' is':'s are')+' available.</p>';button('Play a new case',()=>{const next=L.choose(library,currentIds());if(next)startCase(next.id,false);},'primary',result);}else result.innerHTML='<p>You’re up to date. No additional cases are available in this prototype.</p><p class="notice">Live subscription entitlements are not connected yet.</p>';}
+   try{await readCatalog();const pool=L.unseen(library,currentIds());if(pool.length){result.innerHTML='<p>'+pool.length+' new case'+(pool.length===1?' is':'s are')+' available.</p>';button('Play a new case',()=>{const next=chooseCase();if(next)startSelection(next);},'primary',result);}else result.innerHTML='<p>You’re up to date. No additional cases are available in this prototype.</p><p class="notice">Live subscription entitlements are not connected yet.</p>';}
    catch(_){result.textContent='Could not check the case library. Please try again.';}
  },'role-choice');
 }
@@ -70,7 +70,7 @@ function reviewPage(delta){
 $('back-page').addEventListener('click',()=>reviewPage(-1));
 $('forward-page').addEventListener('click',()=>reviewPage(1));
 function score(){return Object.values(state.answers).reduce((n,v)=>n+v.points,0);}
-function choiceForRole(scene){return scene.roles?.[state.role];}
+function choiceForRole(scene){return (state.training?data.training?.[scene.id]?.[state.role]:null)||scene.roles?.[state.role];}
 function render(){
  L.ensureHistory(state,data.scenes);
  const s=data.scenes[state.page], isEnd=s.id.startsWith('E'), isBrief=s.id.startsWith('H');
@@ -78,7 +78,7 @@ function render(){
  const finishedStory=L.outcomeReached(state,data.scenes);
  $('case-nav').hidden=false;$('back-page').disabled=L.reviewNeighbor(state,-1)===null;$('forward-page').disabled=!hasForward;
  const mark=isBrief?'BRIEFING '+s.id.slice(1)+' OF 3':isEnd?'HISTORICAL OUTCOME':/^D[1-6]$/.test(s.id)?'DECISION '+s.id.slice(1)+' OF 6':s.id==='FILE'?'CASE FILE':'THE TRIAL';
- $('case-label').textContent='CASE '+data.caseId+' · CASUAL';$('location').textContent=data.location;
+ $('case-label').textContent='CASE '+data.caseId;$('location').textContent=data.location;
  const flag=flags[data.countryCode],flagImg=$('flag');flagImg.hidden=!flag;if(flag){flagImg.src=flag.src;flagImg.alt=flag.alt;}else{flagImg.removeAttribute('src');flagImg.alt='';}
  $('progress').hidden=false;$('restart').hidden=false;
  document.title='Bloodcase — '+data.title;
@@ -90,6 +90,7 @@ function render(){
  $('progress').setAttribute('aria-valuemax',data.scenes.length);
  $('recognize').hidden=state.attempted||isEnd||finishedStory;
  let story=[s.story,choiceForRole(s)?.prompt].filter(Boolean).join('\n\n');
+ if(s.id==='FILE'&&state.training)story+='\n\nThis first case is a guided introduction. Choose the argument you think is strongest; you will get feedback after each decision. Your choices do not rewrite history.';
  if(s.id==='E2'){
   const trialScore=L.fullTrialScore(state);
   story=story.replace('Your legal score: [earned]/12. It measures your decisions, not whether you guessed the verdict.',trialScore===null?'':'Your legal score: '+trialScore+'/12. It measures your decisions, not whether you guessed the verdict.').trim();
@@ -176,29 +177,21 @@ $('restart').addEventListener('click',()=>{
  openDialog('Restart this case?','RESTART CASE','<p>Start again from the first briefing. Your current trial decisions will be cleared, but your completed-case history and recognition scores will stay saved.</p><div id="restart-options" class="role-picker"></div>');
  button('Restart case',()=>{
   const id=data.caseId,revealed=Boolean(library.records[id]?.revealedAt),replay=state.replay||revealed,preserveAttempt=state.replay||!revealed;
-  $('detail-dialog').close();startCase(id,replay,preserveAttempt);
+  $('detail-dialog').close();startCase(id,replay,preserveAttempt,state.training&&!revealed);
  },'primary',$('restart-options'));
  button('Keep playing',()=>$('detail-dialog').close(),'role-choice',$('restart-options'));
 });
 async function init(){
  await readCatalog();
  library=L.validateSaved(localValue(stateKey))||L.migrateLegacy(localValue(legacyKey),cases);
- const reset=L.resetPlaytest(library,currentIds(),playtestResetRevision);
- if(reset){
-  library=reset.library;state=null;data=null;
-  if(reset.caseId)startCase(reset.caseId,false);
-  else{library.screen='exhausted';save();renderExhausted();}
-  try{localStorage.removeItem(legacyKey);}catch(_){}
-  return;
- }
  if(library.screen==='exhausted'){
-  if(L.unseen(library,currentIds()).length){const n=L.choose(library,currentIds());startCase(n.id,false);}
+  if(L.unseen(library,currentIds()).length){const n=chooseCase();startSelection(n);}
   else renderExhausted();
   return;
  }
  state=library.active;
  data=state&&cases.find(c=>c.caseId===state.caseId);
  if(data&&Number.isInteger(state.page)&&state.page>=0&&state.page<data.scenes.length&&[null,"prosecution","defence"].includes(state.role)&&state.answers){L.ensureHistory(state,data.scenes);save();render();}
- else {const n=L.choose(library,currentIds());if(n)startCase(n.id,false);else{library.screen="exhausted";save();renderExhausted();}}
+ else {const n=chooseCase();if(n)startSelection(n);else{library.screen="exhausted";save();renderExhausted();}}
 }
 init().catch(e=>{$('game').textContent='Unable to open the case library. Refresh this page to retry.';console.error(e)});
