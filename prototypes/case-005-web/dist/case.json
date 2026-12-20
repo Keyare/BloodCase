@@ -511,5 +511,307 @@
     }
   ],
   "briefingDate": "September 2016",
-  "countryCode": "CA"
+  "countryCode": "CA",
+  "training": {
+    "D1": {
+      "prosecution": {
+        "prompt": "As the prosecutor, which evidence should you trust most at this stage?",
+        "objective": "Start with what can be checked independently.",
+        "options": [
+          {
+            "letter": "A",
+            "points": 0,
+            "text": "Treat every witness’s impression as an established fact.",
+            "feedback": "Witness impressions can be useful, but they are not necessarily accurate."
+          },
+          {
+            "letter": "B",
+            "points": 2,
+            "text": "Start with the confirmed meeting and independently verified information.",
+            "feedback": "Exactly. Independent confirmation gives the prosecution a more reliable foundation."
+          },
+          {
+            "letter": "C",
+            "points": 0,
+            "text": "Assume Evan killed Mina because he was seen with her.",
+            "feedback": "Being seen together is not proof of murder."
+          }
+        ]
+      },
+      "defence": {
+        "prompt": "As the defence lawyer, what does the evidence of their meeting actually establish?",
+        "objective": "Distinguish established facts from assumptions.",
+        "options": [
+          {
+            "letter": "A",
+            "points": 0,
+            "text": "Deny that Evan ever met Mina, despite the evidence.",
+            "feedback": "A credible defence does not deny established facts without a reason."
+          },
+          {
+            "letter": "B",
+            "points": 0,
+            "text": "Treat the meeting as proof of murder.",
+            "feedback": "Meeting someone does not prove responsibility for their death."
+          },
+          {
+            "letter": "C",
+            "points": 2,
+            "text": "Accept that they met, but ask what the evidence proves about her death.",
+            "feedback": "Exactly. Accepting a fact does not concede guilt."
+          }
+        ]
+      }
+    },
+    "D2": {
+      "prosecution": {
+        "prompt": "As the prosecutor, how should you deal with the uncertain cause of death?",
+        "objective": "Be honest about what the medical evidence can establish.",
+        "options": [
+          {
+            "letter": "A",
+            "points": 2,
+            "text": "Acknowledge the uncertainty and consider the medical evidence alongside the other evidence.",
+            "feedback": "Correct. You can build a circumstantial case, but cannot pretend the medical uncertainty is resolved."
+          },
+          {
+            "letter": "B",
+            "points": 0,
+            "text": "Tell the jury the doctors proved murder.",
+            "feedback": "The doctors did not determine that a murder occurred."
+          },
+          {
+            "letter": "C",
+            "points": 0,
+            "text": "Assume the traces of medication prove Evan caused her death.",
+            "feedback": "The presence of medication does not establish who supplied it or how she died."
+          }
+        ]
+      },
+      "defence": {
+        "prompt": "As the defence lawyer, how can the uncertain medical findings help your case?",
+        "objective": "Test whether the prosecution has proved an unlawful killing.",
+        "options": [
+          {
+            "letter": "A",
+            "points": 0,
+            "text": "Claim the doctors proved Evan innocent.",
+            "feedback": "The findings did not establish innocence or guilt."
+          },
+          {
+            "letter": "B",
+            "points": 2,
+            "text": "Point out the medically supported alternative explanation and the uncertainty about the cause of death.",
+            "feedback": "Good. A reasonable alternative can matter even if the defence cannot prove it happened."
+          },
+          {
+            "letter": "C",
+            "points": 0,
+            "text": "Tell the jury that medical evidence is irrelevant.",
+            "feedback": "The medical findings are relevant to what caused the death."
+          }
+        ]
+      }
+    },
+    "D3": {
+      "prosecution": {
+        "prompt": "As the prosecutor, how should you use Evan’s disputed statements?",
+        "objective": "Consider what the words mean in context.",
+        "options": [
+          {
+            "letter": "A",
+            "points": 0,
+            "text": "Treat any expression of fault as a full confession to murder.",
+            "feedback": "A statement accepting fault is not automatically an admission of murder."
+          },
+          {
+            "letter": "B",
+            "points": 0,
+            "text": "Ignore everything he said that does not support your case.",
+            "feedback": "A fair prosecution must consider the relevant context, including uncertainty."
+          },
+          {
+            "letter": "C",
+            "points": 2,
+            "text": "Examine his statements and the officers’ observations together, without claiming more than they support.",
+            "feedback": "Exactly. Context matters when interpreting a possible admission."
+          }
+        ]
+      },
+      "defence": {
+        "prompt": "As the defence lawyer, how should you respond to Evan’s statements?",
+        "objective": "Separate an expression of fault from an admission of murder.",
+        "options": [
+          {
+            "letter": "A",
+            "points": 2,
+            "text": "Distinguish accepting fault from admitting that he deliberately caused Mina’s death.",
+            "feedback": "Correct. Words must be interpreted in context; accepting fault does not establish all the elements of murder."
+          },
+          {
+            "letter": "B",
+            "points": 0,
+            "text": "Assume that mentioning a confession settles the murder charge.",
+            "feedback": "The meaning and significance of the statements remain disputed."
+          },
+          {
+            "letter": "C",
+            "points": 0,
+            "text": "Claim that a denial of planning proves he could not have committed murder.",
+            "feedback": "Second-degree murder does not require advance planning."
+          }
+        ]
+      }
+    },
+    "D4": {
+      "prosecution": {
+        "prompt": "As the prosecutor, how should you ask the judge to consider Sam’s incomplete account?",
+        "objective": "Explain why the testimony may be relevant without overstating it.",
+        "options": [
+          {
+            "letter": "A",
+            "points": 2,
+            "text": "Explain how the fragment fits with the other evidence, while acknowledging what Sam could not hear or recall.",
+            "feedback": "Good. Context may make the testimony relevant; the jury must still decide how much weight it deserves."
+          },
+          {
+            "letter": "B",
+            "points": 0,
+            "text": "Tell the judge Sam heard the entire conversation.",
+            "feedback": "Sam did not hear both sides of the call."
+          },
+          {
+            "letter": "C",
+            "points": 0,
+            "text": "Insist that admitting the testimony proves Evan guilty.",
+            "feedback": "Admission is not a finding that testimony is true."
+          }
+        ]
+      },
+      "defence": {
+        "prompt": "As the defence lawyer, what is the main problem with using Sam’s account as a confession?",
+        "objective": "Challenge the interpretation of an incomplete conversation.",
+        "options": [
+          {
+            "letter": "A",
+            "points": 0,
+            "text": "Say that everything Sam remembers must be false.",
+            "feedback": "Uncertainty is not proof that a witness is lying."
+          },
+          {
+            "letter": "B",
+            "points": 2,
+            "text": "Point out that Sam did not hear the whole conversation and was uncertain about the exact words.",
+            "feedback": "Exactly. Missing context limits how confidently the fragment can be interpreted."
+          },
+          {
+            "letter": "C",
+            "points": 0,
+            "text": "Assume the jury must accept the words as a confession.",
+            "feedback": "The judge deciding admissibility and the jury deciding weight are different questions."
+          }
+        ]
+      }
+    },
+    "D5": {
+      "prosecution": {
+        "prompt": "As the prosecutor, what can you legitimately argue from Evan’s separate guilty plea?",
+        "objective": "Keep the admitted offence separate from the murder charge.",
+        "options": [
+          {
+            "letter": "A",
+            "points": 0,
+            "text": "Say the guilty plea establishes that Evan murdered Mina.",
+            "feedback": "The plea concerns a separate offence. Murder still has to be proved."
+          },
+          {
+            "letter": "B",
+            "points": 2,
+            "text": "Use the admitted conduct as one piece of evidence, together with the rest of the case.",
+            "feedback": "Correct. The admission may support an inference, but is not a substitute for proving murder."
+          },
+          {
+            "letter": "C",
+            "points": 0,
+            "text": "Tell the jury it need not consider the evidence about the cause of death.",
+            "feedback": "The prosecution must still establish what caused the death."
+          }
+        ]
+      },
+      "defence": {
+        "prompt": "As the defence lawyer, how should you respond to the guilty plea for a separate offence?",
+        "objective": "Hold the prosecution to its burden on the murder charge.",
+        "options": [
+          {
+            "letter": "A",
+            "points": 0,
+            "text": "Argue the plea must mean Evan accidentally caused the death.",
+            "feedback": "The plea does not settle what caused the death."
+          },
+          {
+            "letter": "B",
+            "points": 0,
+            "text": "Deny the offence he has already admitted.",
+            "feedback": "That would undermine your credibility without addressing the murder charge."
+          },
+          {
+            "letter": "C",
+            "points": 2,
+            "text": "Acknowledge the admitted offence, but remind the jury that murder is a different charge requiring separate proof.",
+            "feedback": "Exactly. This is a strong and credible distinction."
+          }
+        ]
+      }
+    },
+    "D6": {
+      "prosecution": {
+        "prompt": "As the prosecutor, which closing argument makes the strongest fair case for murder?",
+        "objective": "Ask for a murder conviction only if the evidence meets the required standard.",
+        "options": [
+          {
+            "letter": "A",
+            "points": 0,
+            "text": "Ask for a murder conviction simply because Evan concealed Mina’s body.",
+            "feedback": "Concealment is not, by itself, proof of murder."
+          },
+          {
+            "letter": "B",
+            "points": 0,
+            "text": "Ask the jury to convict unless Evan proves he is innocent.",
+            "feedback": "The prosecution bears the burden of proof. The accused does not have to prove innocence."
+          },
+          {
+            "letter": "C",
+            "points": 2,
+            "text": "Connect the evidence and disputed statements, but ask for a murder conviction only if unlawful causation and murder intent are proved beyond reasonable doubt.",
+            "feedback": "Exactly. A strong closing argument deals with the evidence as a whole and respects the burden of proof."
+          }
+        ]
+      },
+      "defence": {
+        "prompt": "As the defence lawyer, which closing argument best protects Evan’s right to a fair verdict?",
+        "objective": "Use the evidence to identify reasonable doubt about murder.",
+        "options": [
+          {
+            "letter": "A",
+            "points": 2,
+            "text": "Accept the established facts, but argue that the medical uncertainty and disputed statements leave reasonable doubt about causation and murder intent.",
+            "feedback": "Correct. You can acknowledge the established conduct while challenging what the prosecution has not proved."
+          },
+          {
+            "letter": "B",
+            "points": 0,
+            "text": "Ask for an acquittal because the jury can never believe a witness.",
+            "feedback": "Witness evidence can be valuable; the issue is its reliability in this case."
+          },
+          {
+            "letter": "C",
+            "points": 0,
+            "text": "Tell jurors Evan must prove exactly what happened.",
+            "feedback": "The defence need not prove an alternative account. The prosecution has the burden."
+          }
+        ]
+      }
+    }
+  }
 }
