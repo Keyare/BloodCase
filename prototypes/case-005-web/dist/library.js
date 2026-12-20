@@ -2,7 +2,40 @@
 "use strict";
 (function(root){
 function newLibrary(){return {version:2,screen:"case",active:null,records:{},replaySeen:[]};}
-function newSession(caseId,{page=0,replay=false,attempted=false}={}){return {caseId,page,role:null,answers:{},recognized:false,attempted,recognitionOrder:null,replay,runId:Date.now().toString(36)+"-"+Math.random().toString(36).slice(2)};}
+function newSession(caseId,{page=0,replay=false,attempted=false}={}){return {caseId,page,visited:[page],role:null,answers:{},recognized:false,attempted,recognitionOrder:null,replay,runId:Date.now().toString(36)+"-"+Math.random().toString(36).slice(2)};}
+// Only pages actually visited during the current run can be reviewed. Older saves
+// have no review trail: infer sequential pages, and conservatively reconstruct
+// the pre-recognition portion from the role/answered decisions.
+function ensureHistory(session,scenes){
+ const valid=i=>Number.isInteger(i)&&i>=0&&i<scenes.length;
+ if(Array.isArray(session.visited)&&session.visited.every(valid)&&session.visited.includes(session.page)){
+  session.visited=[...new Set(session.visited)].sort((a,b)=>a-b);return;
+ }
+ if(!session.recognized){
+  session.visited=Array.from({length:session.page+1},(_,i)=>i);return;
+ }
+ const end=scenes.findIndex(s=>s.id==='E1');
+ let before=session.page<end?session.page:0;
+ if(session.role)before=Math.max(before,scenes.findIndex(s=>s.id==='FILE'));
+ for(const id of Object.keys(session.answers||{})){
+  const i=scenes.findIndex(s=>s.id===id);if(i>=0&&i<end)before=Math.max(before,i);
+ }
+ const first=Array.from({length:Math.max(0,Math.min(before,end-1))+1},(_,i)=>i);
+ const last=end>=0?Array.from({length:Math.max(1,session.page-end+1)},(_,i)=>end+i):[];
+ session.visited=[...new Set([...first,...last,session.page].filter(valid))].sort((a,b)=>a-b);
+}
+function visitPage(session,page,scenes){
+ ensureHistory(session,scenes);
+ if(!Number.isInteger(page)||page<0||page>=scenes.length)return false;
+ session.page=page;
+ if(!session.visited.includes(page)){session.visited.push(page);session.visited.sort((a,b)=>a-b);}
+ return true;
+}
+function reviewNeighbor(session,delta){
+ const at=session.visited.indexOf(session.page);
+ return at>=0?(session.visited[at+delta]??null):null;
+}
+function outcomeReached(session,scenes){return session.visited.some(i=>scenes[i]?.id.startsWith('E'));}
 function validateSaved(value){
  if(!value||value.version!==2||!value.records||!Array.isArray(value.replaySeen)||!["case","exhausted"].includes(value.screen))return null;
  return value;
@@ -51,11 +84,12 @@ function migrateLegacy(old,cases){
  const lib=newLibrary();const d=cases.find(c=>c.caseId==='005');
  if(!d||!old||!Number.isInteger(old.page)||old.page<0||old.page>=d.scenes.length||![null,"prosecution","defence"].includes(old.role)||!old.answers)return lib;
  const session={...newSession('005',{page:old.page}),...old,caseId:'005',replay:false};
+ if(!Array.isArray(old.visited))delete session.visited;
  lib.active=session;
  if(old.attempted)markRecognition(lib,session,!!old.recognized);
  if(d.scenes[old.page]?.id==='E5')markRevealed(lib,session);
  return lib;
 }
-const api={newLibrary,newSession,validateSaved,resetPlaytest,record,unseen,replayRemaining,choose,markRecognition,recognitionStats,fullTrialScore,markRevealed,migrateLegacy};
+const api={newLibrary,newSession,ensureHistory,visitPage,reviewNeighbor,outcomeReached,validateSaved,resetPlaytest,record,unseen,replayRemaining,choose,markRecognition,recognitionStats,fullTrialScore,markRevealed,migrateLegacy};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.BloodcaseLibrary=api;
 })(typeof window!=='undefined'?window:this);
