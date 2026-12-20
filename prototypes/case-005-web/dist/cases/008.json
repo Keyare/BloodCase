@@ -1,0 +1,501 @@
+{
+  "caseId": "008",
+  "title": "A supper that never happened",
+  "location": "Scarborough, Ontario",
+  "flag": "🇨🇦",
+  "scenes": [
+    {
+      "id": "H1",
+      "title": "A supper that never happened",
+      "story": "Ontario, May 1987.\n\nRuth and Douglas have a son-in-law named Jordan. At 23, he is going through a difficult year. He has lost his job, and his personal life has suffered from financial and legal troubles.\n\nHis wife's parents know about the trouble. They support him. The court's later account describes a particularly affectionate relationship between Ruth and Jordan: she called him her “gentle giant.” His relationship with Douglas was less close but still good.\n\nThe family has arranged to meet for supper on May 24. Jordan intends to discuss his problems and ways to put things right.\n\nIt is a detail that makes the events of that day especially hard to understand.",
+      "next": "Continue the briefing"
+    },
+    {
+      "id": "H2",
+      "title": "A man reports a death",
+      "story": "The family supper never takes place. Ruth has been killed, and Douglas survives serious harm.\n\nJordan goes to a police station and reports that he believes he has killed both of his wife's parents. Douglas is, in fact, still alive.\n\nJordan's own involvement in the terrible incident is not the central dispute that will emerge at trial. The authorities have a man implicating himself in the death of a woman who had been supporting him.\n\nBut what exactly can the police conclude from what he said after the event?",
+      "next": "Continue the briefing"
+    },
+    {
+      "id": "H3",
+      "title": "An unexpected defence",
+      "story": "Jordan is charged with Ruth's first-degree murder. The attack on Douglas is the subject of a related, separate attempted-murder proceeding.\n\nJordan's defence does not revolve around finding somebody else responsible. It raises a different question: whether he was acting voluntarily at the time.\n\nHis explanation is that he was sleepwalking. This is a claim that will require evidence, not something the court can simply accept on his word.\n\nYou will take one side in the murder prosecution. At this initial briefing, the legal question is still unresolved.\n\n**Which side will you represent?**",
+      "next": "Choose your role"
+    },
+    {
+      "id": "FILE",
+      "title": "The case file",
+      "story": "Your brief is the murder prosecution in 1988, with related proceedings and later appeals withheld until the historical ending. You will examine a curated sequence of evidence drawn from the published court record.\n\n**The Crown's burden:** establish the necessary elements of murder beyond reasonable doubt, including voluntary conduct and the required intent. First-degree murder requires additional legal proof; the charged degree cannot be established simply by proving a death. In this exercise, the central issue is whether any criminally responsible killing has been established.\n\n**The unusual legal issue:** the defence raises [automatism](#definition-automatism), a claim of involuntary action. Under the law explained in the later review of this trial, the defence first has to identify sufficient evidence to put this issue before the court. If ordinary automatism is left to the jury, the prosecution must prove voluntariness beyond reasonable doubt.\n\nThe question of what happened, and the question of legal responsibility, are not quite the same.",
+      "next": "Examine the first evidence"
+    },
+    {
+      "id": "D1a",
+      "title": "What Jordan admitted",
+      "story": "The police have Jordan's own statements taking responsibility for what happened to Ruth and Douglas.\n\nHe repeatedly said he had killed two people and identified his wife's parents. That identification matters. So does his mistaken belief that both had died.\n\nLater clinical accounts describe him as confused when he reported the incident. Officers also noticed that he appeared unaware of injuries to his own hands. These observations provide additional context for the words they heard.\n\nHe was talking to police after the event. The officers did not directly observe his mental state when Ruth died.",
+      "next": "Assess the statement"
+    },
+    {
+      "id": "D1",
+      "title": "What the admission establishes",
+      "story": "The accused's report to police can establish a connection with the death. It is not necessarily proof of everything the Crown must demonstrate.",
+      "next": "Continue",
+      "roles": {
+        "prosecution": {
+          "objective": "Determine the strongest legitimate use of the police statement.",
+          "options": [
+            {
+              "letter": "A",
+              "points": 1,
+              "text": "Establish that Jordan's report is reliable evidence linking him to Ruth's death.",
+              "feedback": "That makes a clear case on involvement. On this record, however, the crucial dispute concerns his condition during the incident."
+            },
+            {
+              "letter": "B",
+              "points": 2,
+              "text": "Separate what Jordan acknowledged afterwards from proof of voluntary conduct and intent.",
+              "feedback": "Strong. The report establishes a connection but does not alone resolve the disputed legal elements."
+            },
+            {
+              "letter": "C",
+              "points": 1,
+              "text": "Examine his mistaken belief about Douglas to test what Jordan actually knew when speaking to police.",
+              "feedback": "Good scrutiny of the statement. His knowledge after the event does not alone demonstrate his state during it."
+            }
+          ]
+        },
+        "defence": {
+          "objective": "Protect the distinction between involvement and criminal responsibility.",
+          "options": [
+            {
+              "letter": "A",
+              "points": 2,
+              "text": "Accept his connection with the death while disputing proof of voluntary action and intent.",
+              "feedback": "Strong. You avoid a distracting identity dispute and focus on criminal responsibility."
+            },
+            {
+              "letter": "B",
+              "points": 1,
+              "text": "Limit the police testimony to what Jordan said and what officers observed after the incident.",
+              "feedback": "This correctly limits direct observations. The jury may still consider inferences from other evidence about his earlier state."
+            },
+            {
+              "letter": "C",
+              "points": 1,
+              "text": "Challenge the reliability of his report by contrasting his belief about Douglas with the established facts.",
+              "feedback": "This reveals a mistake in his report. It does not by itself answer the central question about voluntary action."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "D2a",
+      "title": "The year before",
+      "story": "The court record describes Jordan's work and financial problems in some detail. He had been working long days as a project coordinator. Gambling had led to debts. He stole money from his employer, and discovery of the theft led to dismissal and court proceedings.\n\nThese are real difficulties, not just a character sketch.\n\nThe same record describes the support Ruth and Douglas continued to offer after they learned of his problems.\n\nRuth's death ended that relationship and the family's plan to discuss the situation together.",
+      "next": "Consider the relationship evidence"
+    },
+    {
+      "id": "D2b",
+      "title": "Pressure and affection",
+      "story": "The Crown can examine the financial circumstances as potential background to the incident. They may be relevant to a theory of motive, but there is no established conclusion that the financial difficulties had caused hostility toward Ruth.\n\nThe defence can point to the documented supportive relationship and the planned meal.\n\nNeither side is entitled to replace proof of what happened with a simple judgment about Jordan's character. His theft is not itself evidence of an intention to harm his wife's parents.",
+      "next": "Evaluate the background"
+    },
+    {
+      "id": "D2",
+      "title": "What can motive explain?",
+      "story": "You have evidence of financial pressure and wrongdoing in a separate matter. You also have evidence of support from the people who were harmed.",
+      "next": "Continue",
+      "roles": {
+        "prosecution": {
+          "objective": "Advance a responsible theory of intent without overstating the financial history.",
+          "options": [
+            {
+              "letter": "A",
+              "points": 1,
+              "text": "Establish whether the earlier theft, dismissal and financial trouble are connected to his family.",
+              "feedback": "This examines a possible connection, but the reported support from Ruth and Douglas must be taken into account rather than assuming hostility."
+            },
+            {
+              "letter": "B",
+              "points": 1,
+              "text": "Use the planned family meeting and the financial problems to reconstruct the context of their relationship.",
+              "feedback": "Useful context. It does not establish that the accused had a motive to harm the people supporting him."
+            },
+            {
+              "letter": "C",
+              "points": 2,
+              "text": "Test whether any evidence links the financial difficulties to an actual motive to harm Ruth.",
+              "feedback": "Strong. An evidence-based connection is required; the family's documented support cannot simply be ignored."
+            }
+          ]
+        },
+        "defence": {
+          "objective": "Challenge an unsupported inference from financial difficulties to murder intent.",
+          "options": [
+            {
+              "letter": "A",
+              "points": 1,
+              "text": "Use the planned meeting and their good relationship to challenge the Crown's interpretation of the troubles.",
+              "feedback": "Useful affirmative evidence. Even so, it does not make a harmful intention impossible."
+            },
+            {
+              "letter": "B",
+              "points": 2,
+              "text": "Distinguish the separate financial wrongdoing from evidence of intent to harm Ruth.",
+              "feedback": "Strong. You challenge the specific gap in the inference without denying the financial trouble."
+            },
+            {
+              "letter": "C",
+              "points": 1,
+              "text": "Ask the Crown to establish what the family actually knew about Jordan's financial troubles.",
+              "feedback": "A reasonable evidentiary question; the record already describes their awareness and support. That cannot by itself settle intent."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "D3a",
+      "title": "A family history",
+      "story": "Jordan reports that he has long been an unusually deep sleeper and is difficult to awaken. That is part of his own history.\n\nDoctors' inquiries also uncover a family history of sleep difficulties, including sleepwalking, talking in sleep and nightmares. Those histories are distinct from Jordan's own experience.\n\nThe specialists will consider the information in assessing whether his claim has a medical basis.",
+      "next": "Examine what the history proves"
+    },
+    {
+      "id": "D3b",
+      "title": "History is not the episode",
+      "story": "The family's history raises a question for the doctors: is there evidence of a predisposition to sleepwalking? But a predisposition is different from being asleep during this particular incident.\n\nJordan undergoes extensive medical evaluation, including specialist examinations and sleep-monitoring tests. The published judgment does not reproduce individual test results.\n\nUnder the law used in this historical case, the defence must first point to evidence that makes the claim of involuntary action a genuine issue. The court need not decide at that stage whether the claim is ultimately true.",
+      "next": "Test the defence foundation"
+    },
+    {
+      "id": "D3",
+      "title": "From history to this incident",
+      "story": "The defence has a reported sleep history, independent family information and medical inquiries underway. The question at this point is whether there is enough evidence to warrant considering the claim at trial, not whether the claim has been proved.",
+      "next": "Continue",
+      "roles": {
+        "prosecution": {
+          "objective": "Assess whether the claimed defence has a sufficient evidentiary foundation.",
+          "options": [
+            {
+              "letter": "A",
+              "points": 2,
+              "text": "Ask what independent evidence supports putting involuntary action in issue, beyond the accused's own assertion.",
+              "feedback": "Strong. The threshold concerns a genuine evidence-based issue, not proof of the final verdict."
+            },
+            {
+              "letter": "B",
+              "points": 1,
+              "text": "Investigate whether relatives' reports of sleep difficulties can be verified independently of Jordan.",
+              "feedback": "Worth doing. Even verified family history may not provide a sufficient basis to consider his state at the relevant time."
+            },
+            {
+              "letter": "C",
+              "points": 1,
+              "text": "Ask whether Jordan's statement to police appears consistent with his claimed sleep history.",
+              "feedback": "A relevant question, but his later report is only one component of the foundation."
+            }
+          ]
+        },
+        "defence": {
+          "objective": "Identify the best basis for putting the claimed defence before the court.",
+          "options": [
+            {
+              "letter": "A",
+              "points": 1,
+              "text": "Show how the family sleep history provides a basis for considering a predisposition.",
+              "feedback": "This supports investigation, but a predisposition does not establish a genuine basis for the defence on its own."
+            },
+            {
+              "letter": "B",
+              "points": 1,
+              "text": "Use the police observations of confusion and apparent lack of awareness of injury.",
+              "feedback": "Important independent support. The observations do not themselves establish his earlier condition."
+            },
+            {
+              "letter": "C",
+              "points": 2,
+              "text": "Combine the police observations and independent history with medical evidence to show the claim merits consideration.",
+              "feedback": "Strong. This is an evidentiary foundation rather than an assertion that the defence has already been proved."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "D4a",
+      "title": "Five doctors",
+      "story": "Five defence doctors testify, including specialists in sleep, neurology and psychiatry. Some had been skeptical at first. After evaluating the evidence, they agree, in their opinion, that Jordan was sleepwalking during the incident.\n\nTheir assessment draws on his reported history, his family's sleep difficulties, specialist examinations and sleep-monitoring data. The doctors also consider his limited recollection and other possible medical explanations. In a later published medical report they describe examining alternatives such as seizures and waking behaviour.\n\nTheir explanation is that, in the claimed condition, a person may be partly aroused from sleep without conscious control.",
+      "next": "Hear the limits"
+    },
+    {
+      "id": "D4b",
+      "title": "No opposing medical witness",
+      "story": "Recall the police observations. Jordan could name the people he believed he had killed, yet he appeared confused and seemingly unaware of his own injuries. The medical assessment treats this unusual presentation as relevant evidence, not a recording of his earlier state.\n\nThe Crown consulted its own experts, who attended the defence evidence. No competing medical witness is called.\n\nThe jury will have to weigh the strength of the doctors' retrospective conclusion and consider what the observations actually establish.",
+      "next": "Weigh the medical evidence"
+    },
+    {
+      "id": "D4",
+      "title": "A strong expert consensus",
+      "story": "The doctors reach agreement after reviewing the medical and personal evidence; the Crown calls no opposing expert. Their assessment has to be weighed, not accepted automatically.",
+      "next": "Continue",
+      "roles": {
+        "prosecution": {
+          "objective": "Challenge the evidence fairly while respecting the limits of the record.",
+          "options": [
+            {
+              "letter": "A",
+              "points": 1,
+              "text": "Examine how the sleep and neurological specialists assessed the reported family history.",
+              "feedback": "Good scrutiny of underlying evidence. But the family history is only one part of the specialists' retrospective assessments."
+            },
+            {
+              "letter": "B",
+              "points": 2,
+              "text": "Test the doctors' interpretation of the police observations and whether later assessment supports their conclusions.",
+              "feedback": "Strong. You weigh the actual independent observations and the specialists' reasoning without inventing a contrary opinion."
+            },
+            {
+              "letter": "C",
+              "points": 1,
+              "text": "Ask whether Jordan's ability to identify Ruth and Douglas after the incident weighs against the defence.",
+              "feedback": "Useful scrutiny of what he could do when speaking to police. It does not resolve the question of his earlier state."
+            }
+          ]
+        },
+        "defence": {
+          "objective": "Make the strongest supported submission on voluntariness.",
+          "options": [
+            {
+              "letter": "A",
+              "points": 1,
+              "text": "Emphasize the prosecution's decision not to call an opposing expert after consulting its own.",
+              "feedback": "Relevant. A lack of competing testimony is not enough without explaining what the defence specialists' evidence establishes."
+            },
+            {
+              "letter": "B",
+              "points": 2,
+              "text": "Connect the police observations, sleep assessment and specialists' reasoning to the disputed issue of voluntary action.",
+              "feedback": "Strong. The submission links the concrete evidence to the legal question, without pretending anyone observed his earlier state."
+            },
+            {
+              "letter": "C",
+              "points": 1,
+              "text": "Explain why the specialists' initial skepticism and changed assessments strengthen their credibility.",
+              "feedback": "A useful credibility point, but the supporting evidence matters more than the doctors' initial impressions."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "D5a",
+      "title": "Medicine and law",
+      "story": "There is another issue for the trial judge, and it matters enormously.\n\nThe legal framework available at the time distinguished ordinary automatism (involuntary conduct not attributed to legal insanity) from automatism attributed to a legally recognized \"disease of the mind.\" If established, the former could result in an ordinary acquittal; the latter could result in the historic special verdict of not guilty by reason of insanity, with possible detention or protective controls.\n\nThese are historical legal terms, not current clinical labels.\n\nThe judge must decide whether the defence has a sufficient evidentiary foundation and how to classify the condition. The jury then considers the factual question if left to them.",
+      "next": "Review the risk evidence"
+    },
+    {
+      "id": "D5b",
+      "title": "What the specialists actually said",
+      "story": "The doctors did not consider Jordan mentally ill at the time. The sleep specialist regarded the chance of another comparable violent event in his particular circumstances as extremely low.\n\nBut the classification belongs to the court. Counsel must consider public safety, the risk of a claim being feigned, and whether the condition arises from an internal condition or an outside influence. The Crown argues that sleepwalking originates within the person.\n\nNo one factor automatically resolves the issue. The Crown bears the burden of establishing a legally recognized disease of the mind if it seeks that classification in this case.",
+      "next": "Address the judge"
+    },
+    {
+      "id": "D5",
+      "title": "How should the issue reach the jury?",
+      "story": "The judge must determine the legal classification on the evidence of this case. The medical opinions provide information for that determination, but do not themselves decide the law.",
+      "next": "Continue",
+      "roles": {
+        "prosecution": {
+          "objective": "Address the historic legal classification and public-safety considerations.",
+          "options": [
+            {
+              "letter": "A",
+              "points": 1,
+              "text": "Argue that the court should closely examine the risk of recurrence before deciding the legal classification.",
+              "feedback": "Relevant to public safety, but not the whole inquiry."
+            },
+            {
+              "letter": "B",
+              "points": 1,
+              "text": "Ask whether the family history can support the Crown's argument that sleepwalking has an internal origin.",
+              "feedback": "A legitimate question, but a possible origin does not settle the legal category or risk to others."
+            },
+            {
+              "letter": "C",
+              "points": 2,
+              "text": "Assess internal origin and public-safety concerns together against the evidence presented in this case.",
+              "feedback": "Strong. The judge must consider the legal and medical evidence together; the Crown has the burden of establishing the disease-of-the-mind classification."
+            }
+          ]
+        },
+        "defence": {
+          "objective": "Explain why ordinary automatism should be considered on this record.",
+          "options": [
+            {
+              "letter": "A",
+              "points": 2,
+              "text": "Argue that the evidence on this individual's condition and future risk supports ordinary automatism.",
+              "feedback": "Strong. The submission connects medical findings and policy concerns without suggesting that either factor alone decides the classification."
+            },
+            {
+              "letter": "B",
+              "points": 1,
+              "text": "Use the experts' evidence that Jordan was not considered mentally ill to challenge the historic legal-insanity classification.",
+              "feedback": "A significant fact, but a medical characterization does not decide the legal question."
+            },
+            {
+              "letter": "C",
+              "points": 1,
+              "text": "Draw attention to the sleep specialist's assessment of the very low recurrence risk in Jordan's particular circumstances.",
+              "feedback": "Relevant to public safety, but not the entire legal and medical foundation of the argument."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "D6a",
+      "title": "What remains to be decided",
+      "story": "Ruth lost her life. Douglas survived serious harm. None of the courtroom distinctions removes what the family has suffered.\n\nJordan's own report links him to Ruth's death and the harm to Douglas. His financial troubles are documented, but so is the family's support. The police noticed confusion and an unusual lack of awareness of his injuries. Five doctors assessed the sleepwalking claim, using those observations alongside medical and family evidence.\n\nNo opposing medical witness has testified. The jury must still assess the evidence and its limitations.\n\nYour closing submission addresses voluntary criminal conduct and the necessary intent beyond reasonable doubt.",
+      "next": "Make your closing argument"
+    },
+    {
+      "id": "D6",
+      "title": "The closing",
+      "story": "A death is certain; the legal question is contested. Make a submission that recognizes both the documented harm and the burden of proof.",
+      "next": "Continue",
+      "roles": {
+        "prosecution": {
+          "objective": "Seek a verdict supported by the evidence and historic legal requirements.",
+          "options": [
+            {
+              "letter": "A",
+              "points": 1,
+              "text": "Ask the jury to weigh the admitted involvement and the strength of the experts' retrospective accounts.",
+              "feedback": "Relevant, but the ultimate test is whether voluntary conduct and intent are proved beyond reasonable doubt."
+            },
+            {
+              "letter": "B",
+              "points": 2,
+              "text": "Confront the medical evidence; seek conviction only if voluntary conduct and intent are proved beyond reasonable doubt.",
+              "feedback": "Strong. This addresses the disputed element and preserves the Crown's burden."
+            },
+            {
+              "letter": "C",
+              "points": 1,
+              "text": "Argue that the financial problems and Jordan's ability to identify the family members deserve weight against the medical opinions.",
+              "feedback": "Those facts deserve examination, but neither establishes what was happening in his mind before he spoke to police. Address the medical evidence directly."
+            }
+          ]
+        },
+        "defence": {
+          "objective": "Seek a verdict that holds the Crown to its burden.",
+          "options": [
+            {
+              "letter": "A",
+              "points": 1,
+              "text": "Use the supportive family relationship and planned supper to argue against the Crown's suggested motive.",
+              "feedback": "Helpful context, but the most consequential evidence concerns involuntary conduct."
+            },
+            {
+              "letter": "B",
+              "points": 1,
+              "text": "Highlight the specialists' agreement and absence of any opposing medical witness in the trial.",
+              "feedback": "This gives the jury important context. Connect it to the burden of proof rather than treating agreement as a verdict."
+            },
+            {
+              "letter": "C",
+              "points": 2,
+              "text": "Combine the medical assessments and their supporting history to argue reasonable doubt about voluntary conduct.",
+              "feedback": "Strong. That argument accepts documented harm while addressing the central legal question."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "E1",
+      "title": "Waiting for a verdict",
+      "story": "The judge leaves ordinary automatism with the jury. The historical legal-insanity alternative is not left with them.\n\nThis means they must evaluate the defence evidence when deciding whether the prosecution has established voluntary conduct beyond reasonable doubt.\n\nWhat do the historical jurors decide?",
+      "next": "Reveal the historical verdict"
+    },
+    {
+      "id": "E2",
+      "title": "The verdict",
+      "story": "**1988:** The jury acquits Jordan of murder, having considered first- and second-degree murder. The attempted-murder charge involving Douglas is dealt with separately: the judge also acquits Jordan because the central issue has already been decided in the murder proceeding.\n\nYour legal score: [earned]/12. It measures your decisions, not whether you guessed the verdict.\n\nThe Crown appeals.",
+      "next": "See what happened on appeal"
+    },
+    {
+      "id": "E3",
+      "title": "The appeal",
+      "story": "In 1990 the Ontario Court of Appeal affirms the acquittals. It agrees that the jury was properly given the defence of ordinary automatism rather than the historical legal-insanity alternative.\n\nThe prosecution takes the issue to the country's highest court.\n\nThe appeal is concerned with the trial court's legal treatment of the particular evidence, not a new trial of Ruth's death.",
+      "next": "Reveal the final ruling"
+    },
+    {
+      "id": "E4",
+      "title": "A final decision",
+      "story": "**August 27, 1992:** The Supreme Court of Canada dismisses the Crown's appeal and the acquittals stand.\n\nThe judges agree that the trial judge correctly left ordinary automatism with the jury on this record. Two judges would have referred a separate public-safety order question back to the trial judge; the Court does not do so.\n\nThe decision turns on the evidence and legal framework for this individual case. It does not establish that sleepwalking claims always succeed.",
+      "next": "Reveal the real case"
+    },
+    {
+      "id": "E5",
+      "title": "The family and the real case",
+      "story": "This was **R. v. Parks, [1992] 2 S.C.R. 871**. Jordan was Kenneth James Parks. The woman whose life was lost was **Barbara Ann Woods**; her husband, Denis Woods, survived.\n\nThe reported court record describes the help Barbara and Denis had offered their son-in-law, even when his circumstances were difficult. Their planned family discussion never happened.\n\nThe case became well known for its legal implications, but the starting point was the loss of a real person and the injury to someone who survived. The legal outcome cannot undo either.\n\nThese scenes and arguments are a reconstruction for learning, not a transcript.",
+      "next": "Play again"
+    }
+  ],
+  "details": {
+    "definition-automatism": {
+      "title": "Automatism in this historical case",
+      "story": "Automatism concerns conduct performed without voluntary control. Establishing a proper evidential foundation is different from establishing legal responsibility. The historical judge had to determine how the condition described in the evidence was legally classified. This summary describes the framework applied in this record, not a statement of current law or medical advice."
+    }
+  },
+  "recognition": [
+    "R. v. Grandinetti",
+    "R. v. Parks",
+    "R. v. Griffin",
+    "R. v. White",
+    "R. v. Harbottle",
+    "R. v. Mack",
+    "R. v. Malott"
+  ],
+  "correct": "R. v. Parks",
+  "sources": [
+    {
+      "label": "Supreme Court of Canada docket and final disposition",
+      "url": "https://scc-csc.ca/cases-dossiers/search-recherche/22073/"
+    },
+    {
+      "label": "Full 1992 Supreme Court reasons (reproduction)",
+      "url": "https://hyperlaw.ca/cases/22073-1992-08-27"
+    },
+    {
+      "label": "Contemporary reporting of the murder verdict",
+      "url": "https://www.upi.com/Archives/1988/05/27/Sleepwalker-acquitted-in-mother-in-laws-slaying/1299580708800/"
+    },
+    {
+      "label": "Contemporary reporting of the separate proceeding",
+      "url": "https://www.latimes.com/archives/la-xpm-1988-07-15-mn-7207-story.html"
+    },
+    {
+      "label": "CityNews retrospective (historical location)",
+      "url": "https://toronto.citynews.ca/2006/10/27/man-acquitted-of-sleepwalking-murder-running-for-school-trustee-in-durham/"
+    },
+    {
+      "label": "Published medical case report by the examining specialists (1994)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7939126/"
+    },
+    {
+      "label": "Clinical review of the historical case (2015)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4506454/"
+    },
+    {
+      "label": "Clinical review of the police's post-incident observations (2019)",
+      "url": "https://sleep.biomedcentral.com/counter/pdf/10.1186/s41606-019-0034-6.pdf"
+    },
+    {
+      "label": "Additional court report, including the separate attempted-murder proceeding",
+      "url": "https://ca.vlex.com/vid/r-v-parks-680567565"
+    }
+  ],
+  "artwork": "artwork-008.webp"
+}
