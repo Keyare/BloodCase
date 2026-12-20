@@ -1,18 +1,24 @@
-# Bloodcase Case 005 browser playtest
+# Bloodcase — four-case private browser playtest
 
-This is a private, static browser replay of the reviewed Case 005 revision 4. It is not the production app. It starts at briefing page 2 to resume the owner's interrupted test; Restart case returns to page 1.
+Cases 005–008, with curated historical cases, both trial roles, six graded choices per case, an optional seven-title recognition challenge, and a staged historical reveal. Source ledgers contain spoilers. No historical outcomes change in response to player score.
 
 ## Run locally
-The illustration is checked into this repository in a text-safe base64 form. Before running locally, decode it once from this directory:
 
+Serve the dist folder on a static web server (e.g. python3 -m http.server 8000 --directory dist). If artwork is distributed as .webp.base64 files, decode those before serving:
 ```sh
-python -c "import base64,pathlib; p=pathlib.Path('dist/artwork.webp'); p.write_bytes(base64.b64decode(pathlib.Path(str(p)+'.base64').read_text()))"
+python -c "import base64,pathlib; [p.with_suffix('').write_bytes(base64.b64decode(p.read_text())) for p in pathlib.Path('dist').glob('*.webp.base64')]"
 ```
 
-Serve the `dist` folder with an ordinary static web server (for example, `python3 -m http.server 8000 --directory dist`) and open the served address. No account, AI API, database, external runtime assets, or backend is required by the game itself. Hosted access is restricted to the owner.
+Run automated library tests: node test-library.cjs.
 
-The case text and all 36 scoring/feedback alternatives are extracted from `cases/canada/Bloodcase-Stage-C-Case-005-Pilot-Rev4.md` in the private BloodCase repository. Both roles and historical outcomes are preserved. The source links appear only after the final reveal. Evidence links are standard HTML anchors styled inline in light blue without underlines; native modal dialogs close without changing case state.
+## Progress and pack flow
 
-State is stored in the local browser only. Client-side case content and recognition answers are inspectable; this is deliberately not production anti-cheat or security. The generated graphic-novel streetscape is illustrative rather than a real photograph or case exhibit and is shared between the first two briefing screens; later scenes are text-led. No case data or decisions are sent to an analytics service.
+A stable case ID identifies each case. The browser randomly selects an unrevealed included case; in-progress trials resume and reaching the last reveal records history. Recognition-only reveals do not earn a full legal score. Completed and recognized cases are excluded from the new-case rotation. On exhaustion, the player may deliberately replay seen cases (no duplicates within a replay cycle), view the optional pack purchase explanation, or refresh the included catalog for new cases. Newly included cases take priority over replays. Replay recognition is a separate memory activity. The legacy Case 005 session is migrated if present.
 
-Owner-approved layout: rounded neutral grey/white buttons; location city and region followed by flag at far right; no second role-preference prompt after trial. No score changes.
+This is a static, owner-private prototype: progress is browser-local, not synchronized across devices; no backend, account management, billing, analytics, subscription entitlements, or AI API. Pack refresh checks the actual included static catalog, not an account. The pack purchase option does not conduct transactions. Client-side answers are inspectable. Production will need account-backed case history, entitlement checks, authoritative scoring, and privacy controls.
+
+## Presentation
+
+The existing dark visual design, neutral rounded buttons, equal unselected roles, location followed by right-aligned flag, standard light-blue inline evidence links and native dialogs remain intact. Original illustrations match era-specific clothing, architecture, vehicles and technology; graphic-novel print and colour style can reflect each era. Art is illustrative and never presented as an original photograph or an actual exhibit. Sources and legal case titles are hidden until the ending; courtroom choice wording is reconstructed for learning.
+
+Case 005 source extraction: build_case.py; the other cases are authored JSON with accompanying research and review ledgers.
