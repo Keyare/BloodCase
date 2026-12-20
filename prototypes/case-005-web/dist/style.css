@@ -56,3 +56,6 @@ dialog::backdrop{background:#000b}
 .loading{padding:40px 0;color:var(--muted)}
 @media(max-width:380px){.shell{padding-inline:16px}h1{font-size:32px}.story{font-size:16px}.role-picker{gap:8px}.brand{font-size:23px}.jurisdiction{font-size:12px;gap:5px;max-width:150px}.flag{font-size:19px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+.library-summary{margin:0 0 20px;font-size:17px;color:var(--muted)}
+.library-actions{display:grid;gap:12px;margin-top:20px}.library-actions .primary{margin:0}.library-actions .role-choice{font-weight:600}.pack-result{margin-top:14px}.pack-result p{margin-bottom:.6em}
