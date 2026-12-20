@@ -18,7 +18,9 @@ PLAYER:
 
 British Columbia, September 2016.
 
-Mina is 30. She came to Canada on a student visa that May. An experienced traveller, she lives in Burnaby, studies English in Vancouver, and hopes to find a job that will let her stay. Her boyfriend later remembers her learning a new musical instrument and looking ahead to life in Canada.
+Mina, 30, is reported missing. What begins as a missing-person investigation will lead to a murder charge.
+
+She came to Canada on a student visa that May. An experienced traveller, she lives in Burnaby, studies English in Vancouver, and hopes to find a job that will let her stay. Her boyfriend later remembers her learning a new musical instrument and looking ahead to life in Canada.
 
 One of her friends offers to take her to a Japanese restaurant to pick up a job application. They arrange to meet near her home on September 8, at 5:30 that afternoon.
 
