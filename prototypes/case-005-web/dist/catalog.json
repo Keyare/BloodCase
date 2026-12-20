@@ -1,0 +1,29 @@
+{
+  "catalogRevision": "pilot-4",
+  "cases": [
+    {
+      "caseId": "005",
+      "path": "case.json",
+      "included": true,
+      "packId": "pilot"
+    },
+    {
+      "caseId": "006",
+      "path": "cases/006.json",
+      "included": true,
+      "packId": "pilot"
+    },
+    {
+      "caseId": "007",
+      "path": "cases/007.json",
+      "included": true,
+      "packId": "pilot"
+    },
+    {
+      "caseId": "008",
+      "path": "cases/008.json",
+      "included": true,
+      "packId": "pilot"
+    }
+  ]
+}
