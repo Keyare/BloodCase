@@ -7,7 +7,7 @@
 | Case | Distinct experience | Status |
 |---|---|---|
 | 004 | Nineteenth-century circumstantial evidence and a historical trial | Research-gated: original record and contemporaneous legal directions still needed |
-| 005 | Modern investigation, corroboration, witness reliability | First controlled playtest candidate; explicit three-option role ledger, no deliberately absurd distractors, six decisions across the investigation and trial |
+| 005 | Modern investigation, corroboration, witness reliability | Playtest hold: incomplete trial evidence and context; re-author from both sides' broader records |
 | 006 | Historical forensic dispute and later review | Provisional paper test candidate; separate original-period evidence from later scientific review; review option difficulty and source/rights clearance |
 | 007 | Documented manipulation and circumstantial evidence | Research-gated: later appeal history and publication restrictions require checking; omitted alternative statutory route explicitly acknowledged |
 | 008 | Unusual legal issue arising from specialist evidence | Provisional paper test candidate; historical burden/classification and absence of competing expert testimony corrected after independent source review; full reported official text and publication clearance required |
@@ -19,7 +19,7 @@ All five contain research sources and proposed decision/reveal arcs. The six wor
 - Lead each story plan with the Edison audience motivations (mystery-solving, suspense, psychology, forensic interest). They inform story architecture, not a quota or a claim that every case contains every element.
 - One compelling discovery or reinterpretation should change the player's perspective; investigators' work deserves space where documented and relevant. Include consequential facts respectfully, not invented spectacle or unnecessary graphic/operational details.
 - The player's job is to make the strongest justified argument, not to change the historical verdict. Reward ethically sound prosecution and defence equally; acknowledge concessions when evidence is insufficient. All decisions show their objective, fixed available evidence and immediate explanatory feedback.
-- Partial credit is meaningful. Do not make the strongest strategy visually obvious, force a bad option, equate a different reasonable strategy with legal failure, or require typing. A plausible but narrow strategy may earn 1; the most complete targeted strategy earns 2; reserve 0 for material error. Equivalent strategies can tie. Prioritize completing this quality pass across all cases rather than ramping up quantity. Case 005 is the first candidate for user testing; Cases 006 and 008 still have some obvious choices to improve.
+- Partial credit is meaningful. Do not make the strongest strategy visually obvious, force a bad option, equate a different reasonable strategy with legal failure, or require typing. A plausible but narrow strategy may earn 1; the most complete targeted strategy earns 2; reserve 0 for material error. Equivalent strategies can tie. Prioritize completing this quality pass across all cases rather than ramping up quantity. Case 005's initial user test exposed a material evidence gap; re-author before reuse. Cases 006 and 008 still have some obvious choices to improve.
 - Reveal the real case in digestible stages, with optional prediction/reflection rather than compulsory post-game quizzes. No future evidence in original-trial choices. Sources unlock with the reveal.
 - Each session offers prosecution or defence; flags reflect the source jurisdiction's actual status. Regional catalog decisions remain unchanged.
 
@@ -34,8 +34,12 @@ Fictional test fixture Q-TEST-17: defence, step 3, E1–E2 revealed, 2/4 points 
 
 Seven real titles only; no dates, outcome hints or sources. Maintain stable order during the attempt and state on return; avoid implausible distractors. Recognition is knowledge/progress, not a financial discount or a requirement to buy. Confirm these transitions in separate live paper sessions before implementation.
 
+## Case 005 first playtest finding
+
+The returning defence player earned 8/10 across five decisions, but disputed missing context at Decision 4 and insufficient evidence to understand how the case reached trial at Decision 6. The latter was not played; no final score. The appellate reasons concentrated on a fragment of testimony while other salient evidence and both trial theories were missing. The user also flagged incorrect attribution in feedback (Sam reported Alex's alleged admission). Hold this packet; see the case file for new source leads. Gameplay designer owns actual player-facing material-evidence sufficiency; storyteller checks character attribution and the narrative bridge from investigation to charge/trial. This is a qualitative finding, not a test of market demand.
+
 ## Next stop
 
-1. Play Case 005 with a new or returning true-crime enthusiast, one decision at a time, default Casual progression (not lawyer mode). Test whether three credible actions feel challenging but fair, and whether the actual ending has emotional impact. Offer recognition normally; do not force a player to fail it.
+1. Rebuild and review Case 005's complete material evidence sequence before replaying with a new or returning true-crime enthusiast, one decision at a time, default Casual progression (not lawyer mode). Test whether three credible actions feel challenging but fair, and whether the actual ending has emotional impact. Offer recognition normally; do not force a player to fail it.
 2. Capture active duration, choices/time, hints, voluntary continuation, recognition and reveal experience with consent. Ask four brief questions: What kept you curious? What changed your interpretation? Did choices feel fair? Would you start another case?
 3. Review and refine 006/008; independently settle 004/007 source gaps. Test alternate roles and recognition branches separately with fresh fixtures. Only scale beyond five after the paper loop reliably delivers the intended experience.
