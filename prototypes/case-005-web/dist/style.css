@@ -89,13 +89,11 @@ dialog::backdrop{background:#000b}
 @media(hover:hover){:root[data-theme="light"] .primary:hover{background:#d7d7da;border-color:#b4b4b9}:root[data-theme="light"] .choice:hover,:root[data-theme="light"] .role-choice:hover{background:#f3f3f5;border-color:#777980}}
 
 /* Review only: forward cannot unlock unvisited pages. */
-.case-nav{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:10px 0 0}
+.case-nav{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:18px 0 0}
 .case-nav[hidden]{display:none}
-.review-control{color:var(--ink);border:1px solid var(--border);background:var(--panel);border-radius:999px;min-height:36px;min-width:84px;padding:5px 14px;font-size:14px;font-weight:600}
+.review-control{color:var(--ink);border:1px solid var(--border);background:var(--panel);border-radius:50%;width:48px;height:48px;flex:0 0 48px;padding:0;display:grid;place-items:center;font-size:26px;font-weight:500;line-height:1}
 .review-control:disabled{opacity:.48}
 @media(hover:hover){.review-control:not(:disabled):hover{border-color:var(--muted)}}
-.case-nav+main{padding-top:12px}
-.case-nav[hidden]+main{padding-top:24px}
 .locked-choice:disabled{opacity:.65;cursor:default;background:#25262a;border-color:#45464a;color:var(--muted)}
 .locked-choice.chosen:disabled{opacity:1;background:#313237;border-color:#8a8b8f;color:var(--ink)}
 .locked-choice .letter{color:inherit}
