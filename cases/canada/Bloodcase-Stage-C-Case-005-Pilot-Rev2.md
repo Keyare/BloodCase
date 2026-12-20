@@ -16,15 +16,15 @@ PLAYER:
 
 British Columbia, September 2016.
 
-Mina is 30, studying English in Canada and looking for work so she can stay. She's learning a musical instrument. A friend offers to help her apply for a job. They arrange to meet on September 8.
+Mina is 30, a student from Japan living in Burnaby and studying English in Vancouver. She's learning a musical instrument and looking for work to extend her stay in Canada. A friend offers to help her get a restaurant job application; they arrange to meet near her residence on September 8.
 
-His messages go unread. Mina misses the appointment. Her boyfriend also gets no reply. She is reported missing on September 12.
+The friend's messages go unread. Mina misses the appointment. Her boyfriend cannot reach her either, and reports her missing on September 12.
 
 What happened between Mina's last known activities and that missed appointment?
 
 [Follow the investigation]
 
-*Source: AF ¶¶21, 34–35; background and attributed witness evidence, communications entered at trial. No dramatized words.*
+*Source: AF ¶¶21, 34–35; background and attributed witness evidence, communications entered at trial. [VPD, 15 September 2016](https://vpd.ca/news/2016/09/15/police-continue-search-for-missing-japanese-student/) confirms residence and boyfriend's report. No dramatized words.*
 
 ### H2 — The man in the photograph
 
@@ -34,7 +34,7 @@ Police trace Mina's last credit-card purchases on September 8 to downtown Vancou
 
 Sam's daughter sends him a photograph from the appeal, asking whether the man is his brother, Alex. Sam recognizes him. According to Sam, Alex ends their first call abruptly. Later, Alex tells Sam he had been dating the missing woman.
 
-The search now has a name. But finding Mina is still the priority.
+Sam has identified his brother. The police are still looking for Mina.
 
 [Continue]
 
@@ -44,19 +44,21 @@ The search now has a name. But finding Mina is still the priority.
 
 PLAYER:
 
-Alex tells Sam where Mina's body can be found. Sam passes that information to police. On September 28, the search ends when they find her body concealed in a suitcase.
+The following day, September 28, Alex tells Sam he intends to end his life and discloses where Mina's body can be found. Later that day, Sam goes to the RCMP in Vernon with the information.
 
-Police have linked Alex to her final known activities and to the discovery. But finding her does not establish how she died.
+Vancouver police find Mina's body concealed in a suitcase on the grounds of a mansion in the West End, near Davie and Nicola streets. The tip has led them to her. The RCMP arrest Alex in Vernon on the same day, and he is initially charged with improperly interfering with human remains.
+
+Police have linked Alex to Mina's final known activities and the discovery. But finding her does not establish how she died.
 
 [Open the court file]
 
-*AF ¶22; J ¶¶8, 12–13; independent recovery and attributed tip.*
+*AF ¶¶22–23; J ¶¶8, 12–14; independent recovery and attributed tip. [VPD, 29 September 2016](https://vpd.ca/news/2016/09/29/body-found-in-west-end-neighbourhood/) and [VPD, 10 February 2017](https://vpd.ca/news/2017/02/10/murder-charges-laid-in-death-of-japanese-student/) confirm recovery location, arrest and initial charge. No suicide method or concealment mechanics.*
 
 ## The case file — charges and issue in dispute
 
 PLAYER:
 
-Alex is charged with second-degree murder and an offence involving improper interference with Mina's remains. You're reviewing a curated file of the evidence and arguments presented in court.
+On February 10, 2017, the police announce a further charge: second-degree murder. The case reaches a jury trial in 2018. Alex faces both that charge and the earlier charge concerning Mina's remains. You're reviewing a curated file of the evidence and arguments presented in court, not a full transcript. The record does not establish the prosecutor's precise reasoning for laying charges.
 
 **Crown's theory:** Alex became angry when Mina needed to leave for another appointment and deliberately harmed her, causing her death. The Crown alleged asphyxiation, not an established medical finding. His subsequent behaviour and words, the prosecution argues, point to responsibility and murder intent.
 
@@ -66,7 +68,7 @@ Second-degree murder here does not require planning beforehand. The Crown must p
 
 [Begin trial]
 
-*AF ¶¶1, 38–42; RF statement of facts ¶¶6–8 (printed pp. 2–3), ¶¶29–30. See also J ¶¶23–25, 85–89. Actual charge for remains: s.182(b); murder intent pleaded and instructed under s.229(a). Theories summarized prospectively; no claim they were formally admitted before the trial decisions.*
+*[VPD, 10 February 2017](https://vpd.ca/news/2017/02/10/murder-charges-laid-in-death-of-japanese-student/); AF ¶¶1, 38–42; RF statement of facts ¶¶6–8 (printed pp. 2–3), ¶¶29–30. See also J ¶¶23–25, 85–89. Actual charge for remains: s.182(b); murder intent pleaded and instructed under s.229(a). Theories summarized prospectively; no claim they were formally admitted before the trial decisions.*
 
 ## D1 — What the investigation establishes
 
@@ -76,7 +78,7 @@ Evidence board:
 
 - Card records and surveillance back up Mina's meeting with Alex.
 - Surveillance from the period Mina was missing also shows Alex with a large suitcase; no exact match is established here.
-- A staff member at Alex's residence recalls him describing their relationship, then saying it would not work out.
+- A staff member at the shelter where Alex was staying recalls him describing his relationship with Mina. A few days later, the employee says, Alex told her things would not work out.
 - Police independently confirmed the information Sam relayed about where Mina's body could be found.
 
 CROWN | Objective: Decide what the investigation can establish most securely.
@@ -97,9 +99,9 @@ DEFENCE | Objective: Place the investigation's findings in their proper scope.
 
 PLAYER:
 
-The pathologist cannot establish the cause of death; there are no specific visible injuries that establish it. The evidence is compatible with the Crown's explanation, but possible overdose and other medical explanations are not ruled out.
+The pathologist cannot determine how Mina died. The condition of her remains, inconclusive toxicology and absence of specific visible injuries limit what the examination can establish. Asphyxiation is possible, but the pathologist cannot rule out a medication overdose or other medical causes.
 
-A toxicologist detects traces of two medications. The concentration at death and actual drug effects cannot be established. Records indicate Mina had not obtained prescriptions for or bought those medications in Canada. Alex had been prescribed them.
+A toxicologist detects traces of a sleeping medication and an anti-anxiety medication. The expert cannot establish their concentration in Mina's system at death or their actual effect on her. The records show Mina had not been prescribed or purchased those medications in Canada, while Alex had prescriptions. That is a possible link, not evidence that Alex supplied or administered them.
 
 CROWN | Objective: Respond to the medical challenge to causation.
 
@@ -119,7 +121,7 @@ DEFENCE | Objective: Challenge the prosecution's explanation of death without ov
 
 PLAYER:
 
-In a police interview, Alex says he knew Mina had another appointment, describes the encounter as rushed and suddenly heated, and says events went wrong. He says he is at fault, offers a future confession, but expresses uncertainty about exactly how Mina died. Police witnesses interpreted a gesture he made when asked how Mina died as suggesting interference with breathing; the defence challenges that interpretation and points out the interview was not filmed. The witness account is not proof of what happened to Mina. In a later letter to his father, Alex denies premeditation.
+In a police interview, Alex says he knew Mina had another appointment, describes the encounter as rushed and suddenly heated, and says events went wrong. He says he is at fault, tells police he intends to send Mina's family a full confession, but expresses uncertainty about exactly how Mina died. Police witnesses interpreted a gesture he made when asked how Mina died as suggesting interference with breathing; the defence challenges that interpretation and points out the interview was not filmed. The witness account is not proof of what happened to Mina. In a later letter to his father, Alex says the events were not planned beforehand.
 
 The prosecution treats these statements as admissions of unlawful responsibility. The defence disputes that interpretation.
 
@@ -141,9 +143,9 @@ DEFENCE | Objective: Contest the inference that Alex confessed to murder.
 
 PLAYER:
 
-There is another piece of evidence the prosecution wants the jury to hear. Sam testified Alex had previously said he had done “something bad”; later, discussing Mina, Alex said “it’s true.” The judge excludes Sam’s interpretation of what the latter meant.
+There is another piece of evidence the prosecution wants the jury to hear. Sam testified that Alex had told him on September 21 that he had done “something bad”; after the public appeal on September 27, while they were discussing Mina, Alex said “it’s true.” The judge excludes Sam’s interpretation of what the latter meant.
 
-Sam reported that Alex had attempted suicide shortly before the telephone call. The Crown relies on that surrounding context, but distress itself does not establish guilt. At a separate admissibility hearing, Sam says the call between Alex and his wife began with a reference to the missing student. He initially recalls the words “I did it” and “I killed her.” Confronted with his earlier, less certain account (one phrase or the other), he concedes he cannot give the exact words. He heard only fragments and could not hear the wife.
+Sam reported that after giving him the location of the body on September 28, Alex attempted suicide and survived. Alex then called his estranged wife using Sam's phone. Sam was nearby and heard parts of Alex's side of the call, not his wife's. The Crown relies on the surrounding context, but distress itself does not establish guilt. At a separate admissibility hearing held without the jury, Sam says Alex began the call by referring to the missing student. He initially recalls the words “I did it” and “I killed her.” Confronted with his earlier, less certain account (one phrase or the other), he concedes he cannot give the exact words. He heard only fragments and could not hear the wife.
 
 Should the testimony be heard at all? Admission means jurors can consider it, not that the judge has found it true.
 
@@ -161,7 +163,7 @@ DEFENCE | Objective: Prevent ambiguous language being treated as an established 
 
 PLAYER (after choice, distinct historical result):
 
-The judge admits the testimony. When Sam returns to the witness stand before the jury, he recalls the gist of a possible admission but cannot say precisely what Alex said, what prompted it, or even whether those words concerned Mina. Sam says he was not trying to listen and recalls stress and alcohol use. The judge later tells jurors to disregard this evidence if they are unsure what Alex said or meant. No one has recovered the complete exchange.
+The judge admits the testimony. When Sam returns to the witness stand before the jury, he recalls the gist of a possible admission but cannot say precisely what Alex said, what prompted it, or even whether those words concerned Mina. Sam says he was not trying to listen, that he himself was under considerable stress at the time and had consumed alcohol. The judge later tells jurors to disregard this evidence if they are unsure what Alex said or meant. The court had no complete account of the exchange.
 
 *J ¶¶11–22, 64, 71, 80–84; AF ¶46; RF ¶¶11–12, 26–28. The ruling is fixed, not caused by the player's move.*
 
@@ -197,9 +199,9 @@ A guilty verdict requires proof beyond reasonable doubt of both unlawful causati
 
 CROWN | Objective: Make the most persuasive legally complete case for murder on this record.
 
-- A (1) The records and successful recovery connect Alex to Mina; his conduct and words strongly support responsibility. **Feedback:** A credible circumstantial argument, but it does not expressly confront the non-homicidal possibility and the separate mental element.
-- B (2) Alex described a suddenly heated encounter, then made statements that may acknowledge responsibility. The concealed remains and corroborated tip support the Crown’s interpretation, not medical certainty. If jurors infer he unlawfully killed Mina and intended death or intended injury he knew was likely to cause death and was reckless about whether death resulted, both beyond reasonable doubt, convict of murder. **Feedback:** Strong. You have stated an inference from the whole record and preserved every necessary burden.
-- C (1) If the jury gives little weight to the overheard fragment, it should concentrate on the medical findings, interview and letter. **Feedback:** A sensible alternative emphasis, but these still require a full argument about cause and intent.
+- A (1) The footage, recovery and admitted concealment connect Alex to Mina. His remarks add support to an inference of responsibility. Ask the jury to assess these together. **Feedback:** A credible circumstantial argument, but it does not expressly confront the non-homicidal possibility and the separate mental element.
+- B (2) The heated encounter, possible admissions and concealment support the Crown's theory despite uncertain pathology. Convict of murder only if unlawful causation and the required intent are both proved beyond reasonable doubt. **Feedback:** Strong. You have addressed the whole record and preserved every necessary burden, including both forms of murder intent explained in the case file.
+- C (1) Even if the jury doubts Sam's account, Alex's police interview and letter remain relevant. The pathology does not rule out the Crown's explanation; focus on that evidence. **Feedback:** A sensible alternative emphasis, but these still require a full argument about cause and intent.
 
 DEFENCE | Objective: Make the strongest legally complete argument against conviction for murder.
 
@@ -215,7 +217,7 @@ DEFENCE | Objective: Make the strongest legally complete argument against convic
 
 PLAYER:
 
-The jurors ask the judge to clarify bodily harm in connection with the murder and manslaughter directions. After consulting counsel, the judge repeats the statutory definition; the same definition applies, while the mental requirements differ. The jury continues deliberating.
+The jurors ask the judge to clarify bodily harm in connection with murder and manslaughter. After consulting counsel, the judge repeats the statutory definition: harm that interferes with health or comfort and is more than fleeting or trivial. The definition is the same for both offences. What distinguishes murder is the required state of mind, not a separate definition of injury. The jury continues deliberating.
 
 Optional reflection: Based on the evidence you've seen, which argument would you have found most persuasive? (No points, no mandatory response.)
 
@@ -287,3 +289,9 @@ This revision responds to the first defence playtest, which stopped before Decis
 | D6 | All prior material and plain-language homicide elements | Closings address lawful/non-homicidal alternative, unlawful causation, and distinct intent; feedback relies only on visible material. |
 
 Next: replay from H1 with no score carried forward, preferably with a reader who has not seen source material; test both counsel roles separately and measure actual pacing. Recognition remains available but its difficulty must be tested on an unrevealed case. Correct/incorrect branches have not been implemented or live-tested. This is a revised candidate, not a release.
+
+## Audience comprehension review — two passes (20 December 2026)
+
+**Pass 1:** Audience reviewer read the actual player-facing sequence and identified missing specificity or context in the job appointment/missing report, surveillance and recovery/charge progression, the forensic uncertainty and medication categories, the confession offer, the identity of the wife and chronology of the overheard conversation, whose stress/alcohol use mattered, the separate court hearing, closing-choice comparability and the jury's bodily-harm question. The surveillance-still correction was prompted by the owner's ongoing replay. The director checked contemporary police releases and existing AF/RF/J references; corrected the revised draft without inventing facts or revealing the outcome early.
+
+**Pass 2:** Audience reviewer reread H1–E5 after those corrections and reported **PASS for audience comprehension for controlled paper playtest**. No blocking questions remained. The exact medical cause, interpretation of individual remarks and precise charge-laying rationale are genuinely unresolved in the available sources; do not fill them with conjecture. An optional repetitive sentence was noted, not a blocker. Pacing, actual player satisfaction, both live routes, independent professional legal/publication clearance and full trial record verification remain outstanding. No claim of market demand or production approval.
