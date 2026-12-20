@@ -474,5 +474,28 @@
     "R. v. Nette",
     "R. v. Harbottle"
   ],
-  "correct": "R. v. Schneider"
+  "correct": "R. v. Schneider",
+  "caseId": "005",
+  "title": "The Missing Hours",
+  "location": "Vancouver, British Columbia",
+  "flag": "🇨🇦",
+  "artwork": "artwork.webp",
+  "sources": [
+    {
+      "label": "Supreme Court judgment",
+      "url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/19524/1/document.do"
+    },
+    {
+      "label": "Prosecution submission",
+      "url": "https://www.scc-csc.ca/pdf/case-documents/39559/FM010_Appellant_Her-Majesty-the-Queen.pdf"
+    },
+    {
+      "label": "Defence submission",
+      "url": "https://www.scc-csc.ca/pdf/case-documents/39559/FM020_Respondent_William-Victor-Schneider.pdf"
+    },
+    {
+      "label": "Case docket",
+      "url": "https://www.scc-csc.ca/cases-dossiers/search-recherche/39559/"
+    }
+  ]
 }
