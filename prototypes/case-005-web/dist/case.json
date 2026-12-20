@@ -3,7 +3,7 @@
     {
       "id": "H1",
       "title": "The Missing Hours",
-      "story": "British Columbia, September 2016.\n\nMina is 30. She came to Canada on a student visa that May. An experienced traveller, she lives in Burnaby, studies English in Vancouver, and hopes to find a job that will let her stay. Her boyfriend later remembers her learning a new musical instrument and looking ahead to life in Canada.\n\nOne of her friends offers to take her to a Japanese restaurant to pick up a job application. They arrange to meet near her home on September 8, at 5:30 that afternoon.\n\nHe messages Mina. His messages from late afternoon onwards remain unread. She never arrives.\n\nThe following weekend Mina and her boyfriend have plans. He messages her to see whether she'll come over on Saturday or Sunday. That message remains unread, too. As the weekend passes, his concern grows.\n\n**September 12:** Mina is reported missing. Her boyfriend has contacted police. What happened to the woman who had been making plans for her future?",
+      "story": "Mina is 30. She came to Canada on a student visa that May. An experienced traveller, she lives in Burnaby, studies English in Vancouver, and hopes to find a job that will let her stay. Her boyfriend later remembers her learning a new musical instrument and looking ahead to life in Canada.\n\nOne of her friends offers to take her to a Japanese restaurant to pick up a job application. They arrange to meet near her home on September 8, at 5:30 that afternoon.\n\nHe messages Mina. His messages from late afternoon onwards remain unread. She never arrives.\n\nThe following weekend Mina and her boyfriend have plans. He messages her to see whether she'll come over on Saturday or Sunday. That message remains unread, too. As the weekend passes, his concern grows.\n\n**September 12:** Mina is reported missing. Her boyfriend has contacted police. What happened to the woman who had been making plans for her future?",
       "next": "Follow the investigation"
     },
     {
@@ -497,5 +497,7 @@
       "label": "Case docket",
       "url": "https://www.scc-csc.ca/cases-dossiers/search-recherche/39559/"
     }
-  ]
+  ],
+  "briefingDate": "September 2016",
+  "countryCode": "CA"
 }
