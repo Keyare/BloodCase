@@ -1,0 +1,28 @@
+const assert=require('node:assert/strict');
+const L=require('./dist/library.js');
+const ids=['005','006','007','008'];
+const lib=L.newLibrary();
+const done=[];
+for(let i=0;i<4;i++){
+ const pick=L.choose(lib,ids,{random:()=>0.51});assert(pick);assert(!done.includes(pick.id));done.push(pick.id);
+ const s=L.newSession(pick.id);
+ if(i===0){L.markRecognition(lib,s,true,'2026-12-20');s.recognized=true;}else for(let j=1;j<=6;j++)s.answers['D'+j]={letter:'A',points:2};
+ L.markRevealed(lib,s,'2026-12-20');
+ const r=lib.records[pick.id];assert(r.revealedAt);assert.equal(Boolean(r.fullCompletedAt),i!==0);assert.equal(r.fullPlaythroughs,i===0?0:1);
+ L.markRevealed(lib,s,'2026-12-20');assert.equal(r.fullPlaythroughs,i===0?0:1);
+}
+assert.equal(L.unseen(lib,ids).length,0);assert.equal(L.choose(lib,ids),null);
+assert.equal(L.choose(lib,[...ids,'009']).id,'009');
+const original=JSON.stringify(lib.records);
+const replayed=[];
+for(let i=0;i<4;i++){
+ const p=L.choose(lib,ids,{replay:true,random:()=>0.2});assert(p.replay);assert(!replayed.includes(p.id));replayed.push(p.id);
+ const s=L.newSession(p.id,{replay:true});const previous=L.record(lib,p.id).firstRecognition;L.markRecognition(lib,s,true,'2026-12-20');L.markRevealed(lib,s);assert.equal(L.record(lib,p.id).firstRecognition,previous);assert.equal(L.record(lib,p.id).memoryRecognitions,1);
+}
+assert.equal(L.choose(lib,ids,{replay:true}),null);
+const old={page:26,role:'defence',answers:Object.fromEntries(Array.from({length:6},(_,i)=>['D'+(i+1),{letter:'A',points:2}])),attempted:false,recognized:false};
+const data=require('./dist/case.json');
+const migrated=L.migrateLegacy(old,[data]);assert.equal(migrated.active.caseId,'005');assert(migrated.records['005'].fullCompletedAt);assert.equal(migrated.records['005'].legalScore,12);
+const fresh=L.migrateLegacy(null,[data]);assert.equal(fresh.active,null);assert.equal(Object.keys(fresh.records).length,0);
+assert(L.validateSaved(JSON.parse(JSON.stringify(lib))));
+console.log('PASS: no-repeat random cycle, recognition-only versus full trial, idempotent completion, replay cycle, new releases, legacy progress migration.');
