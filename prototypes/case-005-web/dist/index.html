@@ -3,17 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="dark">
+<meta name="color-scheme" content="dark light">
 <meta name="description" content="Private Bloodcase case-library playtest">
 <title>Bloodcase</title>
-<link rel="stylesheet" href="style.css">
+<script src="theme.js?v=5"></script>
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <div class="shell">
 <header class="masthead">
- <div class="brand"><span class="blood">BLOOD</span>CASE</div><div class="jurisdiction"><span id="location"></span><span id="flag" class="flag" aria-label="Canada" role="img"></span></div>
+ <div class="brand"><span class="blood">BLOOD</span>CASE</div><div class="jurisdiction"><span id="location"></span><img id="flag" class="flag" alt="" width="32" height="16" hidden></div>
  <span class="case-id" id="case-label"></span>
- <span id="role-badge" class="role-label"></span>
+ <div class="header-tools"><span id="role-badge" class="role-label"></span><button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to light mode">Light mode</button></div>
 </header>
 <div id="progress" class="progress" aria-label="Case progress"><div id="progress-bar"></div></div>
 <main id="game" aria-live="polite">
@@ -23,6 +24,6 @@
 </div>
 <dialog id="detail-dialog" aria-labelledby="detail-title"><div class="dialog-top"><span class="eyebrow" id="dialog-type">CASE DETAIL</span><button class="close" id="close-dialog" aria-label="Close detail">×</button></div><h2 id="detail-title"></h2><div id="detail-body"></div></dialog>
 <noscript>This browser prototype needs JavaScript to play.</noscript>
-<script src="library.js"></script>
-<script src="game.js"></script>
+<script src="library.js?v=5"></script>
+<script src="game.js?v=5"></script>
 </body></html>
