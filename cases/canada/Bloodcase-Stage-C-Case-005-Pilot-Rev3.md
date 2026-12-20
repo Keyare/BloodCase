@@ -1,6 +1,6 @@
 # BloodCase 005 — The Missing Hours
 
-**AUTHOR-ONLY:** Third-pass paper prototype for controlled replay (not production clearance). **Narrative hold:** owner rejected the over-compressed prosecution case file/Decision 1 presentation; do not resume unchanged. Rev2 remains the accepted narrative benchmark, while Rev3 introduced role selection and optional details. Canada 🇨🇦 | British Columbia | Casual. Both roles. Target: 10–15 minutes per role; confirm pacing in blind tests. Original packet unchanged. Content note: death, bereavement and non-graphic reference to a suicide attempt. No graphic descriptions. Pseudonyms during play.
+**AUTHOR-ONLY:** Third-pass paper prototype for controlled replay (not production clearance). **Narrative hold:** owner rejected the over-compressed prosecution case file/Decision 1 presentation; do not resume unchanged. Use [Revision 4](Bloodcase-Stage-C-Case-005-Pilot-Rev4.md) for the new story-first controlled replay. Rev2 remains the accepted narrative benchmark, while Rev3 introduced role selection and optional details. Canada 🇨🇦 | British Columbia | Casual. Both roles. Target: 10–15 minutes per role; confirm pacing in blind tests. Original packet unchanged. Content note: death, bereavement and non-graphic reference to a suicide attempt. No graphic descriptions. Pseudonyms during play.
 
 ## Audience promise and delivery rules (author-only)
 
