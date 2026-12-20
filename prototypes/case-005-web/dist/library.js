@@ -2,7 +2,7 @@
 "use strict";
 (function(root){
 function newLibrary(){return {version:2,screen:"case",active:null,records:{},replaySeen:[]};}
-function newSession(caseId,{page=0,replay=false,attempted=false}={}){return {caseId,page,visited:[page],role:null,answers:{},recognized:false,attempted,recognitionOrder:null,replay,runId:Date.now().toString(36)+"-"+Math.random().toString(36).slice(2)};}
+function newSession(caseId,{page=0,replay=false,attempted=false,training=false}={}){return {caseId,page,visited:[page],role:null,answers:{},recognized:false,attempted,recognitionOrder:null,replay,training:!!training&&!replay,runId:Date.now().toString(36)+"-"+Math.random().toString(36).slice(2)};}
 // Only pages actually visited during the current run can be reviewed. Older saves
 // have no review trail: infer sequential pages, and conservatively reconstruct
 // the pre-recognition portion from the role/answered decisions.
@@ -51,8 +51,10 @@ function record(lib,id){return lib.records[id]||(lib.records[id]={revealedAt:nul
 function unseen(lib,ids){return ids.filter(id=>!lib.records[id]?.revealedAt);}
 function replayRemaining(lib,ids){return ids.filter(id=>lib.records[id]?.revealedAt&&!lib.replaySeen.includes(id));}
 function randomPick(pool,random=Math.random){return pool.length?pool[Math.min(pool.length-1,Math.floor(random()*pool.length))]:null;}
-function choose(lib,ids,{replay=false,random=Math.random}={}){
+function choose(lib,ids,{replay=false,random=Math.random,trainingCaseId=null}={}){
  const pool=unseen(lib,ids);
+ // A first-time player gets one guided case; subsequent unseen cases remain random.
+ if(!replay&&pool.includes(trainingCaseId)&&!ids.some(id=>lib.records[id]?.revealedAt))return {id:trainingCaseId,replay:false,training:true};
  if(pool.length)return {id:randomPick(pool,random),replay:false};
  if(replay){const p=replayRemaining(lib,ids);if(p.length)return {id:randomPick(p,random),replay:true};}
  return null;
