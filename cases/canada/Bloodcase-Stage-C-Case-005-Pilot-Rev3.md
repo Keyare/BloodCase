@@ -36,11 +36,13 @@ PLAYER:
 
 Her last credit-card purchases on September 8 lead police to downtown Vancouver. Security footage shows Mina walking and making purchases with an unidentified man. One video filmed near Seymour and Hastings streets that afternoon shows them together.
 
-**September 27:** Police publish two surveillance stills. Sam's daughter sends him one of the stills and asks if the man is his brother, Alex. Sam recognizes him.
+**September 27:** Police publish two [surveillance stills](#evidence-appeal). Sam's daughter sends him one of the stills and asks if the man is his brother, Alex. Sam recognizes him.
 
 Sam calls Alex about the photograph. Sam says Alex hangs up without answering. When they speak in person in Vernon that evening, Alex tells Sam he'd been on three dates with Mina.
 
 [Continue]
+
+*Optional pop-up `evidence-appeal`: The two images came from footage recorded near Seymour and Hastings at 1:27 p.m. on September 8. The initial police appeal described an unidentified man estimated to be about 30, in a baseball cap, dark jacket and jeans, carrying two bags. The age was an estimate from the appeal, not confirmed identity or age. Source: contemporary report of RCMP appeal [Georgia Straight, 27 September 2016](https://www.straight.com/news/795511/burnaby-rcmp-seek-person-interest-search-missing-japanese-student-natsumi-kogawa). Use text descriptions during pseudonym play; don't display actual identifiable photos or spoiler-bearing source URLs before the reveal. Optional curiosity, not a scoring input.*
 
 *AF ¶¶22, 33; J ¶¶8–11; RF ¶11; identification and conversations attributed to Sam. Contemporary reporting of the RCMP appeal confirms the street location and two surveillance stills: [Georgia Straight, 27 September 2016](https://www.straight.com/news/795511/burnaby-rcmp-seek-person-interest-search-missing-japanese-student-natsumi-kogawa). The earlier playtest phrasing left the footage location and publication mechanism vague; corrected at player request. No claim the camera was in a bank.*
 
