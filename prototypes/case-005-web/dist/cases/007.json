@@ -1,0 +1,465 @@
+{
+  "caseId": "007",
+  "title": "A Familiar Stranger",
+  "location": "St. Thomas, Ontario",
+  "flag": "🇨🇦",
+  "scenes": [
+    {
+      "id": "H1",
+      "title": "A Familiar Stranger",
+      "story": "Content note: intimate-partner violence, harassment and reference to sexual assault; no graphic detail.\n\nSt. Thomas, Ontario, 2007.\n\nTaylor and Morgan met in 1998, married two years later and had a daughter in 2003. By 2006 they had bought a home. But the marriage was breaking down.\n\nTaylor asked Morgan to move out in January. She invited him back several weeks later, then asked him to leave again because the trust between them had broken down. In March they signed a separation agreement that made Taylor their daughter's primary caregiver.\n\nMorgan rented an apartment, but he was often still at the family house. He later described helping with chores and meals while Taylor worked. Their separation had not brought an end to their dealings with one another.",
+      "next": "Continue the story"
+    },
+    {
+      "id": "H2",
+      "title": "The online confidant",
+      "story": "Taylor accepted a Facebook friend request from Alex, a man who presented himself as recently divorced. He asked for advice about a relationship. They exchanged messages.\n\nOn June 3, Taylor told Morgan she wanted to make the separation final. Morgan replied by text, including a farewell.\n\nThe next day she messaged Alex. She explained that she wanted to formalize the separation, but believed Morgan was still hoping she would change her mind.\n\nTaylor's brother planned to move in with her and help share expenses. On June 7, she sent Alex another message advising him not to pressure the other person in his relationship. She urged him to concentrate on his own life.\n\nThat conversation would become part of a murder trial.",
+      "next": "Continue"
+    },
+    {
+      "id": "H3",
+      "title": "A death at home",
+      "story": "On June 7, police found Taylor dead at home. Morgan was there, alive but apparently unresponsive. He was taken to hospital.\n\nAt trial Morgan acknowledged that he had caused Taylor's death, but maintained that he had not meant to kill her. The prosecution alleged otherwise.\n\nThe proceedings also examined the messages Taylor had exchanged, the efforts Morgan had made to save the marriage, and concerns she had expressed to people close to her.\n\nMorgan faces a first-degree murder trial. The issue is not simply who was involved; it is whether the evidence establishes murder and, if so, what would make it first-degree murder.\n\nYou have the initial case briefing. Which side will you represent?",
+      "next": "Choose your role"
+    },
+    {
+      "id": "FILE",
+      "title": "The charges and competing accounts",
+      "story": "The Crown alleges that Morgan intended to kill Taylor and that the circumstances support first-degree murder. Morgan's evidence is that he wanted a conversation and hoped to reconcile; he denies an intention to kill.\n\nThe jury has to determine whether the Crown proves murder beyond reasonable doubt. Intent to kill, or intent to cause bodily harm known to be likely to cause death while reckless as to whether death results, can establish murder. If that mental element remains unproved but Morgan unlawfully caused the death, manslaughter may be an available verdict.\n\nIf murder is proved, the jury must then assess whether it is first-degree. At this trial there are three routes alleged: a planned and deliberate murder, a murder committed while committing criminal harassment with a particular intention to frighten, and a murder while committing sexual assault. There is also second-degree murder if the added first-degree elements are not proved.\n\nThis replay explores the first two routes in depth and the jury directions. It acknowledges the third but does not simulate its sensitive evidence. No conclusion on the first two routes alone can dispose of the entire historical case.",
+      "next": "Examine the messages"
+    },
+    {
+      "id": "D1a",
+      "title": "Someone Taylor already knew",
+      "story": "Alex was not a divorced stranger. Morgan had created the account himself. He explained that he wanted to learn how Taylor really felt about him, using the guise of asking relationship advice.\n\nAs they exchanged messages, he learned more about her plans to separate. Taylor discovered the false identity and told friends that Morgan was using it to obtain information about her. She continued sending messages after discovering who was behind the account. The record does not date that discovery precisely, but the Crown argued that her final advice about boundaries bore on Morgan’s knowledge of her wishes.\n\nMorgan's efforts to salvage the marriage also included asking Taylor's relatives and a friend how he might win her back.\n\nThe messages reveal an imbalance: Taylor was dealing with a separation while Morgan was secretly trying to discover her intentions. The prosecution will argue that the deception is significant. The defence will distinguish what the account reveals about the relationship from what it establishes about the death.",
+      "next": "Decision 1"
+    },
+    {
+      "id": "D1",
+      "title": "What the false profile proves",
+      "story": "How should a lawyer use the discovered deception?",
+      "next": "Continue",
+      "roles": {
+        "prosecution": {
+          "objective": "Build the inference from the digital exchanges without overclaiming.",
+          "options": [
+            {
+              "letter": "A",
+              "points": 1,
+              "text": "Use the messages to establish the breakdown of the marriage.",
+              "feedback": "Useful context, but the concealed identity helps explain why the messages matter beyond ordinary relationship problems."
+            },
+            {
+              "letter": "B",
+              "points": 2,
+              "text": "Connect the concealed identity to Morgan's effort to obtain information Taylor had not chosen to share with him.",
+              "feedback": "The account and its use are supported by the record. They show deceptive monitoring, but don't alone prove homicidal intent."
+            },
+            {
+              "letter": "C",
+              "points": 1,
+              "text": "Focus on what Taylor told her friends when she exposed the profile.",
+              "feedback": "This confirms her discovery, but the content and purpose of the exchanges add important context."
+            }
+          ]
+        },
+        "defence": {
+          "objective": "Limit what can legitimately be inferred from the false account.",
+          "options": [
+            {
+              "letter": "A",
+              "points": 2,
+              "text": "Acknowledge Morgan's deception, but distinguish the wish to gather information from an intention to cause death.",
+              "feedback": "You confront the evidence rather than deny it; its bearing on murder needs the rest of the record."
+            },
+            {
+              "letter": "B",
+              "points": 1,
+              "text": "Use their continued exchanges to test how Taylor understood the messages.",
+              "feedback": "Relevant, so long as continued communication is not assumed to erase deception or fear."
+            },
+            {
+              "letter": "C",
+              "points": 1,
+              "text": "Ask the jury to examine the full context of the relationship advice.",
+              "feedback": "Fair, but it is also important to address the proven identity and its purpose directly."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "D2a",
+      "title": "The things she told friends",
+      "story": "The online deception was not the only concern. Evidence at trial described Morgan monitoring Taylor's phone contacts and attempting to gain access to her private communications. Morgan suspected an affair; the fact that he suspected one did not establish that it occurred.\n\nSeveral friends knew that Taylor was upset and worried about his behaviour.\n\nOne friend recalled a conversation shortly before Taylor's death. Taylor described a concerning statement Morgan had made about being able to kill someone. The friend reported that Taylor was crying and afraid that he might harm either himself or her if she left.\n\nAt the time, the law listed prohibited conduct such as repeatedly following or communicating with a person or someone they know, watching the places where they live or work or are present, or threatening the person or a family member. The Crown must prove that Morgan acted without lawful authority, knowing Taylor was being harassed or recklessly disregarding that risk, and that the conduct actually caused reasonable fear for her own safety or the safety of someone she knew.\n\nThe question is not whether the lawyers think Taylor ought to have been frightened. The particular fear, its reasonableness and the link to Morgan's conduct matter.",
+      "next": "Hear the competing account"
+    },
+    {
+      "id": "D2b",
+      "title": "Why she was still in contact",
+      "story": "There is evidence pointing in more than one direction. Taylor had not asked for Morgan's key back, sometimes let him work at the house and continued messaging him, even after she knew who was behind Alex's profile.\n\nThe defence points to those things and argues that some of Morgan's actions were unknown to her; it challenges whether the conduct caused the necessary fear.\n\nBut the testimony of Taylor's friends suggests a different reading: contact can coexist with being afraid. The Crown will argue that continued contact may have reflected her concerns about what he might do if she pushed him away, not an absence of fear.\n\nThe jury must assess the prohibited conduct, Morgan’s awareness or recklessness, Taylor’s knowledge of what happened, and whether the conduct caused her reasonably to fear for her safety. Continued contact does not, by itself, settle any of those questions.",
+      "next": "Decision 2"
+    },
+    {
+      "id": "D2",
+      "title": "Contact and fear",
+      "story": "What use should the lawyer make of Taylor's continued contact and her friends' accounts?",
+      "next": "Continue",
+      "roles": {
+        "prosecution": {
+          "objective": "Support the evidence of fear without inventing Taylor's private reasons.",
+          "options": [
+            {
+              "letter": "A",
+              "points": 2,
+              "text": "Put the friends' reported observations beside Taylor's continued contact and explain why they need not be contradictory.",
+              "feedback": "Strong advocacy uses the observed distress and reported fear alongside the contact, not assumptions about how a frightened person should behave."
+            },
+            {
+              "letter": "B",
+              "points": 1,
+              "text": "Establish the pattern of monitoring and unwanted intrusion.",
+              "feedback": "Relevant to the conduct, but fear caused by that conduct also has to be proved."
+            },
+            {
+              "letter": "C",
+              "points": 1,
+              "text": "Emphasize the distress Taylor's friend observed when she described the statement.",
+              "feedback": "Strong direct context for her fear; the wider evidence connects it more fully to the pattern of conduct."
+            }
+          ]
+        },
+        "defence": {
+          "objective": "Test the causal connection between conduct and fear without implying contact equals consent.",
+          "options": [
+            {
+              "letter": "A",
+              "points": 1,
+              "text": "Ask which parts of the pattern the friends knew firsthand.",
+              "feedback": "A good reliability question; it still leaves Taylor's own reported fears and the independent evidence of conduct to assess."
+            },
+            {
+              "letter": "B",
+              "points": 1,
+              "text": "Examine the circumstances of the continued messages and visits.",
+              "feedback": "Relevant context, but continued contact alone cannot establish that she was not frightened."
+            },
+            {
+              "letter": "C",
+              "points": 2,
+              "text": "Examine which actions Taylor knew about, the distress friends described, and whether those actions caused the required fear despite contact.",
+              "feedback": "This tests the specific evidentiary link the Crown must prove and does not dismiss the evidence of fear."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "D3a",
+      "title": "Evidence around the death",
+      "story": "In the days after Taylor asked to make the separation final, Morgan spoke to her father and aunt. Their evidence included his distress about the marriage ending and his difficulty imagining life without her.\n\nHer brother also testified that he told Morgan he planned to move in with Taylor, a development with which Morgan was unhappy.\n\nAmong Morgan's messages to other people were comments expressing trouble accepting the separation, concerns about losing his daughter, and unsettling remarks about making somebody disappear. He also made a farewell call to Taylor’s father on June 7; the appellate summary does not establish precisely when in relation to the death.\n\nThese were statements the Crown later used to support an inference of prior planning. They were not a written plan to kill Taylor. Morgan said he had hoped to reconcile.",
+      "next": "Compare the legal routes"
+    },
+    {
+      "id": "D3b",
+      "title": "Intent is not the same as planning",
+      "story": "In Taylor's final message to the persona Alex, she framed the advice as how he should behave towards the partner he claimed to have lost: respect the other person's boundaries. Morgan, who controlled the account, could read those words. Morgan testified that after reading it he went to discuss the message with her, hoping that a conversation might help repair the relationship. Taylor had not known he was coming. She had been asleep when he woke her; according to Morgan's evidence, she reacted with alarm.\n\nFor the planned-and-deliberate route, the Crown must prove that Morgan had formed a plan to kill and that the decision was considered rather than impulsive. A plan does not have to be elaborate, but both prior planning and deliberation are required.\n\nThe harassment route has a different added requirement: First, prove murder and that Morgan caused Taylor's death while committing criminal harassment. Then, prove the added intention: he knew Taylor was being harassed and meant to make her fear for her safety. A finding of recklessness alone on the underlying harassment offence does not establish that special intention.\n\nThe same evidence can matter to both inferences, but neither can be presumed from the other.",
+      "next": "Decision 3"
+    },
+    {
+      "id": "D3",
+      "title": "The two theories of first-degree murder",
+      "story": "Which use of the evidence addresses the distinct legal requirements?",
+      "next": "Continue",
+      "roles": {
+        "prosecution": {
+          "objective": "Build the first-degree case on the evidence while separating the added requirements.",
+          "options": [
+            {
+              "letter": "A",
+              "points": 1,
+              "text": "Argue that the messages and farewell call show a plan formed beforehand, while recognizing a sudden killing would not prove deliberation.",
+              "feedback": "Useful on planning and deliberation but leaves a distinct harassment-based route without an argument."
+            },
+            {
+              "letter": "B",
+              "points": 1,
+              "text": "Use the words about boundaries and Taylor's reaction to the unexpected visit as evidence of intended fear; support it with the earlier pattern of conduct.",
+              "feedback": "A case-specific argument on harassment and its required intention. It does not address a separate inference of earlier planning."
+            },
+            {
+              "letter": "C",
+              "points": 2,
+              "text": "Link the earlier messages to deliberation; ask separately whether the unannounced visit and prior pattern establish harassment with intended fear.",
+              "feedback": "Each route gets evidence and its own legal test. Neither finding can stand merely because the other has strong support."
+            }
+          ]
+        },
+        "defence": {
+          "objective": "Identify where the evidence leaves reasonable doubt about the added first-degree requirements.",
+          "options": [
+            {
+              "letter": "A",
+              "points": 2,
+              "text": "Use Morgan’s account of wanting a conversation to challenge prior planning and test whether the surrounding evidence actually proves deliberate intimidation.",
+              "feedback": "This alternative story speaks directly to both added first-degree elements; the jury must still assess the full record."
+            },
+            {
+              "letter": "B",
+              "points": 1,
+              "text": "Argue his continued efforts at reconciliation may explain the messages better than a plan to kill, without claiming the conduct was harmless.",
+              "feedback": "This challenges planning without dismissing red flags, but the required intent for the harassment route remains in issue."
+            },
+            {
+              "letter": "C",
+              "points": 1,
+              "text": "Test whether his knowledge of Taylor's fear amounts to intentionally causing it, rather than assuming fear establishes his purpose.",
+              "feedback": "This tests the route's extra intention, but does not deal with the possibility of a considered plan."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "D4a",
+      "title": "What the examination could tell the jury",
+      "story": "Morgan's evidence was that he had gone to discuss the message. He testified that when she reacted with alarm, he tried to quiet her so their daughter would not wake. He acknowledged putting pressure on Taylor’s neck and that his actions caused her death, but denied intending to kill her.\n\nA forensic pathologist concluded that Taylor died from strangulation. The doctor could not determine the precise mechanism, but said that the particular physical actions Morgan described in his account did not explain the observed neck injuries.\n\nThat matters because the medical evidence challenges part of Morgan's testimony. It does not directly tell the jury what he thought or intended at the time.\n\nThe prosecution must prove murder intent on the whole record if it seeks a murder conviction. The defence can contest that intent without disputing the established death or Morgan's acknowledged involvement.",
+      "next": "Decision 4"
+    },
+    {
+      "id": "D4",
+      "title": "What disbelief can establish",
+      "story": "Morgan's account and the medical evidence do not fit neatly together. What is the stronger response?",
+      "next": "Continue",
+      "roles": {
+        "prosecution": {
+          "objective": "Use scientific findings to test the account without reversing the burden of proof.",
+          "options": [
+            {
+              "letter": "A",
+              "points": 2,
+              "text": "Use the forensic contradiction to challenge Morgan's explanation and connect the statements and conduct before the death to murder intent.",
+              "feedback": "The contradiction can undermine the account, but the Crown still needs the rest of its evidence to establish the offence."
+            },
+            {
+              "letter": "B",
+              "points": 1,
+              "text": "Use Morgan's admitted conduct and the established cause of death; explain that uncertainty about the exact mechanism does not erase that evidence.",
+              "feedback": "Useful to establish responsibility. It doesn't fully address the contested murder intent."
+            },
+            {
+              "letter": "C",
+              "points": 1,
+              "text": "Ask jurors to weigh the pathology against the claimed actions; note that the findings don't, by themselves, tell them Morgan's intentions.",
+              "feedback": "Accurate treatment of medical evidence, but this leaves the actual case for intent to be made."
+            }
+          ]
+        },
+        "defence": {
+          "objective": "Distinguish the medical findings from unproved mental state.",
+          "options": [
+            {
+              "letter": "A",
+              "points": 1,
+              "text": "Examine which parts of Morgan's account are contradicted; seek a direction reminding jurors that disbelief is not affirmative proof.",
+              "feedback": "A sound challenge to the weight of the evidence, but the claimed lack of intention still needs an explicit argument."
+            },
+            {
+              "letter": "B",
+              "points": 2,
+              "text": "Accept the fatal conduct but separate the contradiction from Morgan's claimed lack of intention, explaining the basis for a possible lesser homicide.",
+              "feedback": "The forensic findings and the necessary murder intent are distinct issues. This gives the jury a legally available alternative to murder."
+            },
+            {
+              "letter": "C",
+              "points": 1,
+              "text": "Ask what certainty the expert can offer about Morgan's account when they cannot identify the precise mechanism of death.",
+              "feedback": "The limits of the examination are relevant, although the doctor can still identify cause and particular inconsistencies."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "D5a",
+      "title": "A paper guide for the jury",
+      "story": "The trial judge intended the jury to take a printed [decision tree](#evidence-guide) into their jury room during deliberations. The guide asked whether Morgan had committed criminal harassment and whether he murdered Taylor while doing so.\n\nDefence counsel noticed a gap: there was no separate question asking whether Morgan knew Taylor was harassed and intended her to fear for her safety. That additional intention is needed for this route to first-degree murder.\n\nThe judge described the paper as a guide to the order of decisions, rather than a complete statement of the law. He gave separate oral instructions containing the legal elements.\n\nCounsel must decide how best to ensure the jury applies all of the requirements. The written sheet will be in the jury room; the oral instructions matter too.",
+      "next": "Decision 5"
+    },
+    {
+      "id": "D5",
+      "title": "The missing question",
+      "story": "What would you ask for at this stage?",
+      "next": "Continue",
+      "roles": {
+        "prosecution": {
+          "objective": "Help ensure that any verdict rests on proof of every element.",
+          "options": [
+            {
+              "letter": "A",
+              "points": 1,
+              "text": "Request a precise oral direction on the added intention element, explicitly cross-referencing the printed guide's harassment questions.",
+              "feedback": "Useful clarification. A correction to the aid itself could also guard against the written omission being overlooked during deliberations."
+            },
+            {
+              "letter": "B",
+              "points": 2,
+              "text": "Request that the written guide include the intention question and the judge explain exactly how reasonable doubt applies to it.",
+              "feedback": "This addresses the actual gap where the jury will encounter it as well as the legal standard."
+            },
+            {
+              "letter": "C",
+              "points": 1,
+              "text": "Ask the judge to describe what the flow chart does and doesn't contain, reminding jurors to use their full instructions.",
+              "feedback": "A valid distinction, but without addressing the missing intention question directly it relies on jurors finding the relevant part of the oral charge."
+            }
+          ]
+        },
+        "defence": {
+          "objective": "Ensure the jury is expressly asked about the missing intention element.",
+          "options": [
+            {
+              "letter": "A",
+              "points": 2,
+              "text": "Object to the omission and ask the judge to include the additional intention question in the written aid.",
+              "feedback": "This targets the written omission exactly where the jurors would encounter it. They would still need clear legal directions on what the added intention means."
+            },
+            {
+              "letter": "B",
+              "points": 1,
+              "text": "Request further oral directions on criminal harassment and its mental element.",
+              "feedback": "Useful clarification, but the written omission remains."
+            },
+            {
+              "letter": "C",
+              "points": 1,
+              "text": "Address the missing intention element in closing submissions.",
+              "feedback": "A legitimate argument; clear legal directions from the judge are still needed."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "D6a",
+      "title": "The final instructions",
+      "story": "The judge declined to add the question to the printed guide but explained the missing intention element repeatedly in the main charge. At defence counsel's request, he also reminded jurors of Morgan's stated purpose for visiting Taylor: to discuss her message.\n\nJurors were told that Morgan did not have to prove anything. If they disbelieved his account, that did not itself prove guilt. They had to be satisfied beyond reasonable doubt on the evidence they accepted. If Morgan’s evidence left them in reasonable doubt about murder intent, they could not find murder. A manslaughter verdict could still follow because he acknowledged the conduct that caused Taylor’s death.\n\nThe record here includes the false profile, family and friends' accounts, the troubling statements, the medical findings and Morgan's own explanation. Use them together, not isolated from one another.\n\nRemember the third alleged first-degree route, sexual assault. This replay has not presented that evidence in detail. Your closing concerns the two routes you have explored and the need for the jury to consider each charged offence fairly.",
+      "next": "Prepare your closing"
+    },
+    {
+      "id": "D6",
+      "title": "The Crown's burden",
+      "story": "How should your closing submission address the two explored first-degree routes and the evidence as a whole?",
+      "next": "Continue",
+      "roles": {
+        "prosecution": {
+          "objective": "Present the strongest fair prosecution case on the two explored routes.",
+          "options": [
+            {
+              "letter": "A",
+              "points": 1,
+              "text": "Use the messages and farewell call to support prior planning, and the monitoring with friends' reports to establish the harassment and fear; argue first-degree murder.",
+              "feedback": "The evidence supports both lines of inquiry, but this does not expressly test the intention to cause fear, an additional requirement."
+            },
+            {
+              "letter": "B",
+              "points": 1,
+              "text": "Use the discovered boundary information and the unexpected visit to support intended fear; rely on the forensic contradiction to challenge Morgan's account.",
+              "feedback": "A credible case for parts of the harassment theory and rejecting his account. The contradiction is not itself proof of murder intent or forethought."
+            },
+            {
+              "letter": "C",
+              "points": 2,
+              "text": "Connect the fatal conduct and troubling statements to murder intent, the earlier messages and farewell call to planning, and the unexpected visit and reported fear to intentional intimidation. Test each required element.",
+              "feedback": "This gives the jury concrete evidence for the separate legal findings and still requires the Crown to establish the relevant elements beyond reasonable doubt."
+            }
+          ]
+        },
+        "defence": {
+          "objective": "Make the strongest fair defence submission on the two explored routes.",
+          "options": [
+            {
+              "letter": "A",
+              "points": 1,
+              "text": "Emphasize the evidence of wanting reconciliation against both forethought and intended fear, while accepting the evidence of an unlawful death.",
+              "feedback": "A coherent alternative explanation for the added first-degree findings. Murder intent itself is still a separate contested issue."
+            },
+            {
+              "letter": "B",
+              "points": 2,
+              "text": "Concede the admitted conduct; challenge murder intent on the whole record, and separately test the proof of forethought and the intention to frighten.",
+              "feedback": "You address each disputed legal element within the explored scope. A lesser verdict may be appropriate if the necessary mental element remains unproved."
+            },
+            {
+              "letter": "C",
+              "points": 1,
+              "text": "Emphasize the limitations of the medical contradiction and the meaning of continued contact; ask the jury to assess the two first-degree elements instead of inferring them.",
+              "feedback": "A sensible objection to overreach; the jury still needs a case-specific argument confronting the damaging earlier statements and conduct."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "E1",
+      "title": "The jury deliberates",
+      "story": "The jury has been instructed on the law and heard the parties' cases.\n\nThe documented verdict can reflect any of the first-degree routes left with the jury. Your case strategy and legal score do not change that result.\n\nWhat happened in the original trial?",
+      "next": "Reveal the historical verdict"
+    },
+    {
+      "id": "E2",
+      "title": "The verdict",
+      "story": "**June 24, 2009:** The jury convicted Morgan of first-degree murder.\n\nThe verdict does not disclose which of the three possible routes the jury accepted.\n\nYour legal score: [earned]/12. It measures your decisions, not whether you guessed the verdict.\n\nMorgan subsequently appealed.",
+      "next": "What happened on appeal?"
+    },
+    {
+      "id": "E3",
+      "title": "The appeal",
+      "story": "Morgan asked Ontario's Court of Appeal to set aside his first-degree conviction and either order another trial or substitute a verdict of second-degree murder.\n\nHe challenged whether the trial evidence could reasonably support planning and deliberation or murder while committing criminal harassment. He also argued that the written decision guide had misled the jury and that its instructions on assessing his testimony and reasonable doubt were inadequate.\n\nFor the unreasonable-verdict challenge, the burden on appeal was different: Morgan had to show that a properly instructed jury acting reasonably could not have rendered the verdict. That was not the original trial burden, which required the Crown to establish guilt beyond reasonable doubt. The appeal court considered the record as a whole.",
+      "next": "Reveal the appeal ruling"
+    },
+    {
+      "id": "E4",
+      "title": "The ruling",
+      "story": "**April 25, 2014:** The Ontario Court of Appeal dismissed the appeal.\n\nIt held that the evidence could reasonably support a first-degree verdict on any of the three routes, including the sexual-assault route not explored here. The judges also concluded that the written guide had been adequately supplemented by the oral charge and that the jury had been properly instructed on the burden of proof.\n\nThe court expressly explained why rejecting Morgan's testimony could not substitute for proof beyond a reasonable doubt. It distinguished doubts about murder intent from acquittal of any homicide: it noted that, even on his own account, he was at least guilty of manslaughter.\n\nThe documented conviction stood at the conclusion of this appeal; no later published ruling was located in preparing the case.",
+      "next": "Reveal the real people and case"
+    },
+    {
+      "id": "E5",
+      "title": "The real people and case",
+      "story": "This was **R. v. Smith (2014 ONCA 324)**.\n\nTaylor was **Eugena Smith**, a mother making plans for a different life. Morgan was Michael James Smith, her estranged husband. The online persona was Jeremy Spencer.\n\nEugena had gone to friends for support, had made arrangements for her daughter and was planning to share living costs with her brother. Her efforts to make decisions about her own future are part of her story, not simply pieces of evidence in somebody else's prosecution.\n\nThe written appeal provides the historical record used for this replay. The game has changed names, paraphrased the record and reconstructed advocacy decisions.",
+      "next": "Next case"
+    }
+  ],
+  "details": {
+    "evidence-guide": {
+      "title": "The decision tree",
+      "story": "The trial judge said the written guide was not intended to test memory. He told jurors they could ask in writing for a legal direction to be repeated if necessary. The guide was a navigational aid; legal directions were given separately."
+    }
+  },
+  "recognition": [
+    "R. v. White",
+    "R. v. Smith",
+    "R. v. Harbottle",
+    "R. v. Griffin",
+    "R. v. Mack",
+    "R. v. Malott",
+    "R. v. Grandinetti"
+  ],
+  "correct": "R. v. Smith",
+  "sources": [
+    {
+      "label": "Ontario Court of Appeal – R. v. Smith, 2014 ONCA 324",
+      "url": "https://www.ontariocourts.ca/decisions/2014/2014ONCA0324.htm"
+    },
+    {
+      "label": "Criminal Code – historical criminal harassment provision (2003–2019)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-264-20030101.html"
+    },
+    {
+      "label": "Criminal Code – historical classification of murder (2003 archive, s. 231)",
+      "url": "https://www.laws-lois.justice.gc.ca/eng/acts/C-46/20030101/P1TT3xt3.html"
+    }
+  ],
+  "artwork": "artwork-007.webp"
+}
