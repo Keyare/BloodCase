@@ -37,7 +37,7 @@ function replayCases(){
  if(selection)startCase(selection.id,selection.replay);
 }
 function renderExhausted(){
- $('case-label').textContent='CASE LIBRARY';$('location').textContent='';$('flag').hidden=true;$('role-badge').textContent='';$('progress').hidden=true;$('recognize').hidden=true;$('restart').hidden=true;
+ $('case-label').textContent='CASE LIBRARY';$('location').textContent='';$('flag').hidden=true;$('role-badge').textContent='';$('progress').hidden=true;$('case-nav').hidden=true;$('recognize').hidden=true;$('restart').hidden=true;
  document.title='Bloodcase — Case library';
  const ids=currentIds();const seen=ids.filter(id=>library.records[id]?.revealedAt).length;const complete=ids.filter(id=>library.records[id]?.fullCompletedAt).length;
  $('game').innerHTML='<h1>You’re all caught up.</h1><p>You’ve reached the end of your available cases. What would you like to do next?</p><p class="library-summary">'+seen+'/'+ids.length+' cases revealed · '+complete+' complete trial'+(complete===1?'':'s')+'</p><div id="actions" class="library-actions"></div><div id="pack-result" class="pack-result" aria-live="polite"></div>';
@@ -61,23 +61,34 @@ function storyHtml(text){
 function button(label,fn,cls='primary',parent=$('actions')){
  const b=document.createElement('button');b.type='button';b.className=cls;b.textContent=label;b.addEventListener('click',fn);parent.append(b);return b;
 }
-function setPage(page,scroll=true){state.page=page;save();render();if(scroll)window.scrollTo({top:0,behavior:'instant'});}
-function next(){setPage(Math.min(state.page+1,data.scenes.length-1));}
+function setPage(page,scroll=true){if(!L.visitPage(state,page,data.scenes))return;save();render();if(scroll)window.scrollTo({top:0,behavior:'instant'});}
+function next(){setPage(L.reviewNeighbor(state,1)??Math.min(state.page+1,data.scenes.length-1));}
+function reviewPage(delta){
+ if(!state||!data||library.screen!=='case')return;
+ const page=L.reviewNeighbor(state,delta);if(page!==null)setPage(page);
+}
+$('back-page').addEventListener('click',()=>reviewPage(-1));
+$('forward-page').addEventListener('click',()=>reviewPage(1));
 function score(){return Object.values(state.answers).reduce((n,v)=>n+v.points,0);}
 function choiceForRole(scene){return scene.roles?.[state.role];}
 function render(){
+ L.ensureHistory(state,data.scenes);
  const s=data.scenes[state.page], isEnd=s.id.startsWith('E'), isBrief=s.id.startsWith('H');
+ const hasForward=L.reviewNeighbor(state,1)!==null;
+ const finishedStory=L.outcomeReached(state,data.scenes);
+ $('case-nav').hidden=false;$('back-page').disabled=L.reviewNeighbor(state,-1)===null;$('forward-page').disabled=!hasForward;
  const mark=isBrief?'BRIEFING '+s.id.slice(1)+' OF 3':isEnd?'HISTORICAL OUTCOME':/^D[1-6]$/.test(s.id)?'DECISION '+s.id.slice(1)+' OF 6':s.id==='FILE'?'CASE FILE':'THE TRIAL';
  $('case-label').textContent='CASE '+data.caseId+' · CASUAL';$('location').textContent=data.location;
  const flag=flags[data.countryCode],flagImg=$('flag');flagImg.hidden=!flag;if(flag){flagImg.src=flag.src;flagImg.alt=flag.alt;}else{flagImg.removeAttribute('src');flagImg.alt='';}
  $('progress').hidden=false;$('restart').hidden=false;
  document.title='Bloodcase — '+data.title;
  $('role-badge').textContent=state.role?state.role.toUpperCase():'';
- $('progress-bar').style.width=((state.page+1)/data.scenes.length*100)+'%';
- $('progress').setAttribute('aria-valuenow',state.page+1);
+ const furthest=state.visited[state.visited.length-1]+1;
+ $('progress-bar').style.width=(furthest/data.scenes.length*100)+'%';
+ $('progress').setAttribute('aria-valuenow',furthest);
  $('progress').setAttribute('role','progressbar');
  $('progress').setAttribute('aria-valuemax',data.scenes.length);
- $('recognize').hidden=state.attempted||isEnd;
+ $('recognize').hidden=state.attempted||isEnd||finishedStory;
  let story=s.story;
  if(s.id==='E2'){
   const trialScore=L.fullTrialScore(state);
@@ -90,22 +101,32 @@ function render(){
  $('game').querySelectorAll('[data-detail]').forEach(a=>a.addEventListener('click',ev=>{ev.preventDefault();trigger=a;showDetail(a.dataset.detail);}));
  if(s.id==='H3'){
   const p=document.createElement('div');p.className='role-picker';$('actions').append(p);
-  for(const [role,name] of [['prosecution','Prosecution'],['defence','Defence']])button(name,()=>{state.role=role;next();},'role-choice',p);
- }else if(s.roles){
-  if(!choiceForRole(s)){setPage(2,false);return}
-  const r=choiceForRole(s);
-  $('actions').insertAdjacentHTML('beforeend','<div class="objective"><span class="eyebrow">'+esc(state.role)+' OBJECTIVE</span>'+esc(r.objective)+'</div>');
-  if(state.answers[s.id]){
-   const v=state.answers[s.id],opt=r.options.find(o=>o.letter===v.letter);
-   $('actions').insertAdjacentHTML('beforeend','<div class="selection">Your choice: <strong>'+esc(opt.letter)+'.</strong> '+esc(opt.text)+'</div><div class="feedback"><span class="eyebrow">FEEDBACK · '+opt.points+'/2</span><p>'+esc(opt.feedback)+'</p></div>');
-   button(s.next,next);
-  } else {
-   const container=document.createElement('div');container.className='choices';$('actions').append(container);
-   r.options.forEach(o=>{
-    const b=button('',()=>{state.answers[s.id]={letter:o.letter,points:o.points};save();const y=window.scrollY;render();window.scrollTo(0,y);const f=document.querySelector('.feedback');if(f)f.scrollIntoView({block:'nearest'});},'choice',container);
-    b.innerHTML='<span class="letter">'+o.letter+'</span><span>'+esc(o.text)+'</span>';
-   });
+  const locked=Boolean(state.role)||hasForward||finishedStory;
+  for(const [role,name] of [['prosecution','Prosecution'],['defence','Defence']]){
+   const b=button(name,()=>{if(state.role||hasForward||finishedStory)return;state.role=role;next();},'role-choice',p);
+   if(locked){b.disabled=true;b.classList.add('locked-choice');if(state.role===role){b.classList.add('chosen');b.insertAdjacentHTML('beforeend','<span class="chosen-tag">Your choice</span>');}}
   }
+  if(locked&&(hasForward||(state.role&&!finishedStory)))button('Continue',next);
+ }else if(s.roles){
+  if(!choiceForRole(s)){setPage(2,false);return;}
+  const r=choiceForRole(s),answered=state.answers[s.id];
+  const locked=Boolean(answered)||hasForward||finishedStory;
+  $('actions').insertAdjacentHTML('beforeend','<div class="objective"><span class="eyebrow">'+esc(state.role)+' OBJECTIVE</span>'+esc(r.objective)+'</div>');
+  const container=document.createElement('div');container.className='choices';$('actions').append(container);
+  r.options.forEach(o=>{
+   const selected=answered?.letter===o.letter;
+   const b=button('',()=>{
+    if(locked||state.answers[s.id])return;
+    state.answers[s.id]={letter:o.letter,points:o.points};save();const y=window.scrollY;render();window.scrollTo(0,y);const f=document.querySelector('.feedback');if(f)f.scrollIntoView({block:'nearest'});
+   },'choice',container);
+   b.innerHTML='<span class="letter">'+esc(o.letter)+'</span><span>'+esc(o.text)+(selected?'<span class="chosen-tag">Your choice</span>':'')+'</span>';
+   if(locked){b.disabled=true;b.classList.add('locked-choice');if(selected)b.classList.add('chosen');}
+  });
+  if(answered){
+   const opt=r.options.find(o=>o.letter===answered.letter);
+   if(opt)$('actions').insertAdjacentHTML('beforeend','<div class="feedback"><span class="eyebrow">FEEDBACK · '+opt.points+'/2</span><p>'+esc(opt.feedback)+'</p></div>');
+   button(s.next,next);
+  }else if(locked&&hasForward)button('Continue',next);
  }else if(s.id==='E5'){
   L.markRevealed(library,state);save();
   const sources=(data.sources||[]).filter(x=>typeof x.url==='string'&&x.url.startsWith('https://'));
@@ -124,7 +145,7 @@ function showDetail(id){
  openDialog(d.title,'CASE DETAIL',storyHtml(d.story));
 }
 function recognition(){
- if(state.attempted)return;
+ if(state.attempted||L.outcomeReached(state,data.scenes))return;
  trigger=$('recognize');
  if(!state.recognitionOrder){state.recognitionOrder=[...data.recognition];for(let i=state.recognitionOrder.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[state.recognitionOrder[i],state.recognitionOrder[j]]=[state.recognitionOrder[j],state.recognitionOrder[i]]}save();}
  openDialog('Recognize the case?','RECOGNITION CHALLENGE','<p>Choose the real case. You have one guess.</p><div id="recognition-options" class="choices"></div>');
@@ -135,7 +156,7 @@ function recognition(){
   const replay=state.replay||Boolean(library.records[data.caseId]?.revealedAt);
   L.markRecognition(library,state,state.recognized);
   if(state.recognized){
-   state.page=data.scenes.findIndex(s=>s.id==='E1');save();render();window.scrollTo({top:0,behavior:'instant'});
+   setPage(data.scenes.findIndex(s=>s.id==='E1'));
   }else{save();$('recognize').hidden=true;}
   const stats=L.recognitionStats(library);
   const tally=replay?'Replay memory score: '+stats.memoryCorrect+' correct replay '+(stats.memoryCorrect===1?'guess':'guesses')+'.':'Recognition score: '+stats.correct+'/10 distinct cases recognized.';
@@ -177,7 +198,7 @@ async function init(){
  }
  state=library.active;
  data=state&&cases.find(c=>c.caseId===state.caseId);
- if(data&&Number.isInteger(state.page)&&state.page>=0&&state.page<data.scenes.length&&[null,"prosecution","defence"].includes(state.role)&&state.answers){save();render();}
+ if(data&&Number.isInteger(state.page)&&state.page>=0&&state.page<data.scenes.length&&[null,"prosecution","defence"].includes(state.role)&&state.answers){L.ensureHistory(state,data.scenes);save();render();}
  else {const n=L.choose(library,currentIds());if(n)startCase(n.id,false);else{library.screen="exhausted";save();renderExhausted();}}
 }
 init().catch(e=>{$('game').textContent='Unable to open the case library. Refresh this page to retry.';console.error(e)});
