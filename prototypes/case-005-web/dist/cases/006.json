@@ -7,7 +7,7 @@
     {
       "id": "H1",
       "title": "The uncertain estimate",
-      "story": "Clinton, Ontario, June 1959.\n\nMira is twelve, a Grade 7 pupil at the Royal Canadian Air Force station where her family lives. On June 9 she hopes to go swimming after supper, but needs an adult to accompany her. Instead, she washes the dishes and goes to the school grounds to help at a Brownie meeting.\n\nAlex, her fourteen-year-old classmate, lives on the station too. His mother has asked him to come home that evening to look after his younger siblings.\n\nA leader of the Brownie group remembers Mira talking to Alex at school. Another remembers them leaving together. Later, a schoolmate sees them sharing Alex's bicycle.",
+      "story": "Mira is twelve, a Grade 7 pupil at the Royal Canadian Air Force station where her family lives. On June 9 she hopes to go swimming after supper, but needs an adult to accompany her. Instead, she washes the dishes and goes to the school grounds to help at a Brownie meeting.\n\nAlex, her fourteen-year-old classmate, lives on the station too. His mother has asked him to come home that evening to look after his younger siblings.\n\nA leader of the Brownie group remembers Mira talking to Alex at school. Another remembers them leaving together. Later, a schoolmate sees them sharing Alex's bicycle.",
       "next": "Follow the investigation"
     },
     {
@@ -461,5 +461,7 @@
       "url": "https://news.ontario.ca/mag/en/2008/07/ontario-compensates-steven-truscott.html"
     }
   ],
-  "artwork": "artwork-006.webp"
+  "artwork": "artwork-006.webp",
+  "briefingDate": "June 1959",
+  "countryCode": "CA"
 }
