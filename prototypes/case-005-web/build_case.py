@@ -3,6 +3,7 @@ import json,re,pathlib
 base=pathlib.Path(__file__).parent
 import sys
 src=pathlib.Path(sys.argv[1] if len(sys.argv)>1 else base.parent.parent / 'cases/canada/Bloodcase-Stage-C-Case-005-Pilot-Rev4.md').read_text()
+src=re.sub(r'\bAlex\b','Evan',src)  # Current playable pseudonym; historical identities unchanged.
 sections=re.split(r'(?m)^#{2,3} (.+)\n',src)
 scenes=[]
 for heading,block in zip(sections[1::2],sections[2::2]):
@@ -41,7 +42,7 @@ assert sum(s['story'].count('](#evidence-') for s in scenes)==3
 details={
 'evidence-appeal':{'title':'Surveillance stills','story':'The two images came from footage recorded near Seymour and Hastings at 1:27 p.m. on September 8. The initial police appeal described an unidentified man estimated to be about 30, in a baseball cap, dark jacket and jeans, carrying two bags. The age was an estimate from the appeal, not confirmed identity or age.'},
 'evidence-mansion':{'title':'The West End mansion','story':'Gabriola Mansion was built in 1900–1901 for Benjamin Tingley Rogers, founder of the BC Sugar Refinery, and designed by Samuel Maclure. Its sandstone came from Gabriola Island. It is a designated heritage building and one of the last grand homes in the West End.'},
-'evidence-gesture':{'title':'The reported gesture','story':'Officers reported that when asked how Mina died, Alex briefly brought his hand over his mouth and his fingers to his nose. This is an observed gesture as described by the officers, not a record of an act against Mina. Its significance is disputed; the interview was not filmed.'}}
+'evidence-gesture':{'title':'The reported gesture','story':'Officers reported that when asked how Mina died, Evan briefly brought his hand over his mouth and his fingers to his nose. This is an observed gesture as described by the officers, not a record of an act against Mina. Its significance is disputed; the interview was not filmed.'}}
 out=base/'dist'/'case.json'
 metadata={k:v for k,v in json.loads(out.read_text()).items() if k not in ('scenes','details','recognition','correct')} if out.exists() else {}
 metadata.update(briefingDate='September 2016',countryCode='CA')
