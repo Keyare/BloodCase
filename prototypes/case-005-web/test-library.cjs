@@ -85,3 +85,38 @@ for(const id of ids){
  }
 }
 console.log('PASS: 24 decisions, 48 explicitly role-specific prompts.');
+
+// The guided first case is a one-time entry path, not a displayed difficulty selector.
+const guidedLib=L.newLibrary(),guidedId=require('./dist/catalog.json').trainingCaseId;
+assert.equal(guidedId,'005');
+for(const random of [()=>0,()=>.99]){
+ assert.deepEqual(L.choose(guidedLib,ids,{trainingCaseId:guidedId,random}),{id:'005',replay:false,training:true});
+}
+const guided=L.newSession('005',{training:true});
+guidedLib.active=guided;
+assert.equal(JSON.parse(JSON.stringify(guided)).training,true);
+L.markRecognition(guidedLib,guided,false);
+assert.equal(L.choose(guidedLib,ids,{trainingCaseId:guidedId}).training,true);
+assert.equal(L.newSession('005',{training:true,replay:true}).training,false);
+const tutorial=require('./dist/case.json').training;
+assert.equal(Object.keys(tutorial).length,6);
+for(const [decision,roles] of Object.entries(tutorial)){
+ for(const [role,label] of [['prosecution',/prosecutor/],['defence',/defence lawyer/]]){
+  const item=roles[role];assert.match(item.prompt,label,decision);
+  assert.equal(item.options.length,3);assert.equal(item.options.filter(o=>o.points===2).length,1);
+  assert(item.options.every(o=>o.feedback&&o.text));
+ }
+ guided.answers[decision]={letter:roles.defence.options.find(o=>o.points===2).letter,points:2};
+}
+assert.equal(L.fullTrialScore(guided),12);
+L.markRevealed(guidedLib,guided);
+const later=[];
+for(let i=0;i<3;i++){
+ const next=L.choose(guidedLib,ids,{trainingCaseId:guidedId,random:()=>.99});
+ assert(next&&!next.training&&next.id!=='005'&&!later.includes(next.id));
+ later.push(next.id);L.markRevealed(guidedLib,L.newSession(next.id));
+}
+assert.equal(L.choose(guidedLib,ids,{trainingCaseId:guidedId}),null);
+const replay=L.choose(guidedLib,ids,{trainingCaseId:guidedId,replay:true,random:()=>0});
+assert.equal(replay.id,'005');assert.equal(replay.replay,true);assert(!replay.training);
+console.log('PASS: guided Case 005 first, 36 beginner choices, 3 remaining cases without repeats, replay at original challenge.');
