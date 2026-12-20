@@ -16,7 +16,7 @@ PLAYER:
 
 British Columbia, September 2016.
 
-Mina is 30, a student from Japan living in Burnaby and studying English in Vancouver. She's learning a [musical instrument](#evidence-instrument) and looking for work to extend her stay in Canada.
+Mina is 30, a student from Japan living in Burnaby and studying English in Vancouver. She's learning a musical instrument and looking for work to extend her stay in Canada.
 
 A friend offers to help her get a restaurant job application; they arrange to meet near her residence on September 8.
 
@@ -24,7 +24,7 @@ The friend's messages go unread. Mina misses the appointment. Her boyfriend cann
 
 [Follow the investigation]
 
-*Optional pop-up `evidence-instrument` (not a hint or required reading): Mina's boyfriend testified that she was learning a new musical instrument and making plans for the future. The available court summary does not identify which instrument. They had planned to meet the following weekend. AF ¶35; the underlying transcript was not inspected. No invention or speculation.*
+*Authoring note, no player-facing link: Mina's boyfriend testified that she was learning a new musical instrument and making plans for the future. The available court summary does not identify which instrument. They had planned to meet the following weekend. AF ¶35; the underlying transcript was not inspected. The owner rightly rejected this link because it did not answer the question its anchor implied; do not show it unless the specific instrument can be verified. No invention or speculation.*
 
 *Source: AF ¶¶21, 34–35; background and attributed witness evidence, communications entered at trial. [VPD, 15 September 2016](https://vpd.ca/news/2016/09/15/police-continue-search-for-missing-japanese-student/) confirms residence and boyfriend's report. No dramatized words. The initial narrative continues to H2; role remains unselected. Recognition stays available. No outcome or real names revealed. This restores the user's preferred human opening and removes the redundant generic teaser screen. The instrument's type remains unverified after a targeted public source search.*
 
