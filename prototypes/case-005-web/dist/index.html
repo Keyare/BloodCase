@@ -7,7 +7,7 @@
 <meta name="description" content="Private Bloodcase case-library playtest">
 <title>Bloodcase</title>
 <script src="theme.js?v=5"></script>
-<link rel="stylesheet" href="style.css?v=9">
+<link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
 <div class="shell">
@@ -20,8 +20,11 @@
 <main id="game" aria-live="polite">
  <div class="loading">Opening case file…</div>
 </main>
+<nav class="case-nav" id="case-nav" aria-label="Review viewed case pages" hidden>
+ <button type="button" id="back-page" class="review-control" aria-label="Back" disabled><svg viewBox="0 0 112 48" aria-hidden="true" focusable="false"><path d="M 35 3 H 101 Q 109 3 109 11 V 37 Q 109 45 101 45 H 35 Q 31 45 27 42 L 5 27 Q 1 24 5 21 L 27 6 Q 31 3 35 3 Z"/></svg><span>Back</span></button>
+ <button type="button" id="forward-page" class="review-control" aria-label="Forward" disabled><svg viewBox="0 0 112 48" aria-hidden="true" focusable="false"><path d="M 35 3 H 101 Q 109 3 109 11 V 37 Q 109 45 101 45 H 35 Q 31 45 27 42 L 5 27 Q 1 24 5 21 L 27 6 Q 31 3 35 3 Z" transform="translate(112 0) scale(-1 1)"/></svg><span>Forward</span></button>
+</nav>
 <footer><button class="subtle" id="recognize">I recognize this case</button><button class="subtle" id="restart">Restart case</button></footer>
-<nav class="case-nav" id="case-nav" aria-label="Review viewed case pages" hidden><button type="button" id="back-page" class="review-control" aria-label="Back" title="Back" disabled><span aria-hidden="true">←</span></button><button type="button" id="forward-page" class="review-control" aria-label="Forward" title="Forward" disabled><span aria-hidden="true">→</span></button></nav>
 </div>
 <dialog id="detail-dialog" aria-labelledby="detail-title"><div class="dialog-top"><span class="eyebrow" id="dialog-type">CASE DETAIL</span><button class="close" id="close-dialog" aria-label="Close detail">×</button></div><h2 id="detail-title"></h2><div id="detail-body"></div></dialog>
 <noscript>This browser prototype needs JavaScript to play.</noscript>
