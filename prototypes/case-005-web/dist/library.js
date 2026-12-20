@@ -7,6 +7,13 @@ function validateSaved(value){
  if(!value||value.version!==2||!value.records||!Array.isArray(value.replaySeen)||!["case","exhausted"].includes(value.screen))return null;
  return value;
 }
+// Owner-only playtest maintenance: replace case history once per reset revision.
+function resetPlaytest(lib,ids,revision){
+ if(lib.playtestResetRevision===revision)return null;
+ const fresh=newLibrary();fresh.playtestResetRevision=revision;
+ const id=lib.screen==='case'&&ids.includes(lib.active?.caseId)?lib.active.caseId:choose(fresh,ids)?.id;
+ return {library:fresh,caseId:id};
+}
 function record(lib,id){return lib.records[id]||(lib.records[id]={revealedAt:null,fullCompletedAt:null,legalScore:null,firstRecognition:null,fullPlaythroughs:0,memoryRecognitions:0});}
 function unseen(lib,ids){return ids.filter(id=>!lib.records[id]?.revealedAt);}
 function replayRemaining(lib,ids){return ids.filter(id=>lib.records[id]?.revealedAt&&!lib.replaySeen.includes(id));}
@@ -45,6 +52,6 @@ function migrateLegacy(old,cases){
  if(d.scenes[old.page]?.id==='E5')markRevealed(lib,session);
  return lib;
 }
-const api={newLibrary,newSession,validateSaved,record,unseen,replayRemaining,choose,markRecognition,recognitionStats,markRevealed,migrateLegacy};
+const api={newLibrary,newSession,validateSaved,resetPlaytest,record,unseen,replayRemaining,choose,markRecognition,recognitionStats,markRevealed,migrateLegacy};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.BloodcaseLibrary=api;
 })(typeof window!=='undefined'?window:this);
