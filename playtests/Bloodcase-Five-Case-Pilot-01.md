@@ -46,6 +46,10 @@ After owner agreed to rebuild, the case researcher and legal reviewer separately
 
 During the opening of the revision-2 defence replay, the owner flagged insufficient precision about surveillance location and how still images were used. This prompted the approved two-pass audience review rule. Pass 1 identified specific narrative context gaps and the director addressed them with source-supported facts; pass 2 found all material gaps corrected in the player sequence. See the appended audit in the [updated revision 2](../cases/canada/Bloodcase-Stage-C-Case-005-Pilot-Rev2.md). Ready to resume the current replay from the revised Hunt (0 scored decisions); not professionally cleared or timed. No code or release.
 
+## Case 005 cold-read continuity test (replay)
+
+The owner found a missing antecedent to a telephone conversation despite two earlier audience passes. The revised second-pass method was tested with a different agent given only the ordered player-facing script and no prior findings or author notes. The cold reader found four substantive gaps and two minor ambiguities, including the unclear connection between appointments and overstated corroboration. The director corrected them in the case packet and documented the audit. This is evidence the more targeted method caught issues the previous checklist did not; not proof of defect-free play. Resume at the owner's chosen point; no score carried forward from original failed playtest.
+
 ## Next stop
 
 1. Replay audited Case 005 revision 2 with a new or returning true-crime enthusiast, one decision at a time, default Casual progression (not lawyer mode). Test whether three credible actions feel challenging but fair, and whether the actual ending has emotional impact. Offer recognition normally; do not force a player to fail it.
