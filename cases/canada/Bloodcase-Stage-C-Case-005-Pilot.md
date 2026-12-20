@@ -2,6 +2,12 @@
 
 **Private authoring packet — major spoilers.** Target: Standard, 10–15 minutes; precise pacing and both roles await playtesting.
 
+**PLAYTEST HOLD — 20 December 2026.** Returning-player defence playtest exposed a structural flaw: the SCC appellate issue was treated as if it represented the complete trial. Decision 4 referred to context and inconsistent testimony without sufficiently disclosing it; after supplementation the player also challenged why the case reached trial at all. Do not resume or reuse this draft as a complete playable case until the prosecution and defence theories, material evidence and chronology have been rebuilt in the actual player-facing sequence and independently reviewed. Preserve score 8/10 from five decisions as provisional paper-play data, not a finished score; Decision 6 remains unplayed. This is a content flaw, not excessive difficulty. Also fix attribution: the alleged admission is Alex's, as reported by Sam; Sam is a witness, not the accused.
+
+### Source leads for the rewrite (author-only)
+
+The parties' SCC factums provide evidence and argument beyond the narrow appellate reasons. Review both and underlying trial record where accessible, rather than treating either party's argument as a finding. [Crown factum](https://www.scc-csc.ca/pdf/case-documents/39559/FM010_Appellant_Her-Majesty-the-Queen.pdf), paras. 4–8, 21–31, 33–41; [defence factum](https://www.scc-csc.ca/pdf/case-documents/39559/FM020_Respondent_William-Victor-Schneider.pdf), paras. 6–8, 11–12, 29–30. Material items omitted from the playable draft include independent CCTV/transaction evidence; the defence acknowledgement of presence at death, separate plea concerning the remains and denial of causing death; direct police interview and letter statements; pathologist's inability to determine cause of death, alternative medical explanations and inconclusive toxicology; the Crown's circumstantial theory and defence's competing explanation. Separate facts, admissions, testimony and competing submissions. Do not invent a charging rationale or conflate an admission of involvement after death with proof of murder. The precise charging decision and full trial record have not been reviewed. Rebuild the arc rather than tacking these on after closing. If adequate source context remains unavailable, retain the hold or select a different case.
+
 ## Audience promise (Edison lens)
 
 - **Mystery-solving (50%):** Can the player distinguish an incriminating statement from a witness’s uncertain recollection of one?
