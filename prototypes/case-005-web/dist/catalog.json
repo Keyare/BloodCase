@@ -1,5 +1,5 @@
 {
-  "catalogRevision": "pilot-4",
+  "catalogRevision": "pilot-4-guided",
   "cases": [
     {
       "caseId": "005",
@@ -25,5 +25,6 @@
       "included": true,
       "packId": "pilot"
     }
-  ]
+  ],
+  "trainingCaseId": "005"
 }
