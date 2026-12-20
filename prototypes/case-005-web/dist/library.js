@@ -33,13 +33,17 @@ function recognitionStats(lib){
  const records=Object.values(lib.records);
  return {correct:records.filter(r=>r.firstRecognition?.correct===true).length,attempts:records.filter(r=>r.firstRecognition).length,memoryCorrect:records.reduce((n,r)=>n+(r.memoryRecognitions||0),0)};
 }
+function fullTrialScore(session){
+ const keys=Array.from({length:6},(_,i)=>'D'+(i+1));
+ return keys.every(k=>[0,1,2].includes(session.answers?.[k]?.points))?keys.reduce((n,k)=>n+session.answers[k].points,0):null;
+}
 function markRevealed(lib,session,when=new Date().toISOString()){
  const r=record(lib,session.caseId);
  if(!r.revealedAt)r.revealedAt=when;
  if(r.lastFinishedRunId===session.runId)return r;
  r.lastFinishedRunId=session.runId;
- const scored=Array.from({length:6},(_,i)=>'D'+(i+1)).every(k=>[0,1,2].includes(session.answers?.[k]?.points));
- if(scored){r.fullCompletedAt=r.fullCompletedAt||when;r.legalScore=Object.values(session.answers).reduce((total,v)=>total+v.points,0);r.fullPlaythroughs=(r.fullPlaythroughs||0)+1;}
+ const scored=fullTrialScore(session);
+ if(scored!==null){r.fullCompletedAt=r.fullCompletedAt||when;r.legalScore=scored;r.fullPlaythroughs=(r.fullPlaythroughs||0)+1;}
  if(session.replay&&!lib.replaySeen.includes(session.caseId))lib.replaySeen.push(session.caseId);
  return r;
 }
@@ -52,6 +56,6 @@ function migrateLegacy(old,cases){
  if(d.scenes[old.page]?.id==='E5')markRevealed(lib,session);
  return lib;
 }
-const api={newLibrary,newSession,validateSaved,resetPlaytest,record,unseen,replayRemaining,choose,markRecognition,recognitionStats,markRevealed,migrateLegacy};
+const api={newLibrary,newSession,validateSaved,resetPlaytest,record,unseen,replayRemaining,choose,markRecognition,recognitionStats,fullTrialScore,markRevealed,migrateLegacy};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.BloodcaseLibrary=api;
 })(typeof window!=='undefined'?window:this);
