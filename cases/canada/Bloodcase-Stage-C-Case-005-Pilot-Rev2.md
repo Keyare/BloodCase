@@ -62,7 +62,7 @@ PLAYER:
 
 On February 10, 2017, the police announce a further charge: second-degree murder. The case reaches a jury trial in 2018. Alex faces both that charge and the earlier charge concerning Mina's remains. You're reviewing a curated file of the evidence and arguments presented in court, not a full transcript. The record does not establish the prosecutor's precise reasoning for laying charges.
 
-**Crown's theory:** Alex became angry when Mina needed to leave for another appointment and deliberately harmed her, causing her death. The Crown alleged asphyxiation, not an established medical finding. His subsequent behaviour and words, the prosecution argues, point to responsibility and murder intent.
+**Crown's theory:** Alex became angry when Mina needed to leave for an appointment and deliberately harmed her, causing her death. The available account does not establish whether it was the job-related meeting with her friend. The Crown alleged asphyxiation, not an established medical finding. His subsequent behaviour and words, the prosecution argues, point to responsibility and murder intent.
 
 **Defence's theory:** Mina may have died from a non-homicidal drug-related cause while Alex was with her. His behaviour afterwards may reflect panic or a sense of blame rather than guilt for killing her. This is the defence's explanation, not an established account of events.
 
@@ -80,7 +80,7 @@ Evidence board:
 
 - Card records and surveillance back up Mina's meeting with Alex.
 - Surveillance from the period Mina was missing also shows Alex with a large suitcase; no exact match is established here.
-- A staff member at the shelter where Alex was staying recalls him describing his relationship with Mina. A few days later, the employee says, Alex told her things would not work out.
+- A staff member at the shelter where Alex was staying recalls him describing his relationship with Mina. The employee recalls Alex saying a few days later that things would not work out.
 - Police independently confirmed the information Sam relayed about where Mina's body could be found.
 
 CROWN | Objective: Decide what the investigation can establish most securely.
@@ -92,7 +92,7 @@ CROWN | Objective: Decide what the investigation can establish most securely.
 DEFENCE | Objective: Place the investigation's findings in their proper scope.
 
 - A (1) Examine whether the staff member's impression of the relationship is reliable. **Feedback:** Fair; it narrows a contextual claim, but doesn't address the independently supported connections.
-- B (1) Challenge whether the CCTV suitcase sighting identifies the suitcase found by police. **Feedback:** A useful challenge to one inference. The successful location tip still independently confirms Alex’s reported knowledge.
+- B (1) Challenge whether the CCTV suitcase sighting identifies the suitcase found by police. **Feedback:** A useful challenge to one inference. The successful tip independently corroborates the location Sam said Alex gave him; Sam's account remains the evidence of who told him.
 - C (2) Concede the connections; challenge what they establish about causation. **Feedback:** Strong. You avoid contesting sound evidence and reserve your challenge for the genuinely disputed issue.
 
 *Source: AF ¶¶22, 33, 36–37; J ¶¶8–13.*
@@ -123,7 +123,7 @@ DEFENCE | Objective: Challenge the prosecution's explanation of death without ov
 
 PLAYER:
 
-In a police interview, Alex says he knew Mina had another appointment, describes the encounter as rushed and suddenly heated, and says events went wrong. He says he is at fault, tells police he intends to send Mina's family a full confession, but expresses uncertainty about exactly how Mina died. Police witnesses interpreted a gesture he made when asked how Mina died as suggesting interference with breathing; the defence challenges that interpretation and points out the interview was not filmed. The witness account is not proof of what happened to Mina. In a later letter to his father, Alex says the events were not planned beforehand.
+In a police interview, Alex says he knew Mina had another appointment, describes the encounter as rushed and suddenly heated, and says events went wrong. He says he is at fault, tells police he intends to send Mina's family a full confession, but expresses uncertainty about exactly how Mina died. Police witnesses interpreted a gesture he made when asked how Mina died as suggesting interference with breathing; the defence challenges that interpretation and points out the interview was not filmed. That witness account alone does not establish what happened to Mina. In a later letter to his father, Alex says the events were not planned beforehand.
 
 The prosecution treats these statements as admissions of unlawful responsibility. The defence disputes that interpretation.
 
@@ -145,9 +145,9 @@ DEFENCE | Objective: Contest the inference that Alex confessed to murder.
 
 PLAYER:
 
-There is another piece of evidence the prosecution wants the jury to hear. Sam testified that Alex had told him on September 21 that he had done “something bad”; after the public appeal on September 27, while they were discussing Mina, Alex said “it’s true.” The judge excludes Sam’s interpretation of what the latter meant.
+In court, Sam describes his earlier conversations with Alex. He testified that Alex had told him on September 21 that he had done “something bad”; after the public appeal on September 27, while they were discussing Mina, Alex said “it’s true.” The judge excludes Sam’s interpretation of what the latter meant.
 
-Sam reported that after giving him the location of the body on September 28, Alex attempted suicide and survived. Alex then called his estranged wife using Sam's phone. Sam was nearby and heard parts of Alex's side of the call, not his wife's. The Crown relies on the surrounding context, but distress itself does not establish guilt. At a separate admissibility hearing held without the jury, Sam says Alex began the call by referring to the missing student. He initially recalls the words “I did it” and “I killed her.” Confronted with his earlier, less certain account (one phrase or the other), he concedes he cannot give the exact words. He heard only fragments and could not hear the wife.
+The Crown also wants the jury to hear what Sam overheard during a phone call. Sam reported that after giving him the location of the body on September 28, Alex attempted suicide and survived. Alex then called his estranged wife using Sam's phone. Sam was nearby and heard parts of Alex's side of the call, not his wife's. The Crown relies on the surrounding context, but distress itself does not establish guilt. The defence challenges whether the jury should hear Sam's account of the call. During a separate hearing without the jury, Sam says Alex began the call by referring to the missing student. He initially recalls the words “I did it” and “I killed her.” Confronted with his earlier, less certain account (one phrase or the other), he concedes he cannot give the exact words. He heard only fragments and could not hear the wife.
 
 Should the testimony be heard at all? Admission means jurors can consider it, not that the judge has found it true.
 
@@ -202,7 +202,7 @@ A guilty verdict requires proof beyond reasonable doubt of both unlawful causati
 CROWN | Objective: Make the most persuasive legally complete case for murder on this record.
 
 - A (1) The footage, recovery and admitted concealment connect Alex to Mina. His remarks add support to an inference of responsibility. Ask the jury to assess these together. **Feedback:** A credible circumstantial argument, but it does not expressly confront the non-homicidal possibility and the separate mental element.
-- B (2) The heated encounter, possible admissions and concealment support the Crown's theory despite uncertain pathology. Convict of murder only if unlawful causation and the required intent are both proved beyond reasonable doubt. **Feedback:** Strong. You have addressed the whole record and preserved every necessary burden, including both forms of murder intent explained in the case file.
+- B (2) A drug-related death remains possible. But Alex's account of a heated encounter, his possible admissions and concealment support the Crown's inference of deliberate fatal harm. Convict of murder only if unlawful causation and the required intent are both proved beyond reasonable doubt. **Feedback:** Strong. You've addressed the medical alternative and invited the jury to assess the circumstantial inference, without treating any one strand as conclusive or abandoning the burden of proof.
 - C (1) Even if the jury doubts Sam's account, Alex's police interview and letter remain relevant. The pathology does not rule out the Crown's explanation; focus on that evidence. **Feedback:** A sensible alternative emphasis, but these still require a full argument about cause and intent.
 
 DEFENCE | Objective: Make the strongest legally complete argument against conviction for murder.
@@ -297,3 +297,7 @@ Next: replay from H1 with no score carried forward, preferably with a reader who
 **Pass 1:** Audience reviewer read the actual player-facing sequence and identified missing specificity or context in the job appointment/missing report, surveillance and recovery/charge progression, the forensic uncertainty and medication categories, the confession offer, the identity of the wife and chronology of the overheard conversation, whose stress/alcohol use mattered, the separate court hearing, closing-choice comparability and the jury's bodily-harm question. The surveillance-still correction was prompted by the owner's ongoing replay. The director checked contemporary police releases and existing AF/RF/J references; corrected the revised draft without inventing facts or revealing the outcome early.
 
 **Pass 2:** Audience reviewer reread H1–E5 after those corrections and reported no remaining blocking questions for controlled paper playtest. During replay, the owner subsequently identified a missed micro-continuity defect in H2: the line about Alex ending a call lacked an explicit introduction of the call. Corrected using RF ¶¶11–12 and J ¶¶10–11. The two-pass process is revised to require a cold sentence-by-sentence continuity reading before comparing prior findings. The original pass result is preserved as a historical review finding, not proof the revised method has been completed. The exact medical cause, interpretation of individual remarks and precise charge-laying rationale are genuinely unresolved in the available sources; do not fill them with conjecture. An optional repetitive sentence was noted, not a blocker. Pacing, actual player satisfaction, both live routes, independent professional legal/publication clearance and full trial record verification remain outstanding. No claim of market demand or production approval.
+
+## Cold-read continuity audit — 20 December 2026
+
+A fresh independent continuity reviewer, not furnished with the author notes or earlier review findings, read the actual player-facing story, role alternatives and conditional feedback sentence by sentence. It flagged a potential unsupported link between the job-help appointment and the appointment in Alex's account; overstatement of what recovery corroborates; a vague transition between earlier trial statements and the separate hearing about the call; Crown closing/feedback omitting explicit treatment of the alternative explanation; and two small attribution/standalone-proof ambiguities. The director addressed all six findings in the player-facing sequence. No additional story facts were invented; the connection between the two appointments is not established in the available source account. This is a cold-read paper QA result, not validation of real-player comprehension, legal/publication clearance or full trial transcript review.
